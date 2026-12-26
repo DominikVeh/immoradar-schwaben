@@ -96,45 +96,53 @@ def hole_kleinanzeigen():
             continue
 
         soup = BeautifulSoup(resp.text, "html.parser")
-        inserate = soup.select("article.aditem")
-        print(f"  -> {len(inserate)} Inserate auf Seite gefunden (Länge HTML: {len(resp.text)})")
 
-        for item in inserate:
-            link_tag = item.select_one("a.ellipsis")
-            if not link_tag or not link_tag.get("href"):
+        # Sucht direkt nach allen echten Inserat-Links (unabhängig von CSS-Klassen)
+        anzeigen_links = soup.select('a[href*="/s-anzeige/"]')
+        print(f"  -> {len(anzeigen_links)} Anzeigen-Links gefunden")
+
+        for link_tag in anzeigen_links:
+            href = link_tag.get("href", "")
+            if not href or "/s-anzeige/" not in href:
                 continue
 
-            href = link_tag["href"]
             voll_link = f"https://www.kleinanzeigen.de{href}" if href.startswith("/") else href
+            voll_link = voll_link.split("?")[0]  # Tracking-Parameter entfernen
             if voll_link in gesehene_links:
                 continue
-            gesehene_links.add(voll_link)
 
-            titel = link_tag.get_text(strip=True)
-            beschreibung = item.select_one("p.aditem-main--middle--description")
-            desc_text = beschreibung.get_text(" ", strip=True) if beschreibung else ""
-            preis_tag = item.select_one("p.aditem-main--middle--price-shipping--price")
-            preis_text = preis_tag.get_text(" ", strip=True) if preis_tag else ""
-            ort_tag = item.select_one("div.aditem-main--top--left")
-            ort_text = ort_tag.get_text(" ", strip=True) if ort_tag else ""
+            titel = link_tag.get_text(" ", strip=True)
+            if len(titel) < 10:
+                continue  # Überspringt Bild-Links ohne Titeltext
 
-            gesamt_text = f"{titel} {desc_text} {ort_text}".lower()
+            # Nimm das umgebende Element (Karte), um Preis, Ort & Beschreibung zu finden
+            karte = link_tag.find_parent(["article", "li", "div"])
+            if not karte:
+                continue
+            # Oft stecken Preis & Beschreibung eine Ebene höher
+            karte_text = karte.get_text(" ", strip=True)
+            if "€" not in karte_text and karte.parent:
+                karte = karte.parent
+                karte_text = karte.get_text(" ", strip=True)
+
+            gesamt_text = f"{titel} {karte_text}".lower()
 
             # Schrottbuden- & Suchgesuche-Filter
             if any(kw in gesamt_text for kw in AUSSCHLUSS_KEYWORDS):
                 continue
 
-            preis = extrahiere_preis(preis_text) or extrahiere_preis(gesamt_text)
+            preis = extrahiere_preis(karte_text)
             if not preis or preis > MAX_KAUFPREIS:
                 continue
 
+            gesehene_links.add(voll_link)
             flaeche = extrahiere_flaeche(gesamt_text)
             rendite = schaetze_rendite(preis, flaeche, gesamt_text)
 
             angebote.append({
                 "titel": titel[:90],
                 "region": label,
-                "ort": ort_text,
+                "ort": label.split(" (")[0],
                 "preis": preis,
                 "flaeche_qm": flaeche,
                 "rendite_prozent": rendite,
