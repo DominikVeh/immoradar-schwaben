@@ -13,6 +13,10 @@ TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 MAX_KAUFPREIS = 350000
 
+VERLAUF_DATEI = "angebote_verlauf.json"
+HEUTE_DATEI = "angebote.json"
+GESAMT_DATEI = "angebote_gesamt.json"
+
 # Kleinanzeigen-Such-URLs für deine 6 Zielregionen (Eigentumswohnungen & Häuser zum Kauf)
 SUCH_URLS = [
     ("Dillingen (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/dillingen-donau/c196l7063r20"),
@@ -115,8 +119,6 @@ def hole_kleinanzeigen():
             continue
 
         soup = BeautifulSoup(resp.text, "html.parser")
-
-        # Sucht direkt nach allen echten Inserat-Links (unabhängig von CSS-Klassen)
         anzeigen_links = soup.select('a[href*="/s-anzeige/"]')
         print(f"  -> {len(anzeigen_links)} Anzeigen-Links gefunden")
 
@@ -126,19 +128,17 @@ def hole_kleinanzeigen():
                 continue
 
             voll_link = f"https://www.kleinanzeigen.de{href}" if href.startswith("/") else href
-            voll_link = voll_link.split("?")[0]  # Tracking-Parameter entfernen
+            voll_link = voll_link.split("?")[0]
             if voll_link in gesehene_links:
                 continue
 
             titel = link_tag.get_text(" ", strip=True)
             if len(titel) < 10:
-                continue  # Überspringt Bild-Links ohne Titeltext
+                continue
 
-            # Nimm das umgebende Element (Karte), um Preis, Ort & Beschreibung zu finden
             karte = link_tag.find_parent(["article", "li", "div"])
             if not karte:
                 continue
-            # Oft stecken Preis & Beschreibung eine Ebene höher
             karte_text = karte.get_text(" ", strip=True)
             if "€" not in karte_text and karte.parent:
                 karte = karte.parent
@@ -150,7 +150,7 @@ def hole_kleinanzeigen():
             if any(kw in gesamt_text for kw in AUSSCHLUSS_KEYWORDS):
                 continue
 
-            # Echter Orts-Filter: Prüft, ob einer deiner Zielorte im Inserat vorkommt
+            # Echter Orts-Filter
             gefundener_ort = None
             for ort_name in ERLAUBTE_ORTE:
                 if ort_name in gesamt_text:
@@ -158,7 +158,7 @@ def hole_kleinanzeigen():
                     break
             if not gefundener_ort:
                 continue
-            
+
             preis = extrahiere_preis(karte_text)
             if not preis or preis > MAX_KAUFPREIS:
                 continue
@@ -170,7 +170,7 @@ def hole_kleinanzeigen():
             angebote.append({
                 "titel": titel[:90],
                 "region": label,
-                "ort": label.split(" (")[0],
+                "ort": gefundener_ort,
                 "preis": preis,
                 "flaeche_qm": flaeche,
                 "rendite_prozent": rendite,
@@ -178,15 +178,60 @@ def hole_kleinanzeigen():
                 "datum": datetime.now().strftime("%Y-%m-%d %H:%M")
             })
 
-    angebote.sort(key=lambda x: x["rendite_prozent"], reverse=True)
-    return angebote[:3]
+    return angebote
+
+
+def lade_verlauf():
+    if not os.path.exists(VERLAUF_DATEI):
+        return []
+    try:
+        with open(VERLAUF_DATEI, "r", encoding="utf-8") as f:
+            daten = json.load(f)
+            return daten if isinstance(daten, list) else []
+    except Exception:
+        return []
+
+
+def aktualisiere_verlauf(neue_angebote):
+    verlauf = lade_verlauf()
+    index_nach_link = {eintrag.get("link"): eintrag for eintrag in verlauf if eintrag.get("link")}
+
+    for item in neue_angebote:
+        link = item.get("link")
+        if not link:
+            continue
+        if link in index_nach_link:
+            erster_tag = index_nach_link[link].get("erstmal_gesehen", item.get("datum", "")[:10])
+            kopie = dict(item)
+            kopie["erstmal_gesehen"] = erster_tag
+            index_nach_link[link] = kopie
+        else:
+            kopie = dict(item)
+            kopie["erstmal_gesehen"] = item.get("datum", "")[:10]
+            index_nach_link[link] = kopie
+
+    aktualisiert = list(index_nach_link.values())
+    with open(VERLAUF_DATEI, "w", encoding="utf-8") as f:
+        json.dump(aktualisiert, f, ensure_ascii=False, indent=2)
+    return aktualisiert
+
+
+def sortiere_top3(liste):
+    return sorted(
+        liste,
+        key=lambda x: (
+            x.get("rendite_prozent") or 0.0,
+            -(x.get("preis") or 999999999),
+        ),
+        reverse=True,
+    )[:3]
 
 
 def sende_telegram(top_angebote):
     if not top_angebote:
         nachricht = "ℹ️ *ImmoRadar Schwaben:* Heute wurden keine passenden Kleinanzeigen-Angebote gefunden."
     else:
-        nachricht = "🏠 *ImmoRadar Schwaben – Deine Top 3 (Kleinanzeigen):*\n\n"
+        nachricht = "🏠 *ImmoRadar Schwaben – Deine Top 3 heute (Kleinanzeigen):*\n\n"
         for idx, item in enumerate(top_angebote, 1):
             preis_str = f"{item['preis']:,} €".replace(",", ".")
             flaeche_str = f"{item['flaeche_qm']} m²" if item["flaeche_qm"] else "k. A."
@@ -210,13 +255,25 @@ def sende_telegram(top_angebote):
 
 if __name__ == "__main__":
     print("Starte direkten Kleinanzeigen-Scan...")
-    top3 = hole_kleinanzeigen()
+    alle_treffer = hole_kleinanzeigen()
 
-    with open("angebote.json", "w", encoding="utf-8") as f:
-        json.dump(top3, f, ensure_ascii=False, indent=2)
+    heute_tag = datetime.now().strftime("%Y-%m-%d")
+    verlauf = aktualisiere_verlauf(alle_treffer)
 
-    print(f"{len(top3)} Top-Angebote gefunden.")
-    for a in top3:
-        print(f"- {a['titel']} | {a['preis']} € | {a['rendite_prozent']} % -> {a['link']}")
+    top3_heute = sortiere_top3([a for a in alle_treffer if a.get("datum", "").startswith(heute_tag)])
+    if not top3_heute:
+        top3_heute = sortiere_top3(alle_treffer)
 
-    sende_telegram(top3)
+    top3_gesamt = sortiere_top3(verlauf)
+
+    with open(HEUTE_DATEI, "w", encoding="utf-8") as f:
+        json.dump(top3_heute, f, ensure_ascii=False, indent=2)
+
+    with open(GESAMT_DATEI, "w", encoding="utf-8") as f:
+        json.dump(top3_gesamt, f, ensure_ascii=False, indent=2)
+
+    print(f"Heute Top 3: {len(top3_heute)} | Gesamt Top 3: {len(top3_gesamt)}")
+    for a in top3_heute:
+        print(f"- {a['titel']} | {a['ort']} | {a['preis']} € | {a['rendite_prozent']} % -> {a['link']}")
+
+    sende_telegram(top3_heute)
