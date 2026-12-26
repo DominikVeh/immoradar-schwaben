@@ -13,17 +13,23 @@ TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 MAX_KAUFPREIS = 350000
 
-# Kleinanzeigen-Such-URLs für deine 3 Landkreise (Eigentumswohnungen & Häuser zum Kauf)
+# Kleinanzeigen-Such-URLs für deine 6 Zielregionen (Eigentumswohnungen & Häuser zum Kauf)
 SUCH_URLS = [
     ("Dillingen (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/dillingen-donau/c196l7063r20"),
     ("Günzburg (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/guenzburg/c196l7024r20"),
     ("Donauwörth (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/donauwoerth/c196l6998r20"),
+    ("Augsburg (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/augsburg/c196l7518r20"),
+    ("Neu-Ulm (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/neu-ulm/c196l7051r20"),
+    ("Ulm (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/ulm/c196l9341r20"),
     ("Dillingen (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/dillingen-donau/c208l7063r20"),
     ("Günzburg (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/guenzburg/c208l7024r20"),
     ("Donauwörth (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/donauwoerth/c208l6998r20"),
+    ("Augsburg (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/augsburg/c208l7518r20"),
+    ("Neu-Ulm (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/neu-ulm/c208l7051r20"),
+    ("Ulm (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/ulm/c208l9341r20"),
 ]
 
-# Regionaler Mietspiegel (€/m² kalt) für automatische Vorab-Rendite
+# Regionaler Mietspiegel (€/m² kalt) inkl. Augsburg, Neu-Ulm & Ulm
 MIETSPIEGEL = {
     "dillingen": 9.80,
     "lauingen": 9.50,
@@ -34,8 +40,21 @@ MIETSPIEGEL = {
     "donauwörth": 10.80,
     "donauwoerth": 10.80,
     "nördlingen": 9.90,
-    "default": 10.00
+    "augsburg": 12.80,
+    "neu-ulm": 12.50,
+    "ulm": 13.00,
+    "default": 10.50
 }
+
+# Strenger Orts-Filter (filtert fremde überregionale Top-Anzeigen heraus)
+ERLAUBTE_ORTE = [
+    "dillingen", "lauingen", "höchstädt", "wertingen", "gundelfingen",
+    "günzburg", "guenzburg", "leipheim", "krumbach", "burgau", "ichenhausen", "jettingen",
+    "donauwörth", "donauwoerth", "nördlingen", "noerdlingen", "rain", "monheim", "wemding", "harburg",
+    "augsburg", "friedberg", "gersthofen", "stadtbergen", "neusaess", "neusäß", "königsbrunn", "bobingen",
+    "neu-ulm", "senden", "weißenhorn", "weissenhorn", "vöhringen", "illertissen",
+    "ulm", "blaustein", "erbach", "langenau"
+]
 
 # "Keine Schrottbuden"-Filter
 AUSSCHLUSS_KEYWORDS = [
@@ -131,6 +150,15 @@ def hole_kleinanzeigen():
             if any(kw in gesamt_text for kw in AUSSCHLUSS_KEYWORDS):
                 continue
 
+            # Echter Orts-Filter: Prüft, ob einer deiner Zielorte im Inserat vorkommt
+            gefundener_ort = None
+            for ort_name in ERLAUBTE_ORTE:
+                if ort_name in gesamt_text:
+                    gefundener_ort = ort_name.capitalize()
+                    break
+            if not gefundener_ort:
+                continue
+            
             preis = extrahiere_preis(karte_text)
             if not preis or preis > MAX_KAUFPREIS:
                 continue
