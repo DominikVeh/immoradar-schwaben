@@ -97,7 +97,7 @@ def hole_kleinanzeigen():
 
         soup = BeautifulSoup(resp.text, "html.parser")
         inserate = soup.select("article.aditem")
-print(f"  -> {len(inserate)} Inserate auf Seite gefunden (Länge HTML: {len(resp.text)})")
+        print(f"  -> {len(inserate)} Inserate auf Seite gefunden (Länge HTML: {len(resp.text)})")
 
         for item in inserate:
             link_tag = item.select_one("a.ellipsis")
