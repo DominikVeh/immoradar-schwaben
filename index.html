@@ -1,1 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ImmoRadar Schwaben</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; background: #f6f7f9; color: #111; }
+    .bar { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; }
+    button { padding: 0.6rem 1rem; border: 1px solid #ccc; background: #fff; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    button.active { background: #111; color: #fff; border-color: #111; }
+    .card { background: #fff; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 0.9rem; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+    .meta { color: #555; font-size: 0.92rem; margin: 0.35rem 0 0.75rem; }
+    a { color: #0b57d0; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>ImmoRadar Schwaben</h1>
 
+  <div class="bar">
+    <button id="btn-heute" class="active" onclick="lade('heute')">Top 3 Heute</button>
+    <button id="btn-gesamt" onclick="lade('gesamt')">Top 3 Gesamt</button>
+  </div>
+
+  <div id="liste">Lade Angebote...</div>
+
+  <script>
+    const QUELLEN = {
+      heute: "./angebote.json",
+      gesamt: "./angebote_gesamt.json"
+    };
+
+    async function lade(modus) {
+      document.getElementById("btn-heute").classList.toggle("active", modus === "heute");
+      document.getElementById("btn-gesamt").classList.toggle("active", modus === "gesamt");
+
+      const container = document.getElementById("liste");
+      container.textContent = "Lade Angebote...";
+
+      try {
+        const res = await fetch(`${QUELLEN[modus]}?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const daten = await res.json();
+
+        if (!Array.isArray(daten) || daten.length === 0) {
+          container.textContent = "Keine Angebote vorhanden.";
+          return;
+        }
+
+        container.innerHTML = daten.map((item, i) => `
+          <div class="card">
+            <strong>${i + 1}. ${item.titel ?? "Ohne Titel"}</strong>
+            <div class="meta">
+              ${item.ort ?? ""} (${item.region ?? ""}) ·
+              Preis: ${item.preis ? Number(item.preis).toLocaleString("de-DE") + " €" : "k. A."} ·
+              Fläche: ${item.flaeche_qm ? item.flaeche_qm + " m²" : "k. A."} ·
+              Rendite: ${item.rendite_prozent ?? 0} %
+            </div>
+            <a href="${item.link}" target="_blank" rel="noopener noreferrer">Direkt zum Inserat →</a>
+          </div>
+        `).join("");
+      } catch (err) {
+        container.textContent = `Konnte Daten nicht laden (${err.message}). Prüfe, ob die JSON-Dateien erreichbar sind.`;
+      }
+    }
+
+    lade("heute");
+  </script>
+</body>
+</html>
