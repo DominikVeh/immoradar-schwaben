@@ -1,0 +1,31 @@
+name: ImmoRadar Täglicher Scan
+
+on:
+  schedule:
+    # Läuft jeden Tag um 07:00 UTC (08:00 Uhr Winterzeit / 09:00 Uhr Sommerzeit in Deutschland)
+    - cron: '0 7 * * *'
+  workflow_dispatch: # Erlaubt dir auch manuelles Starten zum Testen!
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code laden
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Abhängigkeiten installieren
+        run: pip install requests
+
+      - name: ImmoRadar ausführen
+        env:
+          IMAP_SERVER: ${{ secrets.IMAP_SERVER }}
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python immoradar_bot.py
