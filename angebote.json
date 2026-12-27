@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Vermietete 3,5-Zimmer-Wohnung mit 86 m² und offener Küche in Schelklingen",
-    "region": "Ulm (ETW)",
-    "ort": "Ulm",
-    "preis": 170000,
-    "flaeche_qm": 86.0,
-    "rendite_prozent": 7.89,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-3-5-zimmer-wohnung-mit-86-m-und-offener-kueche-in-schelklingen/3589853178-196-8810",
-    "datum": "2026-12-27 18:49"
-  },
-  {
     "titel": "Gepflegte 3-Zimmer Eigentumswohnung mit Garage in Westerstetten – ab 2027 bezugsfrei!",
     "region": "Ulm (ETW)",
     "ort": "Ulm",
@@ -27,6 +17,16 @@
     "flaeche_qm": 92.0,
     "rendite_prozent": 5.76,
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-dachgeschosswohnung-mit-garage-in-westerstetten-vermietet-/3516099950-196-8690",
+    "datum": "2026-12-27 18:49"
+  },
+  {
+    "titel": "große 2-Zimmer-Wohnung in zentralerLage",
+    "region": "Augsburg (ETW)",
+    "ort": "Augsburg",
+    "preis": 275000,
+    "flaeche_qm": 95.0,
+    "rendite_prozent": 5.31,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/grosse-2-zimmer-wohnung-in-zentralerlage/3580202491-196-7524",
     "datum": "2026-12-27 18:49"
   }
 ]
