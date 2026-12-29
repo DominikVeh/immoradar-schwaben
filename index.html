@@ -4,31 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>ImmoRadar Schwaben</title>
-
-  <!-- iPhone / iOS Home-Bildschirm (PWA) -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="ImmoRadar" />
   <meta name="theme-color" content="#0f172a" />
-
   <style>
     :root {
-      --bg: #0f172a;
-      --panel: #1e293b;
-      --panel-2: #162033;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-2: #22c55e;
+      --bg: #0f172a; --panel: #1e293b; --panel-2: #162033;
+      --text: #f8fafc; --muted: #94a3b8;
+      --accent: #38bdf8; --accent-2: #22c55e;
       --border: rgba(148, 163, 184, 0.2);
     }
     * { box-sizing: border-box; }
     body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%);
-      color: var(--text);
-      min-height: 100vh;
+      color: var(--text); min-height: 100vh;
       padding: env(safe-area-inset-top) 1rem calc(2rem + env(safe-area-inset-bottom));
     }
     .wrap { max-width: 1060px; margin: 0 auto; }
@@ -38,72 +29,36 @@
     }
     h1 { margin: 0; font-size: 1.65rem; letter-spacing: -0.02em; }
     .sub { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
-
     .tabs { display: flex; gap: 0.4rem; background: var(--panel); padding: 0.35rem; border-radius: 12px; border: 1px solid var(--border); flex-wrap: wrap; }
-    .tab {
-      border: 0; background: transparent; color: var(--muted); padding: 0.5rem 0.85rem;
-      border-radius: 9px; font-weight: 600; cursor: pointer;
-    }
+    .tab { border: 0; background: transparent; color: var(--muted); padding: 0.5rem 0.85rem; border-radius: 9px; font-weight: 600; cursor: pointer; }
     .tab.active { background: var(--accent); color: #062033; }
-
-    .live-box {
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(34, 197, 94, 0.10));
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 16px;
-      padding: 1rem;
-      margin-bottom: 1rem;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 0.75rem;
-      align-items: end;
-    }
-    .btn-live {
-      background: var(--accent-2);
-      color: #052e16;
-      border: 0;
-      border-radius: 10px;
-      padding: 0.65rem 1rem;
-      font-weight: 800;
-      font-size: 0.92rem;
-      cursor: pointer;
-    }
-    .btn-live:disabled { opacity: 0.6; cursor: wait; }
-
     .filters {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
-      gap: 0.75rem;
-      background: rgba(30, 41, 59, 0.85);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1rem;
-      margin-bottom: 1rem;
-      backdrop-filter: blur(10px);
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.75rem; background: rgba(30, 41, 59, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 16px;
+      padding: 1rem; margin-bottom: 1rem; align-items: end;
     }
     label { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.8rem; color: var(--muted); }
     input, select {
       background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
       border-radius: 10px; padding: 0.55rem 0.7rem; font-size: 0.92rem;
     }
-
-    .stats {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 0.75rem; margin-bottom: 1rem;
+    .btn-live {
+      background: var(--accent-2); color: #052e16; border: 0; border-radius: 10px;
+      padding: 0.65rem 1rem; font-weight: 800; font-size: 0.92rem; cursor: pointer; width: 100%;
     }
+    .btn-live:disabled { opacity: 0.6; cursor: wait; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; margin-bottom: 1rem; }
     .stat { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 0.85rem 1rem; }
     .stat .k { font-size: 0.78rem; color: var(--muted); }
     .stat .v { font-size: 1.3rem; font-weight: 700; margin-top: 0.2rem; }
-
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.9rem; }
     .card {
       background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
       padding: 1rem 1.1rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.8rem;
     }
     .badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem; }
-    .badge {
-      font-size: 0.75rem; font-weight: 600; padding: 0.22rem 0.55rem; border-radius: 999px;
-      background: rgba(56, 189, 248, 0.15); color: var(--accent);
-    }
+    .badge { font-size: 0.75rem; font-weight: 600; padding: 0.22rem 0.55rem; border-radius: 999px; background: rgba(56, 189, 248, 0.15); color: var(--accent); }
     .badge.rendite { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
     .title { font-weight: 700; font-size: 1rem; line-height: 1.35; }
     .meta { color: var(--muted); font-size: 0.86rem; line-height: 1.5; }
@@ -113,10 +68,7 @@
       background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35);
       padding: 0.55rem 0.8rem; border-radius: 10px;
     }
-    .empty {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
-      padding: 2rem; text-align: center; color: var(--muted);
-    }
+    .empty { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; text-align: center; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -124,7 +76,7 @@
     <header>
       <div>
         <h1>ImmoRadar Schwaben</h1>
-        <div class="sub" id="statusText">Lade Daten...</div>
+        <div class="sub" id="statusText">Wähle deine Filter und starte einen Suchlauf.</div>
       </div>
       <div class="tabs" role="tablist">
         <button class="tab active" id="tab-heute" onclick="setModus('heute')">Letzter Scan</button>
@@ -133,60 +85,34 @@
       </div>
     </header>
 
-    <!-- Live-Suchlauf direkt starten -->
-    <section class="live-box">
-      <label>
-        Live-Scan Region
-        <select id="scanRegion">
-          <option value="alle">Alle 6 Regionen</option>
-          <option value="Dillingen">Dillingen / Donau</option>
-          <option value="Günzburg">Günzburg</option>
-          <option value="Donauwörth">Donauwörth</option>
-          <option value="Augsburg">Augsburg</option>
-          <option value="Neu-Ulm">Neu-Ulm</option>
-          <option value="Ulm">Ulm</option>
-        </select>
-      </label>
-      <label>
-        Live-Scan Objektart
-        <select id="scanTyp">
-          <option value="alle">ETW & Haus</option>
-          <option value="ETW">Nur Wohnungen (ETW)</option>
-          <option value="Haus">Nur Häuser</option>
-        </select>
-      </label>
-      <button id="btnLiveScan" class="btn-live" onclick="starteLiveScan()">
-        Suchlauf starten
-      </button>
-    </section>
-
-    <!-- Filter-Leiste -->
     <section class="filters">
       <label>
-        Anzahl anzeigen
+        Region
+        <select id="fRegion" onchange="render()">
+          <option value="alle">Alle 6 Regionen</option>
+          <option value="dillingen">Dillingen / Donau</option>
+          <option value="günzburg">Günzburg</option>
+          <option value="donauwörth">Donauwörth</option>
+          <option value="augsburg">Augsburg</option>
+          <option value="neu-ulm">Neu-Ulm</option>
+          <option value="ulm">Ulm</option>
+        </select>
+      </label>
+      <label>
+        Objektart
+        <select id="fTyp" onchange="render()">
+          <option value="alle">ETW & Haus</option>
+          <option value="etw">Nur Wohnungen (ETW)</option>
+          <option value="haus">Nur Häuser</option>
+        </select>
+      </label>
+      <label>
+        Anzahl Top-Treffer
         <select id="fLimit" onchange="render()">
           <option value="3">Top 3</option>
           <option value="5">Top 5</option>
           <option value="10" selected>Top 10</option>
           <option value="alle">Alle Treffer</option>
-        </select>
-      </label>
-      <label>
-        Suche (Stichwort)
-        <input id="fSuche" type="text" placeholder="z. B. Balkon, Garage..." oninput="render()" />
-      </label>
-      <label>
-        Objektart filtern
-        <select id="fTyp" onchange="render()">
-          <option value="alle">Alle (ETW & Haus)</option>
-          <option value="ETW">Nur Wohnungen (ETW)</option>
-          <option value="Haus">Nur Häuser</option>
-        </select>
-      </label>
-      <label>
-        Region / Ort
-        <select id="fOrt" onchange="render()">
-          <option value="alle">Alle Regionen</option>
         </select>
       </label>
       <label>
@@ -198,6 +124,10 @@
         <input id="fRendite" type="number" step="0.5" value="0" oninput="render()" />
       </label>
       <label>
+        Stichwort (optional)
+        <input id="fSuche" type="text" placeholder="z. B. Balkon, Garage..." oninput="render()" />
+      </label>
+      <label>
         Sortierung
         <select id="fSort" onchange="render()">
           <option value="rendite">Rendite (absteigend)</option>
@@ -206,6 +136,9 @@
           <option value="flaeche">Fläche (absteigend)</option>
         </select>
       </label>
+      <button id="btnLiveScan" class="btn-live" onclick="starteLiveScan()">
+        Suchlauf starten
+      </button>
     </section>
 
     <section class="stats">
@@ -232,9 +165,21 @@
     let rohDaten = [];
 
     function erkenneTyp(item) {
+      if (item.typ) return item.typ.toLowerCase();
       const text = `${item.region || ""} ${item.titel || ""}`.toLowerCase();
-      if (text.includes("haus") || text.includes("efh") || text.includes("dhh")) return "Haus";
-      return "ETW";
+      return (text.includes("haus") || text.includes("efh") || text.includes("dhh")) ? "haus" : "etw";
+    }
+
+    function erkenneRegionKey(item) {
+      if (item.region_key) return item.region_key.toLowerCase();
+      const text = `${item.region || ""} ${item.ort || ""}`.toLowerCase();
+      if (text.includes("dillingen") || text.includes("lauingen") || text.includes("höchstädt") || text.includes("wertingen") || text.includes("gundelfingen")) return "dillingen";
+      if (text.includes("günzburg") || text.includes("guenzburg") || text.includes("leipheim") || text.includes("krumbach") || text.includes("burgau")) return "günzburg";
+      if (text.includes("donauwörth") || text.includes("donauwoerth") || text.includes("nördlingen")) return "donauwörth";
+      if (text.includes("augsburg") || text.includes("friedberg") || text.includes("gersthofen")) return "augsburg";
+      if (text.includes("neu-ulm") || text.includes("senden") || text.includes("weißenhorn")) return "neu-ulm";
+      if (text.includes("ulm")) return "ulm";
+      return "sonstige";
     }
 
     async function setModus(neuerModus) {
@@ -253,7 +198,6 @@
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const daten = await res.json();
         rohDaten = Array.isArray(daten) ? daten : [];
-        befuelleOrte();
         status.textContent = `${rohDaten.length} Datensätze geladen`;
         render();
       } catch (e) {
@@ -263,33 +207,21 @@
       }
     }
 
-    function befuelleOrte() {
-      const select = document.getElementById("fOrt");
-      const aktuell = select.value;
-      const orte = [...new Set(rohDaten.map(d => d.ort).filter(Boolean))].sort();
-      select.innerHTML = `<option value="alle">Alle Regionen</option>` +
-        orte.map(o => `<option value="${o}">${o}</option>`).join("");
-      if (orte.includes(aktuell)) select.value = aktuell;
-    }
-
     function render() {
-      const suche = document.getElementById("fSuche").value.trim().toLowerCase();
+      const region = document.getElementById("fRegion").value;
       const typ = document.getElementById("fTyp").value;
-      const ort = document.getElementById("fOrt").value;
       const maxPreis = Number(document.getElementById("fPreis").value) || Infinity;
       const minRendite = Number(document.getElementById("fRendite").value) || 0;
+      const suche = document.getElementById("fSuche").value.trim().toLowerCase();
       const sort = document.getElementById("fSort").value;
       const limitVal = document.getElementById("fLimit").value;
 
       let liste = rohDaten.filter(item => {
-        const itemTyp = erkenneTyp(item);
-        const preis = Number(item.preis) || 0;
-        const rendite = Number(item.rendite_prozent) || 0;
+        if (region !== "alle" && erkenneRegionKey(item) !== region) return false;
+        if (typ !== "alle" && erkenneTyp(item) !== typ) return false;
+        if ((Number(item.preis) || 0) > maxPreis) return false;
+        if ((Number(item.rendite_prozent) || 0) < minRendite) return false;
         const text = `${item.titel || ""} ${item.ort || ""} ${item.region || ""}`.toLowerCase();
-        if (typ !== "alle" && itemTyp !== typ) return false;
-        if (ort !== "alle" && item.ort !== ort) return false;
-        if (preis > maxPreis) return false;
-        if (rendite < minRendite) return false;
         if (suche && !text.includes(suche)) return false;
         return true;
       });
@@ -301,50 +233,39 @@
         return (b.rendite_prozent || 0) - (a.rendite_prozent || 0);
       });
 
-      if (limitVal !== "alle") {
-        liste = liste.slice(0, Number(limitVal));
-      }
+      if (limitVal !== "alle") liste = liste.slice(0, Number(limitVal));
 
       document.getElementById("sCount").textContent = liste.length;
-      const avgR = liste.length
-        ? (liste.reduce((s, x) => s + (Number(x.rendite_prozent) || 0), 0) / liste.length).toFixed(2)
-        : "0";
+      const avgR = liste.length ? (liste.reduce((s, x) => s + (Number(x.rendite_prozent) || 0), 0) / liste.length).toFixed(2) : "0";
       document.getElementById("sRendite").textContent = `${avgR} %`;
       const preise = liste.map(x => Number(x.preis)).filter(p => p > 0);
-      document.getElementById("sMinPreis").textContent = preise.length
-        ? `${Math.min(...preise).toLocaleString("de-DE")} €`
-        : "–";
+      document.getElementById("sMinPreis").textContent = preise.length ? `${Math.min(...preise).toLocaleString("de-DE")} €` : "–";
 
       const grid = document.getElementById("grid");
       if (!liste.length) {
-        grid.innerHTML = `<div class="empty">Keine Angebote passen zu den aktuellen Filtern.</div>`;
+        grid.innerHTML = `<div class="empty">Keine Angebote passen zu diesen Filtern. Klicke auf „Suchlauf starten“, um gezielt neu zu suchen.</div>`;
         return;
       }
 
-      grid.innerHTML = liste.map((item, idx) => {
-        const typLabel = erkenneTyp(item);
-        const preisFmt = item.preis ? `${Number(item.preis).toLocaleString("de-DE")} €` : "k. A.";
-        const flaecheFmt = item.flaeche_qm ? `${item.flaeche_qm} m²` : "k. A.";
-        return `
-          <article class="card">
-            <div>
-              <div class="badges">
-                <span class="badge">#${idx + 1} · ${typLabel}</span>
-                <span class="badge rendite">${item.rendite_prozent ?? 0} % Rendite</span>
-              </div>
-              <div class="title">${item.titel || "Ohne Titel"}</div>
-              <div class="meta">
-                📍 ${item.ort || "–"} (${item.region || "–"})<br/>
-                📐 ${flaecheFmt} · 🕒 ${item.datum || "–"}
-              </div>
+      grid.innerHTML = liste.map((item, idx) => `
+        <article class="card">
+          <div>
+            <div class="badges">
+              <span class="badge">#${idx + 1} · ${erkenneTyp(item) === "haus" ? "Haus" : "ETW"}</span>
+              <span class="badge rendite">${item.rendite_prozent ?? 0} % Rendite</span>
             </div>
-            <div>
-              <div class="price" style="margin-bottom:0.65rem;">${preisFmt}</div>
-              <a class="cta" href="${item.link}" target="_blank" rel="noopener noreferrer">Zum Inserat →</a>
+            <div class="title">${item.titel || "Ohne Titel"}</div>
+            <div class="meta">
+              📍 ${item.ort || "–"} (${item.region || "–"})<br/>
+              📐 ${item.flaeche_qm ? item.flaeche_qm + " m²" : "k. A."} · 🕒 ${item.datum || "–"}
             </div>
-          </article>
-        `;
-      }).join("");
+          </div>
+          <div>
+            <div class="price" style="margin-bottom:0.65rem;">${item.preis ? Number(item.preis).toLocaleString("de-DE") + " €" : "k. A."}</div>
+            <a class="cta" href="${item.link}" target="_blank" rel="noopener noreferrer">Zum Inserat →</a>
+          </div>
+        </article>
+      `).join("");
     }
 
     async function starteLiveScan() {
@@ -355,14 +276,18 @@
         localStorage.setItem("immoradar_gh_token", token.trim());
       }
 
-      const region = document.getElementById("scanRegion").value;
-      const typ = document.getElementById("scanTyp").value;
+      const region = document.getElementById("fRegion").value;
+      const typ = document.getElementById("fTyp").value;
+      const maxPreis = document.getElementById("fPreis").value || "350000";
+      const minRendite = document.getElementById("fRendite").value || "0";
+      const suche = document.getElementById("fSuche").value.trim();
+      const limitVal = document.getElementById("fLimit").value === "alle" ? "50" : document.getElementById("fLimit").value;
+
       const btn = document.getElementById("btnLiveScan");
       const status = document.getElementById("statusText");
-
       btn.disabled = true;
-      btn.textContent = "Starte Scan...";
-      status.textContent = `Live-Scan gestartet: ${region} / ${typ} ...`;
+      btn.textContent = "Starte Suchlauf...";
+      status.textContent = `Suchlauf gestartet: Region=${region}, Typ=${typ}, Top ${limitVal}...`;
 
       try {
         const res = await fetch(
@@ -379,6 +304,10 @@
               inputs: {
                 region: region,
                 typ: typ,
+                max_preis: String(maxPreis),
+                min_rendite: String(minRendite),
+                suche: suche,
+                limit: String(limitVal),
                 send_telegram: "false"
               }
             })
