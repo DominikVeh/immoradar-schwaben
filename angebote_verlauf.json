@@ -434,7 +434,7 @@
     "flaeche_qm": 38.36,
     "rendite_prozent": 3.24,
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-gemuetliche-1-zimmer-wohnung-mit-heller-wohnatmosphaere-/3560065879-196-20395",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -447,7 +447,7 @@
     "flaeche_qm": 71.0,
     "rendite_prozent": 3.25,
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-frisch-renovierte-2-zimmer-wohnung-mit-grosszuegigem-balkon/3609263966-196-7262",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -460,7 +460,7 @@
     "flaeche_qm": 51.0,
     "rendite_prozent": 2.25,
     "link": "https://www.kleinanzeigen.de/s-anzeige/investition-fuer-die-zukunft/3583661973-196-20348",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -473,7 +473,7 @@
     "flaeche_qm": 73.0,
     "rendite_prozent": 2.8,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-etw-in-landsberg-west/3553875680-196-7091",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -486,7 +486,7 @@
     "flaeche_qm": 63.0,
     "rendite_prozent": 2.67,
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-mit-abendsonne-dachgeschosswohnung-mit-westbalkon/3569859404-196-7091",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -499,7 +499,7 @@
     "flaeche_qm": 55.0,
     "rendite_prozent": 3.47,
     "link": "https://www.kleinanzeigen.de/s-anzeige/zentral-wohnen-taeglich-profitieren-2-zimmer-wohnung-mit-balkon/3596015428-196-7119",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -512,7 +512,7 @@
     "flaeche_qm": 53.11,
     "rendite_prozent": 3.82,
     "link": "https://www.kleinanzeigen.de/s-anzeige/angebot-im-bieterverfahren-2-zkb-mit-potenzial-zur-individuellen-modernisierung/3582036385-196-7095",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -525,7 +525,7 @@
     "flaeche_qm": 84.0,
     "rendite_prozent": 3.53,
     "link": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-umfassend-sanierte-3-zimmer-wohnung-mit-zwei-balkonen/3445719151-196-7262",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -538,7 +538,7 @@
     "flaeche_qm": 90.08,
     "rendite_prozent": 4.47,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-wohnung-in-beliebter-lage-/3420682070-196-7262",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -551,7 +551,7 @@
     "flaeche_qm": 74.5,
     "rendite_prozent": 3.65,
     "link": "https://www.kleinanzeigen.de/s-anzeige/ihr-neues-zuhause-in-schwabmuenchen-grosszuegige-3-zimmer-wohnung-mit-kl-garten-ab-sofort-bezugsfrei/3552158399-196-7119",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -564,7 +564,7 @@
     "flaeche_qm": 149.0,
     "rendite_prozent": 18.96,
     "link": "https://www.kleinanzeigen.de/s-anzeige/platz-da-viel-haus-wenig-preis-/3546956513-208-7262",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -577,7 +577,33 @@
     "flaeche_qm": 110.0,
     "rendite_prozent": 3.97,
     "link": "https://www.kleinanzeigen.de/s-anzeige/eigenheim-statt-miete-wunderschoenes-traumhaus/3025586298-208-7080",
-    "datum": "2026-12-29 19:38",
+    "datum": "2026-12-29 19:40",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Modernes Wohnen im Erdgeschoss – 2-Zimmer-Wohnung in Neugablonz",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 295000,
+    "flaeche_qm": 59.45,
+    "rendite_prozent": 2.54,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-im-erdgeschoss-2-zimmer-wohnung-in-neugablonz/3522408819-196-7262",
+    "datum": "2026-12-29 19:40",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "1-Zi-Kapitalanlage mit Balkon, 2023 saniert, provisionsfrei",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 95000,
+    "flaeche_qm": 27.12,
+    "rendite_prozent": 3.6,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/1-zi-kapitalanlage-mit-balkon-2023-saniert-provisionsfrei/3602963209-196-7262",
+    "datum": "2026-12-29 19:40",
     "erstmal_gesehen": "2026-12-29"
   }
 ]
