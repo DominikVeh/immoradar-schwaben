@@ -6,61 +6,54 @@ import requests
 from bs4 import BeautifulSoup
 
 # ==========================================
-# KONFIGURATION
+# KONFIGURATION & FILTER AUS WORKFLOW
 # ==========================================
 TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 SCAN_REGION = os.environ.get("SCAN_REGION", "alle").strip().lower()
 SCAN_TYP = os.environ.get("SCAN_TYP", "alle").strip().lower()
+SCAN_MAX_PREIS = int(float(os.environ.get("SCAN_MAX_PREIS", "350000") or 350000))
+SCAN_MIN_RENDITE = float(os.environ.get("SCAN_MIN_RENDITE", "0") or 0)
+SCAN_SUCHE = os.environ.get("SCAN_SUCHE", "").strip().lower()
+SCAN_LIMIT = int(os.environ.get("SCAN_LIMIT", "10") or 10)
 SEND_TELEGRAM = os.environ.get("SEND_TELEGRAM", "true").strip().lower() == "true"
-
-MAX_KAUFPREIS = 350000
-TOP_LIMIT = 10  # Statt 3 jetzt Top 10!
 
 VERLAUF_DATEI = "angebote_verlauf.json"
 HEUTE_DATEI = "angebote.json"
 GESAMT_DATEI = "angebote_gesamt.json"
 
 SUCH_URLS = [
-    ("Dillingen (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/dillingen-donau/c196l7063r20"),
-    ("Günzburg (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/guenzburg/c196l7024r20"),
-    ("Donauwörth (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/donauwoerth/c196l6998r20"),
-    ("Augsburg (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/augsburg/c196l7518r20"),
-    ("Neu-Ulm (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/neu-ulm/c196l7051r20"),
-    ("Ulm (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/ulm/c196l9341r20"),
-    ("Dillingen (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/dillingen-donau/c208l7063r20"),
-    ("Günzburg (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/guenzburg/c208l7024r20"),
-    ("Donauwörth (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/donauwoerth/c208l6998r20"),
-    ("Augsburg (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/augsburg/c208l7518r20"),
-    ("Neu-Ulm (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/neu-ulm/c208l7051r20"),
-    ("Ulm (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/ulm/c208l9341r20"),
+    ("Dillingen (ETW)", "dillingen", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/dillingen-donau/c196l7063r20"),
+    ("Günzburg (ETW)", "günzburg", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/guenzburg/c196l7024r20"),
+    ("Donauwörth (ETW)", "donauwörth", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/donauwoerth/c196l6998r20"),
+    ("Augsburg (ETW)", "augsburg", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/augsburg/c196l7518r20"),
+    ("Neu-Ulm (ETW)", "neu-ulm", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/neu-ulm/c196l7051r20"),
+    ("Ulm (ETW)", "ulm", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/ulm/c196l9341r20"),
+    ("Dillingen (Haus)", "dillingen", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/dillingen-donau/c208l7063r20"),
+    ("Günzburg (Haus)", "günzburg", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/guenzburg/c208l7024r20"),
+    ("Donauwörth (Haus)", "donauwörth", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/donauwoerth/c208l6998r20"),
+    ("Augsburg (Haus)", "augsburg", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/augsburg/c208l7518r20"),
+    ("Neu-Ulm (Haus)", "neu-ulm", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/neu-ulm/c208l7051r20"),
+    ("Ulm (Haus)", "ulm", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/ulm/c208l9341r20"),
 ]
 
-MIETSPIEGEL = {
-    "dillingen": 9.80,
-    "lauingen": 9.50,
-    "günzburg": 11.50,
-    "guenzburg": 11.50,
-    "leipheim": 10.90,
-    "krumbach": 9.90,
-    "donauwörth": 10.80,
-    "donauwoerth": 10.80,
-    "nördlingen": 9.90,
-    "augsburg": 12.80,
-    "neu-ulm": 12.50,
-    "ulm": 13.00,
-    "default": 10.50
+# Exakte Zuordnung: Welche Orte gehören zu welcher Region?
+REGION_ORTE = {
+    "dillingen": ["dillingen", "lauingen", "höchstädt", "wertingen", "gundelfingen"],
+    "günzburg": ["günzburg", "guenzburg", "leipheim", "krumbach", "burgau", "ichenhausen", "jettingen"],
+    "donauwörth": ["donauwörth", "donauwoerth", "nördlingen", "noerdlingen", "rain", "monheim", "wemding", "harburg"],
+    "augsburg": ["augsburg", "friedberg", "gersthofen", "stadtbergen", "neusaess", "neusäß", "königsbrunn", "bobingen"],
+    "neu-ulm": ["neu-ulm", "senden", "weißenhorn", "weissenhorn", "vöhringen", "illertissen"],
+    "ulm": ["ulm", "blaustein", "erbach", "langenau"],
 }
 
-ERLAUBTE_ORTE = [
-    "dillingen", "lauingen", "höchstädt", "wertingen", "gundelfingen",
-    "günzburg", "guenzburg", "leipheim", "krumbach", "burgau", "ichenhausen", "jettingen",
-    "donauwörth", "donauwoerth", "nördlingen", "noerdlingen", "rain", "monheim", "wemding", "harburg",
-    "augsburg", "friedberg", "gersthofen", "stadtbergen", "neusaess", "neusäß", "königsbrunn", "bobingen",
-    "neu-ulm", "senden", "weißenhorn", "weissenhorn", "vöhringen", "illertissen",
-    "ulm", "blaustein", "erbach", "langenau"
-]
+MIETSPIEGEL = {
+    "dillingen": 9.80, "lauingen": 9.50, "günzburg": 11.50, "guenzburg": 11.50,
+    "leipheim": 10.90, "krumbach": 9.90, "donauwörth": 10.80, "donauwoerth": 10.80,
+    "nördlingen": 9.90, "augsburg": 12.80, "neu-ulm": 12.50, "ulm": 13.00,
+    "default": 10.50
+}
 
 AUSSCHLUSS_KEYWORDS = [
     "entkernung", "abriss", "sanierungsbedürftig", "stark renovierungsbedürftig",
@@ -108,14 +101,13 @@ def hole_kleinanzeigen():
     angebote = []
     gesehene_links = set()
 
-    for label, url in SUCH_URLS:
-        label_lower = label.lower()
-        # Gezielter Filter aus dem Website-Button
-        if SCAN_REGION not in ("", "alle") and SCAN_REGION not in label_lower:
+    for label, region_key, typ_key, url in SUCH_URLS:
+        if SCAN_REGION not in ("", "alle") and SCAN_REGION != region_key:
             continue
-        if SCAN_TYP not in ("", "alle") and SCAN_TYP not in label_lower:
+        if SCAN_TYP not in ("", "alle") and SCAN_TYP != typ_key:
             continue
 
+        erlaubte_fuer_region = REGION_ORTE[region_key]
         print(f"Durchsuche {label} ...")
         try:
             resp = requests.get(url, headers=HEADERS, timeout=15)
@@ -157,8 +149,12 @@ def hole_kleinanzeigen():
             if any(kw in gesamt_text for kw in AUSSCHLUSS_KEYWORDS):
                 continue
 
+            if SCAN_SUCHE and SCAN_SUCHE not in gesamt_text:
+                continue
+
+            # Strenger Orts-Filter nur für die jeweilige Region
             gefundener_ort = None
-            for ort_name in ERLAUBTE_ORTE:
+            for ort_name in erlaubte_fuer_region:
                 if ort_name in gesamt_text:
                     gefundener_ort = ort_name.capitalize()
                     break
@@ -166,16 +162,20 @@ def hole_kleinanzeigen():
                 continue
 
             preis = extrahiere_preis(karte_text)
-            if not preis or preis > MAX_KAUFPREIS:
+            if not preis or preis > SCAN_MAX_PREIS:
+                continue
+
+            flaeche = extrahiere_flaeche(gesamt_text)
+            rendite = schaetze_rendite(preis, flaeche, gesamt_text)
+            if rendite < SCAN_MIN_RENDITE:
                 continue
 
             gesehene_links.add(voll_link)
-            flaeche = extrahiere_flaeche(gesamt_text)
-            rendite = schaetze_rendite(preis, flaeche, gesamt_text)
-
             angebote.append({
                 "titel": titel[:90],
                 "region": label,
+                "region_key": region_key,
+                "typ": typ_key,
                 "ort": gefundener_ort,
                 "preis": preis,
                 "flaeche_qm": flaeche,
@@ -201,7 +201,6 @@ def lade_verlauf():
 def aktualisiere_verlauf(neue_angebote):
     verlauf = lade_verlauf()
     index_nach_link = {eintrag.get("link"): eintrag for eintrag in verlauf if eintrag.get("link")}
-
     for item in neue_angebote:
         link = item.get("link")
         if not link:
@@ -222,7 +221,7 @@ def aktualisiere_verlauf(neue_angebote):
     return aktualisiert
 
 
-def sortiere_top(liste, limit=TOP_LIMIT):
+def sortiere_top(liste, limit):
     return sorted(
         liste,
         key=lambda x: (
@@ -239,7 +238,7 @@ def sende_telegram(top_angebote):
         return
 
     if not top_angebote:
-        nachricht = "ℹ️ *ImmoRadar Schwaben:* Heute wurden keine passenden Kleinanzeigen-Angebote gefunden."
+        nachricht = "ℹ️ *ImmoRadar Schwaben:* Keine passenden Angebote für deine Filter gefunden."
     else:
         nachricht = f"🏠 *ImmoRadar Schwaben – Deine Top {len(top_angebote)}:*\n\n"
         for idx, item in enumerate(top_angebote, 1):
@@ -264,17 +263,12 @@ def sende_telegram(top_angebote):
 
 
 if __name__ == "__main__":
-    print(f"Starte Kleinanzeigen-Scan (Region={SCAN_REGION}, Typ={SCAN_TYP})...")
+    print(f"Starte Scan (Region={SCAN_REGION}, Typ={SCAN_TYP}, MaxPreis={SCAN_MAX_PREIS}, MinRendite={SCAN_MIN_RENDITE}, Suche='{SCAN_SUCHE}', Limit={SCAN_LIMIT})")
     alle_treffer = hole_kleinanzeigen()
 
-    heute_tag = datetime.now().strftime("%Y-%m-%d")
     verlauf = aktualisiere_verlauf(alle_treffer)
-
-    top_heute = sortiere_top([a for a in alle_treffer if a.get("datum", "").startswith(heute_tag)], TOP_LIMIT)
-    if not top_heute:
-        top_heute = sortiere_top(alle_treffer, TOP_LIMIT)
-
-    top_gesamt = sortiere_top(verlauf, TOP_LIMIT)
+    top_heute = sortiere_top(alle_treffer, SCAN_LIMIT)
+    top_gesamt = sortiere_top(verlauf, 10)
 
     with open(HEUTE_DATEI, "w", encoding="utf-8") as f:
         json.dump(top_heute, f, ensure_ascii=False, indent=2)
@@ -282,5 +276,5 @@ if __name__ == "__main__":
     with open(GESAMT_DATEI, "w", encoding="utf-8") as f:
         json.dump(top_gesamt, f, ensure_ascii=False, indent=2)
 
-    print(f"Letzter Scan Top {TOP_LIMIT}: {len(top_heute)} | Gesamt Top {TOP_LIMIT}: {len(top_gesamt)}")
+    print(f"Letzter Scan: {len(top_heute)} Treffer | Gesamt: {len(top_gesamt)} | Verlauf: {len(verlauf)}")
     sende_telegram(top_heute)
