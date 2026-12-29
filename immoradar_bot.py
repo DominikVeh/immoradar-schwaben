@@ -247,3 +247,56 @@ def sortiere_top(liste, limit):
             x.get("rendite_prozent") or 0.0,
             -(x.get("preis") or 999999999),
         ),
+        reverse=True,
+    )[:limit]
+
+
+def sende_telegram(top_angebote):
+    if not SEND_TELEGRAM:
+        print("Telegram-Versand für diesen Live-Scan übersprungen.")
+        return
+
+    if not top_angebote:
+        nachricht = "ℹ️ *ImmoRadar Schwaben:* Keine passenden Angebote für deine Filter gefunden."
+    else:
+        nachricht = f"🏠 *ImmoRadar Schwaben – Deine Top {len(top_angebote)}:*\n\n"
+        for idx, item in enumerate(top_angebote, 1):
+            preis_str = f"{item['preis']:,} €".replace(",", ".")
+            flaeche_str = f"{item['flaeche_qm']} m²" if item["flaeche_qm"] else "k. A."
+            nachricht += (
+                f"*{idx}. {item['titel']}*\n"
+                f"📍 {item['ort']} ({item['region']})\n"
+                f"💰 Preis: {preis_str} | 📐 {flaeche_str}\n"
+                f"📈 Gesch. Rendite: {item['rendite_prozent']} %\n"
+                f"🔗 [Direkt zum Inserat]({item['link']})\n\n"
+            )
+
+    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
+    resp = requests.post(url, data={
+        "chat_id": TELEGRAM_CHAT_ID,
+        "text": nachricht,
+        "parse_mode": "Markdown",
+        "disable_web_page_preview": False
+    })
+    print("Telegram-Antwort:", resp.status_code, resp.text)
+
+
+if __name__ == "__main__":
+    print(
+        f"Starte Scan (Region={SCAN_REGION}, Typ={SCAN_TYP}, MaxPreis={SCAN_MAX_PREIS}, "
+        f"MinRendite={SCAN_MIN_RENDITE}, Suche='{SCAN_SUCHE}', Limit={SCAN_LIMIT})"
+    )
+    alle_treffer = hole_kleinanzeigen()
+
+    verlauf = aktualisiere_verlauf(alle_treffer)
+    top_heute = sortiere_top(alle_treffer, SCAN_LIMIT)
+    top_gesamt = sortiere_top(verlauf, 10)
+
+    with open(HEUTE_DATEI, "w", encoding="utf-8") as f:
+        json.dump(top_heute, f, ensure_ascii=False, indent=2)
+
+    with open(GESAMT_DATEI, "w", encoding="utf-8") as f:
+        json.dump(top_gesamt, f, ensure_ascii=False, indent=2)
+
+    print(f"Letzter Scan: {len(top_heute)} Treffer | Gesamt: {len(top_gesamt)} | Verlauf: {len(verlauf)}")
+    sende_telegram(top_heute)
