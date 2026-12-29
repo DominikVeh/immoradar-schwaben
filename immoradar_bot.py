@@ -6,18 +6,22 @@ import requests
 from bs4 import BeautifulSoup
 
 # ==========================================
-# KONFIGURATION (aus GitHub Secrets)
+# KONFIGURATION
 # ==========================================
 TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
+SCAN_REGION = os.environ.get("SCAN_REGION", "alle").strip().lower()
+SCAN_TYP = os.environ.get("SCAN_TYP", "alle").strip().lower()
+SEND_TELEGRAM = os.environ.get("SEND_TELEGRAM", "true").strip().lower() == "true"
+
 MAX_KAUFPREIS = 350000
+TOP_LIMIT = 10  # Statt 3 jetzt Top 10!
 
 VERLAUF_DATEI = "angebote_verlauf.json"
 HEUTE_DATEI = "angebote.json"
 GESAMT_DATEI = "angebote_gesamt.json"
 
-# Kleinanzeigen-Such-URLs für deine 6 Zielregionen (Eigentumswohnungen & Häuser zum Kauf)
 SUCH_URLS = [
     ("Dillingen (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/dillingen-donau/c196l7063r20"),
     ("Günzburg (ETW)", "https://www.kleinanzeigen.de/s-wohnung-kaufen/guenzburg/c196l7024r20"),
@@ -33,7 +37,6 @@ SUCH_URLS = [
     ("Ulm (Haus)", "https://www.kleinanzeigen.de/s-haus-kaufen/ulm/c208l9341r20"),
 ]
 
-# Regionaler Mietspiegel (€/m² kalt) inkl. Augsburg, Neu-Ulm & Ulm
 MIETSPIEGEL = {
     "dillingen": 9.80,
     "lauingen": 9.50,
@@ -50,7 +53,6 @@ MIETSPIEGEL = {
     "default": 10.50
 }
 
-# Strenger Orts-Filter (filtert fremde überregionale Top-Anzeigen heraus)
 ERLAUBTE_ORTE = [
     "dillingen", "lauingen", "höchstädt", "wertingen", "gundelfingen",
     "günzburg", "guenzburg", "leipheim", "krumbach", "burgau", "ichenhausen", "jettingen",
@@ -60,7 +62,6 @@ ERLAUBTE_ORTE = [
     "ulm", "blaustein", "erbach", "langenau"
 ]
 
-# "Keine Schrottbuden"-Filter
 AUSSCHLUSS_KEYWORDS = [
     "entkernung", "abriss", "sanierungsbedürftig", "stark renovierungsbedürftig",
     "kernsanierung", "schrott", "handwerkerobjekt", "abbruchobjekt",
@@ -108,6 +109,13 @@ def hole_kleinanzeigen():
     gesehene_links = set()
 
     for label, url in SUCH_URLS:
+        label_lower = label.lower()
+        # Gezielter Filter aus dem Website-Button
+        if SCAN_REGION not in ("", "alle") and SCAN_REGION not in label_lower:
+            continue
+        if SCAN_TYP not in ("", "alle") and SCAN_TYP not in label_lower:
+            continue
+
         print(f"Durchsuche {label} ...")
         try:
             resp = requests.get(url, headers=HEADERS, timeout=15)
@@ -146,11 +154,9 @@ def hole_kleinanzeigen():
 
             gesamt_text = f"{titel} {karte_text}".lower()
 
-            # Schrottbuden- & Suchgesuche-Filter
             if any(kw in gesamt_text for kw in AUSSCHLUSS_KEYWORDS):
                 continue
 
-            # Echter Orts-Filter
             gefundener_ort = None
             for ort_name in ERLAUBTE_ORTE:
                 if ort_name in gesamt_text:
@@ -216,7 +222,7 @@ def aktualisiere_verlauf(neue_angebote):
     return aktualisiert
 
 
-def sortiere_top3(liste):
+def sortiere_top(liste, limit=TOP_LIMIT):
     return sorted(
         liste,
         key=lambda x: (
@@ -224,14 +230,18 @@ def sortiere_top3(liste):
             -(x.get("preis") or 999999999),
         ),
         reverse=True,
-    )[:3]
+    )[:limit]
 
 
 def sende_telegram(top_angebote):
+    if not SEND_TELEGRAM:
+        print("Telegram-Versand für diesen Live-Scan übersprungen.")
+        return
+
     if not top_angebote:
         nachricht = "ℹ️ *ImmoRadar Schwaben:* Heute wurden keine passenden Kleinanzeigen-Angebote gefunden."
     else:
-        nachricht = "🏠 *ImmoRadar Schwaben – Deine Top 3 heute (Kleinanzeigen):*\n\n"
+        nachricht = f"🏠 *ImmoRadar Schwaben – Deine Top {len(top_angebote)}:*\n\n"
         for idx, item in enumerate(top_angebote, 1):
             preis_str = f"{item['preis']:,} €".replace(",", ".")
             flaeche_str = f"{item['flaeche_qm']} m²" if item["flaeche_qm"] else "k. A."
@@ -254,26 +264,23 @@ def sende_telegram(top_angebote):
 
 
 if __name__ == "__main__":
-    print("Starte direkten Kleinanzeigen-Scan...")
+    print(f"Starte Kleinanzeigen-Scan (Region={SCAN_REGION}, Typ={SCAN_TYP})...")
     alle_treffer = hole_kleinanzeigen()
 
     heute_tag = datetime.now().strftime("%Y-%m-%d")
     verlauf = aktualisiere_verlauf(alle_treffer)
 
-    top3_heute = sortiere_top3([a for a in alle_treffer if a.get("datum", "").startswith(heute_tag)])
-    if not top3_heute:
-        top3_heute = sortiere_top3(alle_treffer)
+    top_heute = sortiere_top([a for a in alle_treffer if a.get("datum", "").startswith(heute_tag)], TOP_LIMIT)
+    if not top_heute:
+        top_heute = sortiere_top(alle_treffer, TOP_LIMIT)
 
-    top3_gesamt = sortiere_top3(verlauf)
+    top_gesamt = sortiere_top(verlauf, TOP_LIMIT)
 
     with open(HEUTE_DATEI, "w", encoding="utf-8") as f:
-        json.dump(top3_heute, f, ensure_ascii=False, indent=2)
+        json.dump(top_heute, f, ensure_ascii=False, indent=2)
 
     with open(GESAMT_DATEI, "w", encoding="utf-8") as f:
-        json.dump(top3_gesamt, f, ensure_ascii=False, indent=2)
+        json.dump(top_gesamt, f, ensure_ascii=False, indent=2)
 
-    print(f"Heute Top 3: {len(top3_heute)} | Gesamt Top 3: {len(top3_gesamt)}")
-    for a in top3_heute:
-        print(f"- {a['titel']} | {a['ort']} | {a['preis']} € | {a['rendite_prozent']} % -> {a['link']}")
-
-    sende_telegram(top3_heute)
+    print(f"Letzter Scan Top {TOP_LIMIT}: {len(top_heute)} | Gesamt Top {TOP_LIMIT}: {len(top_gesamt)}")
+    sende_telegram(top_heute)
