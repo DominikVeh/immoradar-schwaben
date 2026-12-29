@@ -1,29 +1,5 @@
 [
   {
-    "titel": "MIAMI BEACH LODGE – 96 m² | voll möbliert & Schlüsselfertig!",
-    "region": "Augsburg (Haus)",
-    "region_key": "augsburg",
-    "typ": "haus",
-    "ort": "Augsburg",
-    "preis": 239700,
-    "flaeche_qm": 96.0,
-    "rendite_prozent": 5.05,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/miami-beach-lodge-96-m-voll-moebliert-schluesselfertig-/3261910814-208-7138",
-    "datum": "2026-12-29 20:29"
-  },
-  {
-    "titel": "48m² Tiny House | barrierefrei | voll ausgestattet | schlüsselfertig",
-    "region": "Augsburg (Haus)",
-    "region_key": "augsburg",
-    "typ": "haus",
-    "ort": "Augsburg",
-    "preis": 135000,
-    "flaeche_qm": 48.0,
-    "rendite_prozent": 4.48,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/48m-tiny-house-barrierefrei-voll-ausgestattet-schluesselfertig/3261660717-208-7138",
-    "datum": "2026-12-29 20:29"
-  },
-  {
     "titel": "Zentrale 3-Zimmer Wohnung in Kriegshaber",
     "region": "Augsburg (ETW)",
     "region_key": "augsburg",
@@ -33,7 +9,7 @@
     "flaeche_qm": 75.0,
     "rendite_prozent": 4.35,
     "link": "https://www.kleinanzeigen.de/s-anzeige/zentrale-3-zimmer-wohnung-in-kriegshaber/3471939764-196-7529",
-    "datum": "2026-12-29 20:29"
+    "datum": "2026-12-29 21:02"
   },
   {
     "titel": "Schorer-Immobilien: Gepflegte Kapitalanlage mit Fernblick in Augsburg-Haunstetten",
@@ -45,18 +21,90 @@
     "flaeche_qm": 55.0,
     "rendite_prozent": 4.25,
     "link": "https://www.kleinanzeigen.de/s-anzeige/schorer-immobilien-gepflegte-kapitalanlage-mit-fernblick-in-augsburg-haunstetten/3573244396-196-7531",
-    "datum": "2026-12-29 20:29"
+    "datum": "2026-12-29 21:02"
   },
   {
-    "titel": "2-Zimmer-Wohnung mit guter Infrastruktur",
+    "titel": "Vermietete 3 Zimmer Wohnung in Augsburg Oberhausen",
     "region": "Augsburg (ETW)",
     "region_key": "augsburg",
     "typ": "etw",
     "ort": "Augsburg",
-    "preis": 189000,
-    "flaeche_qm": 59.0,
-    "rendite_prozent": 3.93,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-guter-infrastruktur/3555777407-196-7519",
-    "datum": "2026-12-29 20:29"
+    "preis": 249000,
+    "flaeche_qm": 62.9,
+    "rendite_prozent": 3.88,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-3-zimmer-wohnung-in-augsburg-oberhausen/3559513591-196-7528",
+    "datum": "2026-12-29 21:02"
+  },
+  {
+    "titel": "Gemütliche Stadtwohnung im beliebten Stadtjägerviertel",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 169000,
+    "flaeche_qm": 39.71,
+    "rendite_prozent": 3.61,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-stadtwohnung-im-beliebten-stadtjaegerviertel/3545808052-196-7527",
+    "datum": "2026-12-29 21:02"
+  },
+  {
+    "titel": "Großzügige 2-Zimmer-Wohnung mit zwei Balkonen und TG-Stellplatz in Königsbrunn *Provisions",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Königsbrunn",
+    "preis": 282000,
+    "flaeche_qm": 79.68,
+    "rendite_prozent": 3.56,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-2-zimmer-wohnung-mit-zwei-balkonen-und-tg-stellplatz-in-koenigsbrunn-provisionsfrei-/3608953895-196-7034",
+    "datum": "2026-12-29 21:02"
+  },
+  {
+    "titel": "Attraktive 2-Zimmer-Wohnung mit Balkon im begehrten Stadtteil Göggingen",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 246000,
+    "flaeche_qm": 54.21,
+    "rendite_prozent": 3.38,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-2-zimmer-wohnung-mit-balkon-im-begehrten-stadtteil-goeggingen/3574259695-196-7532",
+    "datum": "2026-12-29 21:02"
+  },
+  {
+    "titel": "Attraktive Lage nahe Uniklinik – 1-Zimmer-Apartment mit Ausblick im 8. OG *Provisionsfrei*",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Neusäß",
+    "preis": 128900,
+    "flaeche_qm": 33.16,
+    "rendite_prozent": 3.24,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-lage-nahe-uniklinik-1-zimmer-apartment-mit-ausblick-im-8-og-provisionsfrei-/3608954857-196-7051",
+    "datum": "2026-12-29 21:02"
+  },
+  {
+    "titel": "Katip | Perfekte Stadtwohnung im beliebten Augsburger Antonsviertel",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 215000,
+    "flaeche_qm": 43.0,
+    "rendite_prozent": 3.07,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/katip-perfekte-stadtwohnung-im-beliebten-augsburger-antonsviertel/3586923555-196-7525",
+    "datum": "2026-12-29 21:02"
+  },
+  {
+    "titel": "Gartenwohnung in Friedberg bei Augsburg kaufen – eigener Garten und Südwestterrasse",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 215000,
+    "flaeche_qm": 37.0,
+    "rendite_prozent": 2.64,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/gartenwohnung-in-friedberg-bei-augsburg-kaufen-eigener-garten-und-suedwestterrasse/3585759486-196-7138",
+    "datum": "2026-12-29 21:02"
   }
 ]
