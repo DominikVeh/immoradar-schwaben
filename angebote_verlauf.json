@@ -9,7 +9,7 @@
     "flaeche_qm": 84.0,
     "rendite_prozent": 4.78,
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-kapitalanlage-in-augsburg-kriegshaber-84-m-mit-balkon-bereits-vermietet/3556953399-196-7529",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -77,7 +77,7 @@
     "flaeche_qm": 39.71,
     "rendite_prozent": 3.61,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-stadtwohnung-im-beliebten-stadtjaegerviertel/3545808052-196-7527",
-    "datum": "2026-12-29 21:04",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -130,15 +130,15 @@
   },
   {
     "titel": "4-Zimmer-Eigentumswohnung mit großzügigem Gartenanteil in Neu-Ulm/Burlafingen!",
-    "region": "Ulm (ETW)",
-    "region_key": "ulm",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
     "typ": "etw",
-    "ort": "Ulm",
+    "ort": "Neu-ulm",
     "preis": 325000,
     "flaeche_qm": 100.55,
     "rendite_prozent": 4.64,
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-eigentumswohnung-mit-grosszuegigem-gartenanteil-in-neu-ulm-burlafingen-/3596149756-196-6682",
-    "datum": "2026-12-29 19:27",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -151,7 +151,7 @@
     "flaeche_qm": 66.39,
     "rendite_prozent": 4.16,
     "link": "https://www.kleinanzeigen.de/s-anzeige/ulm-3-5-zimmer-wohnung-mit-ueberdachter-loggia-pkw-stellplatz/3542176144-196-9343",
-    "datum": "2026-12-29 19:27",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -223,7 +223,7 @@
     "flaeche_qm": 75.0,
     "rendite_prozent": 4.35,
     "link": "https://www.kleinanzeigen.de/s-anzeige/zentrale-3-zimmer-wohnung-in-kriegshaber/3471939764-196-7529",
-    "datum": "2026-12-29 21:04",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-27"
   },
   {
@@ -258,7 +258,7 @@
     "flaeche_qm": 54.21,
     "rendite_prozent": 3.38,
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-2-zimmer-wohnung-mit-balkon-im-begehrten-stadtteil-goeggingen/3574259695-196-7532",
-    "datum": "2026-12-29 21:04",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-28"
   },
   {
@@ -271,7 +271,7 @@
     "flaeche_qm": 33.16,
     "rendite_prozent": 3.24,
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-lage-nahe-uniklinik-1-zimmer-apartment-mit-ausblick-im-8-og-provisionsfrei-/3608954857-196-7051",
-    "datum": "2026-12-29 21:04",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-28"
   },
   {
@@ -289,13 +289,15 @@
   },
   {
     "titel": "Helle 2-Zimmer-Wohnung mit Terrasse und Gartenanteil in Senden-Ay",
-    "region": "Ulm (ETW)",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
+    "typ": "etw",
     "ort": "Senden",
     "preis": 214000,
     "flaeche_qm": 57.0,
     "rendite_prozent": 3.36,
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-wohnung-mit-terrasse-und-gartenanteil-in-senden-ay/3609080426-196-6688",
-    "datum": "2026-12-29 08:06",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-28"
   },
   {
@@ -321,7 +323,7 @@
     "flaeche_qm": 62.9,
     "rendite_prozent": 3.88,
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-3-zimmer-wohnung-in-augsburg-oberhausen/3559513591-196-7528",
-    "datum": "2026-12-29 21:04",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -334,7 +336,7 @@
     "flaeche_qm": 43.0,
     "rendite_prozent": 3.07,
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-perfekte-stadtwohnung-im-beliebten-augsburger-antonsviertel/3586923555-196-7525",
-    "datum": "2026-12-29 21:04",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -347,7 +349,7 @@
     "flaeche_qm": 55.0,
     "rendite_prozent": 4.25,
     "link": "https://www.kleinanzeigen.de/s-anzeige/schorer-immobilien-gepflegte-kapitalanlage-mit-fernblick-in-augsburg-haunstetten/3573244396-196-7531",
-    "datum": "2026-12-29 21:04",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -387,15 +389,15 @@
   },
   {
     "titel": "Sofort bezugsfrei - Gepflegte 1-Zimmer-Wohnung mit Balkon und Stellplatz in zentraler Lage",
-    "region": "Ulm (ETW)",
-    "region_key": "ulm",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
     "typ": "etw",
-    "ort": "Ulm",
+    "ort": "Neu-ulm",
     "preis": 129000,
     "flaeche_qm": 30.0,
     "rendite_prozent": 3.49,
     "link": "https://www.kleinanzeigen.de/s-anzeige/sofort-bezugsfrei-gepflegte-1-zimmer-wohnung-mit-balkon-und-stellplatz-in-zentraler-lage-neu-ulms/3574196135-196-6681",
-    "datum": "2026-12-29 19:27",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -408,7 +410,7 @@
     "flaeche_qm": 37.0,
     "rendite_prozent": 2.64,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gartenwohnung-in-friedberg-bei-augsburg-kaufen-eigener-garten-und-suedwestterrasse/3585759486-196-7138",
-    "datum": "2026-12-29 21:04",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -608,15 +610,15 @@
   },
   {
     "titel": "Wohnen mit Blick ins Grüne – 3-Zimmer-Wohnung mit Einbauküche und Südbalkon in der Parksta",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (ETW)",
+    "region_key": "donauwörth",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Nördlingen",
     "preis": 195000,
     "flaeche_qm": 72.25,
     "rendite_prozent": 4.4,
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-mit-blick-ins-gruene-3-zimmer-wohnung-mit-einbaukueche-und-suedbalkon-in-der-parkstadt/3609258683-196-7157",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -642,7 +644,7 @@
     "flaeche_qm": 75.0,
     "rendite_prozent": 4.1,
     "link": "https://www.kleinanzeigen.de/s-anzeige/ein-ort-zum-wohlfuehlen-gemuetliche-4-zimmer-wohnung-mit-balkon/3335255012-196-7113",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -655,20 +657,20 @@
     "flaeche_qm": 80.8,
     "rendite_prozent": 3.92,
     "link": "https://www.kleinanzeigen.de/s-anzeige/galerie-der-wohnfreude-3-5-zimmer-eigentumswohnung-in-lauingen/3556885842-196-7105",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "Kleine Wohnung, großes Potenzial! 1,5-Zimmer-Wohnung mit Südbalkon in Günzburg zu verkaufe",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Günzburg",
     "preis": 122000,
     "flaeche_qm": 41.0,
     "rendite_prozent": 4.64,
     "link": "https://www.kleinanzeigen.de/s-anzeige/kleine-wohnung-grosses-potenzial-1-5-zimmer-wohnung-mit-suedbalkon-in-guenzburg-zu-verkaufen-/3599054502-196-6712",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -694,20 +696,20 @@
     "flaeche_qm": 92.38,
     "rendite_prozent": 4.12,
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-im-stadtkern-der-stadt-dillingen-a-d-donau/3573581635-196-7106",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "Rollstuhlgerechtes Wohnen in attraktiver Lage",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Burgau",
     "preis": 270000,
     "flaeche_qm": 87.0,
     "rendite_prozent": 4.06,
     "link": "https://www.kleinanzeigen.de/s-anzeige/rollstuhlgerechtes-wohnen-in-attraktiver-lage/3559451896-196-6711",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -725,67 +727,67 @@
   },
   {
     "titel": "In Günzburg, zentral gelegene, gepflegte 3,5-Zimmer-Etagenwohnung mit Loggia + Garage!",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Günzburg",
     "preis": 239000,
     "flaeche_qm": 84.0,
     "rendite_prozent": 4.85,
     "link": "https://www.kleinanzeigen.de/s-anzeige/in-guenzburg-zentral-gelegene-gepflegte-3-5-zimmer-etagenwohnung-mit-loggia-garage-/3596041680-196-6712",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "Gemütliche 2 Zimmer Wohnung mit Wohlfühlfaktor in Günzburg",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Günzburg",
     "preis": 185000,
     "flaeche_qm": 59.0,
     "rendite_prozent": 4.4,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-2-zimmer-wohnung-mit-wohlfuehlfaktor-in-guenzburg/3527213597-196-6712",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "Moderne 2-Zimmer-Neubauwohnung mit großem Balkon in Günzburg",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Günzburg",
     "preis": 325496,
     "flaeche_qm": 52.81,
     "rendite_prozent": 2.24,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zimmer-neubauwohnung-mit-grossem-balkon-in-guenzburg/3606356668-196-6712",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "3-Zimmer-Wohnung mit Südwestbalkon und Aufzug – Raum für Ihre Ideen in Günzburg",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Günzburg",
     "preis": 234000,
     "flaeche_qm": 77.0,
     "rendite_prozent": 4.54,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-suedwestbalkon-und-aufzug-raum-fuer-ihre-ideen-in-guenzburg/3594829684-196-6712",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "Großzügige Maisonette-Wohnung mit Wintergarten, Terrasse, Gartenfläche & weiteren Nutzfläc",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (ETW)",
+    "region_key": "donauwörth",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Nördlingen",
     "preis": 295000,
     "flaeche_qm": 159.67,
     "rendite_prozent": 6.43,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-maisonette-wohnung-mit-wintergarten-terrasse-gartenflaeche-weiteren-nutzflaechen/3606204245-196-7157",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -811,7 +813,7 @@
     "flaeche_qm": 50.25,
     "rendite_prozent": 3.19,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zimmer-wohnung-in-dillingen-zu-verkaufen-/3605699501-196-7113",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -954,7 +956,7 @@
     "flaeche_qm": 56.37,
     "rendite_prozent": 3.33,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-zuhause-oder-lohnende-kapitalanlage-2-zimmer-in-lauingen/3600577656-196-7105",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -967,7 +969,7 @@
     "flaeche_qm": 85.44,
     "rendite_prozent": 4.24,
     "link": "https://www.kleinanzeigen.de/s-anzeige/lichtdurchflutete-4-zimmer-wohnung-mit-balkon-ideal-fuer-familien-und-kapitalanleger/3509322474-196-7105",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -980,7 +982,7 @@
     "flaeche_qm": 55.0,
     "rendite_prozent": 3.65,
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-modernisierte-2-zkb-erdgeschosswohnung-in-beliebter-lage-von-dillingen-an-der-donau/3363633124-196-7106",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -993,7 +995,7 @@
     "flaeche_qm": 45.68,
     "rendite_prozent": 3.2,
     "link": "https://www.kleinanzeigen.de/s-anzeige/kernsanierte-2-zkb-dachgeschosswohnung-mit-balkon-in-dillingen-a-d-donau-zu-verkaufen-/3599040889-196-7106",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1006,7 +1008,7 @@
     "flaeche_qm": 85.0,
     "rendite_prozent": 4.42,
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnung-ca-85-m-mit-balkon-badewanne-und-keller/3592764435-196-7105",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1019,7 +1021,7 @@
     "flaeche_qm": 57.6,
     "rendite_prozent": 3.57,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-wertig-sanierte-2-zkb-dg-in-ruhiger-lage-dillingens/3552198488-196-7106",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1032,7 +1034,7 @@
     "flaeche_qm": 51.0,
     "rendite_prozent": 3.48,
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-eigentumswohnung-in-lauingen/3538877693-196-7105",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1045,7 +1047,7 @@
     "flaeche_qm": 79.4,
     "rendite_prozent": 2.96,
     "link": "https://www.kleinanzeigen.de/s-anzeige/neubau-moderne-helle-wohnung-mit-terrasse-in-dillingen/3387213958-196-7106",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1058,7 +1060,7 @@
     "flaeche_qm": 54.0,
     "rendite_prozent": 2.89,
     "link": "https://www.kleinanzeigen.de/s-anzeige/einzigartige-zentrale-2-zimmer-wohnung-in-dillingen-zu-verkaufen-/3387165818-196-7106",
-    "datum": "2026-12-29 21:08",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1085,6 +1087,240 @@
     "rendite_prozent": 3.23,
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnbaugrundstueck-mit-tiny-house-in-attraktiver-ortsrandlage-von-lutzingen/3575146891-208-7104",
     "datum": "2026-12-29 21:08",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Charmante 3-Zimmer-Eigentumswohnung im Baudenkmal in Ichenhausen *PROVISIONSFREI*",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Ichenhausen",
+    "preis": 60000,
+    "flaeche_qm": 69.0,
+    "rendite_prozent": 14.49,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-3-zimmer-eigentumswohnung-im-baudenkmal-in-ichenhausen-provisionsfrei-/3583523572-196-6706",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "3 Zimmer Wohnung in TOP Lage in Leipheim provisionsfrei",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Leipheim",
+    "preis": 310000,
+    "flaeche_qm": 84.0,
+    "rendite_prozent": 3.54,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-in-top-lage-in-leipheim-provisionsfrei/3605621386-196-6703",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Schöne Seniorenwohnung in Burgau",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Burgau",
+    "preis": 179000,
+    "flaeche_qm": 42.5,
+    "rendite_prozent": 2.99,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/schoene-seniorenwohnung-in-burgau/3576881479-196-6711",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Über den Dächern von Günzburg! 3-Zimmer-Wohnung mit Loggia und Gestaltungspotenzial zu ver",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Günzburg",
+    "preis": 249000,
+    "flaeche_qm": 83.76,
+    "rendite_prozent": 4.64,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/ueber-den-daechern-von-guenzburg-3-zimmer-wohnung-mit-loggia-und-gestaltungspotenzial-zu-verkaufen-/3589866672-196-6712",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "3 Zimmer Eigentumswohnung in Leipheim",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Leipheim",
+    "preis": 220000,
+    "flaeche_qm": 69.0,
+    "rendite_prozent": 4.1,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-eigentumswohnung-in-leipheim/3599916819-196-6703",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Kapitalanlage - Attraktive Seniorenwohnung im Zentrum",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Günzburg",
+    "preis": 192500,
+    "flaeche_qm": 37.0,
+    "rendite_prozent": 2.65,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/kapitalanlage-attraktive-seniorenwohnung-im-zentrum/3570008189-196-6712",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Schöne 3-Zimmer Wohnung in Traumlage mit Balkon und Tiefgaragenstellplatz",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Günzburg",
+    "preis": 327000,
+    "flaeche_qm": 87.3,
+    "rendite_prozent": 3.68,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/schoene-3-zimmer-wohnung-in-traumlage-mit-balkon-und-tiefgaragenstellplatz/3569492350-196-6712",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "3-Zimmer Maisonette-Wohnung in 89312 Günzburg",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Günzburg",
+    "preis": 238000,
+    "flaeche_qm": 72.0,
+    "rendite_prozent": 4.17,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-maisonette-wohnung-in-89312-guenzburg/3569674308-196-6712",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "1-Zimmer-Wohnung in Günzburg",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Günzburg",
+    "preis": 139000,
+    "flaeche_qm": 35.0,
+    "rendite_prozent": 3.47,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-wohnung-in-guenzburg/3539871596-196-6712",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "AM KAIBACH - Hochwertige Neubauwohnung in exklusiver Lage von Donauwörth",
+    "region": "Donauwörth (ETW)",
+    "region_key": "donauwörth",
+    "typ": "etw",
+    "ort": "Donauwörth",
+    "preis": 266960,
+    "flaeche_qm": 47.0,
+    "rendite_prozent": 2.28,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593535524-196-7157",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "AM KAIBACH - Hochwertige Neubauwohnung in exklusiver Lage von Donauwörth",
+    "region": "Donauwörth (ETW)",
+    "region_key": "donauwörth",
+    "typ": "etw",
+    "ort": "Donauwörth",
+    "preis": 274550,
+    "flaeche_qm": 47.5,
+    "rendite_prozent": 2.24,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593531243-196-7157",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "AM KAIBACH - Hochwertige Neubauwohnung in exklusiver Lage von Donauwörth",
+    "region": "Donauwörth (ETW)",
+    "region_key": "donauwörth",
+    "typ": "etw",
+    "ort": "Donauwörth",
+    "preis": 279650,
+    "flaeche_qm": 47.0,
+    "rendite_prozent": 2.18,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593524562-196-7157",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "360° | SOFORT FREI!\n5-Zimmer-Wohnung mit Garage im Zentrum von Neu-Ulm.",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
+    "typ": "etw",
+    "ort": "Neu-ulm",
+    "preis": 315000,
+    "flaeche_qm": 105.0,
+    "rendite_prozent": 5.0,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/360-sofort-frei-5-zimmer-wohnung-mit-garage-im-zentrum-von-neu-ulm-/3568522386-196-6681",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Kompakte Kapitalanlage - Zentral in Neu-Ulm",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
+    "typ": "etw",
+    "ort": "Neu-ulm",
+    "preis": 168300,
+    "flaeche_qm": 23.43,
+    "rendite_prozent": 2.09,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/kompakte-kapitalanlage-zentral-in-neu-ulm/3500636436-196-6681",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "* Lichtdurchflutete 4-Zimmer-Wohnung in zentraler Lage von Neu-Ulm - umfangreich modernisi",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
+    "typ": "etw",
+    "ort": "Neu-ulm",
+    "preis": 262000,
+    "flaeche_qm": 76.0,
+    "rendite_prozent": 4.35,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/-lichtdurchflutete-4-zimmer-wohnung-in-zentraler-lage-von-neu-ulm-umfangreich-modernisiert-und-gepflegt-/3452083618-196-6681",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Außergewöhnliche 2-Zimmer-Wohnung mit tollen Panoramafenster und Loggia im Zentrum von Sen",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
+    "typ": "etw",
+    "ort": "Senden",
+    "preis": 259000,
+    "flaeche_qm": 66.73,
+    "rendite_prozent": 3.25,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/aussergewoehnliche-2-zimmer-wohnung-mit-tollen-panoramafenster-und-loggia-im-zentrum-von-senden-/3520304275-196-6688",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Großzügige 4-Zimmer-Wohnung in Erbach-Dellmensingen",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Erbach",
+    "preis": 299000,
+    "flaeche_qm": 105.57,
+    "rendite_prozent": 4.45,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-4-zimmer-wohnung-in-erbach-dellmensingen/3605861473-196-8684",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "360° I Attraktive Wohnung in der beliebten Ulmer Weststadt – zentral wohnen und kurze Wege",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Ulm",
+    "preis": 199000,
+    "flaeche_qm": 68.0,
+    "rendite_prozent": 5.33,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/360-i-attraktive-wohnung-in-der-beliebten-ulmer-weststadt-zentral-wohnen-und-kurze-wege-geniessen/3580553698-196-9344",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   }
 ]

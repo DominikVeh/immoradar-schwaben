@@ -24,6 +24,19 @@
     "erstmal_gesehen": "2026-12-29"
   },
   {
+    "titel": "Charmante 3-Zimmer-Eigentumswohnung im Baudenkmal in Ichenhausen *PROVISIONSFREI*",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Ichenhausen",
+    "preis": 60000,
+    "flaeche_qm": 69.0,
+    "rendite_prozent": 14.49,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-3-zimmer-eigentumswohnung-im-baudenkmal-in-ichenhausen-provisionsfrei-/3583523572-196-6706",
+    "datum": "2026-12-29 21:10",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
     "titel": "Vermietete 3,5-Zimmer-Wohnung mit 86 m² und offener Küche in Schelklingen",
     "region": "Ulm (ETW)",
     "ort": "Ulm",
@@ -49,15 +62,15 @@
   },
   {
     "titel": "Großzügige Maisonette-Wohnung mit Wintergarten, Terrasse, Gartenfläche & weiteren Nutzfläc",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (ETW)",
+    "region_key": "donauwörth",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Nördlingen",
     "preis": 295000,
     "flaeche_qm": 159.67,
     "rendite_prozent": 6.43,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-maisonette-wohnung-mit-wintergarten-terrasse-gartenflaeche-weiteren-nutzflaechen/3606204245-196-7157",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:10",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -108,17 +121,6 @@
     "rendite_prozent": 5.76,
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-dachgeschosswohnung-mit-garage-in-westerstetten-vermietet-/3516099950-196-8690",
     "datum": "2026-12-29 19:27",
-    "erstmal_gesehen": "2026-12-26"
-  },
-  {
-    "titel": "große 2-Zimmer-Wohnung in zentralerLage",
-    "region": "Augsburg (ETW)",
-    "ort": "Augsburg",
-    "preis": 275000,
-    "flaeche_qm": 95.0,
-    "rendite_prozent": 5.31,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/grosse-2-zimmer-wohnung-in-zentralerlage/3580202491-196-7524",
-    "datum": "2026-12-27 18:53",
     "erstmal_gesehen": "2026-12-26"
   }
 ]
