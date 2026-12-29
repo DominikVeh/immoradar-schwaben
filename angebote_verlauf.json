@@ -642,7 +642,7 @@
     "flaeche_qm": 75.0,
     "rendite_prozent": 4.1,
     "link": "https://www.kleinanzeigen.de/s-anzeige/ein-ort-zum-wohlfuehlen-gemuetliche-4-zimmer-wohnung-mit-balkon/3335255012-196-7113",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:06",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -655,7 +655,7 @@
     "flaeche_qm": 80.8,
     "rendite_prozent": 3.92,
     "link": "https://www.kleinanzeigen.de/s-anzeige/galerie-der-wohnfreude-3-5-zimmer-eigentumswohnung-in-lauingen/3556885842-196-7105",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:06",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -694,7 +694,7 @@
     "flaeche_qm": 92.38,
     "rendite_prozent": 4.12,
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-im-stadtkern-der-stadt-dillingen-a-d-donau/3573581635-196-7106",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:06",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -811,7 +811,7 @@
     "flaeche_qm": 50.25,
     "rendite_prozent": 3.19,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zimmer-wohnung-in-dillingen-zu-verkaufen-/3605699501-196-7113",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-29 21:06",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -942,6 +942,149 @@
     "rendite_prozent": 4.48,
     "link": "https://www.kleinanzeigen.de/s-anzeige/48m-tiny-house-barrierefrei-voll-ausgestattet-schluesselfertig/3261660717-208-7138",
     "datum": "2026-12-29 20:29",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Gemütliches Zuhause oder lohnende Kapitalanlage – \n2 Zimmer in Lauingen",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 199000,
+    "flaeche_qm": 56.37,
+    "rendite_prozent": 3.33,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-zuhause-oder-lohnende-kapitalanlage-2-zimmer-in-lauingen/3600577656-196-7105",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Lichtdurchflutete 4-Zimmer-Wohnung mit Balkon – ideal für Familien und Kapitalanleger",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 237000,
+    "flaeche_qm": 85.44,
+    "rendite_prozent": 4.24,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/lichtdurchflutete-4-zimmer-wohnung-mit-balkon-ideal-fuer-familien-und-kapitalanleger/3509322474-196-7105",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Katip | modernisierte 2-ZKB Erdgeschosswohnung in beliebter Lage von Dillingen an der Dona",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 177000,
+    "flaeche_qm": 55.0,
+    "rendite_prozent": 3.65,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/katip-modernisierte-2-zkb-erdgeschosswohnung-in-beliebter-lage-von-dillingen-an-der-donau/3363633124-196-7106",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Kernsanierte 2-ZKB Dachgeschosswohnung mit Balkon in Dillingen a. d. Donau zu verkaufen!",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 168000,
+    "flaeche_qm": 45.68,
+    "rendite_prozent": 3.2,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/kernsanierte-2-zkb-dachgeschosswohnung-mit-balkon-in-dillingen-a-d-donau-zu-verkaufen-/3599040889-196-7106",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Wohnung ca. 85 m² mit Balkon, Badewanne und Keller",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Lauingen",
+    "preis": 219000,
+    "flaeche_qm": 85.0,
+    "rendite_prozent": 4.42,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/wohnung-ca-85-m-mit-balkon-badewanne-und-keller/3592764435-196-7105",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Gemütliche, wertig sanierte 2 ZKB DG in ruhiger Lage Dillingens",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 190000,
+    "flaeche_qm": 57.6,
+    "rendite_prozent": 3.57,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-wertig-sanierte-2-zkb-dg-in-ruhiger-lage-dillingens/3552198488-196-7106",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Helle 2-Zimmer-Eigentumswohnung in Lauingen",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Lauingen",
+    "preis": 167000,
+    "flaeche_qm": 51.0,
+    "rendite_prozent": 3.48,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-eigentumswohnung-in-lauingen/3538877693-196-7105",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Neubau moderne helle Wohnung mit Terrasse in Dillingen",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 315000,
+    "flaeche_qm": 79.4,
+    "rendite_prozent": 2.96,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/neubau-moderne-helle-wohnung-mit-terrasse-in-dillingen/3387213958-196-7106",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Einzigartige zentrale 2-Zimmer-Wohnung in Dillingen zu verkaufen!",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 220000,
+    "flaeche_qm": 54.0,
+    "rendite_prozent": 2.89,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/einzigartige-zentrale-2-zimmer-wohnung-in-dillingen-zu-verkaufen-/3387165818-196-7106",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Familienfreundliches Zuhause in ruhiger Lage von Lauingen",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Lauingen",
+    "preis": 348000,
+    "flaeche_qm": 131.0,
+    "rendite_prozent": 4.29,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/familienfreundliches-zuhause-in-ruhiger-lage-von-lauingen/3590374404-208-7105",
+    "datum": "2026-12-29 21:06",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Wohnbaugrundstück mit \"Tiny House\" in attraktiver Ortsrandlage von Lutzingen",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Lutzingen",
+    "preis": 130000,
+    "flaeche_qm": 33.36,
+    "rendite_prozent": 3.23,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/wohnbaugrundstueck-mit-tiny-house-in-attraktiver-ortsrandlage-von-lutzingen/3575146891-208-7104",
+    "datum": "2026-12-29 21:06",
     "erstmal_gesehen": "2026-12-29"
   }
 ]
