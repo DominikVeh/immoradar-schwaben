@@ -9,7 +9,7 @@
     "flaeche_qm": 69.0,
     "rendite_prozent": 14.49,
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-3-zimmer-eigentumswohnung-im-baudenkmal-in-ichenhausen-provisionsfrei-/3583523572-196-6706",
-    "datum": "2026-12-29 21:20"
+    "datum": "2026-12-29 21:27"
   },
   {
     "titel": "Gepflegte 3-Zimmer Eigentumswohnung mit Garage in Westerstetten – ab 2027 bezugsfrei!",
@@ -21,7 +21,7 @@
     "flaeche_qm": 95.0,
     "rendite_prozent": 6.47,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-3-zimmer-eigentumswohnung-mit-garage-in-westerstetten-ab-2027-bezugsfrei-/3516099273-196-8690",
-    "datum": "2026-12-29 21:20"
+    "datum": "2026-12-29 21:27"
   },
   {
     "titel": "Großzügige Maisonette-Wohnung mit Wintergarten, Terrasse, Gartenfläche & weiteren Nutzfläc",
@@ -33,19 +33,19 @@
     "flaeche_qm": 159.67,
     "rendite_prozent": 6.43,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-maisonette-wohnung-mit-wintergarten-terrasse-gartenflaeche-weiteren-nutzflaechen/3606204245-196-7157",
-    "datum": "2026-12-29 21:20"
+    "datum": "2026-12-29 21:27"
   },
   {
-    "titel": "Ein echtes Raumwunder mit Potenzial - gestalten Sie Ihr neues Zuhause",
-    "region": "Donauwörth (Haus)",
-    "region_key": "donauwörth",
-    "typ": "haus",
-    "ort": "Donauwörth",
-    "preis": 295000,
-    "flaeche_qm": 140.0,
-    "rendite_prozent": 6.15,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/ein-echtes-raumwunder-mit-potenzial-gestalten-sie-ihr-neues-zuhause/3577113664-208-7112",
-    "datum": "2026-12-29 21:20"
+    "titel": "Eigentumswohnungen in Neu-Ulm »Kingsleystraße«",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Ulm",
+    "preis": 240000,
+    "flaeche_qm": 93.61,
+    "rendite_prozent": 5.85,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnungen-in-neu-ulm-kingsleystrasse-/3508756074-403-6681",
+    "datum": "2026-12-29 21:27"
   },
   {
     "titel": "Modernisierte Dachgeschosswohnung mit Garage in Westerstetten - vermietet!",
@@ -57,6 +57,6 @@
     "flaeche_qm": 92.0,
     "rendite_prozent": 5.76,
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-dachgeschosswohnung-mit-garage-in-westerstetten-vermietet-/3516099950-196-8690",
-    "datum": "2026-12-29 21:20"
+    "datum": "2026-12-29 21:27"
   }
 ]
