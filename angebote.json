@@ -1,62 +1,62 @@
 [
   {
-    "titel": "Platz da. Viel Haus. Wenig Preis.",
+    "titel": "Großzügige Maisonette-Wohnung mit Wintergarten, Terrasse, Gartenfläche & weiteren Nutzfläc",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 295000,
+    "flaeche_qm": 159.67,
+    "rendite_prozent": 6.43,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-maisonette-wohnung-mit-wintergarten-terrasse-gartenflaeche-weiteren-nutzflaechen/3606204245-196-7157",
+    "datum": "2026-12-29 19:49"
+  },
+  {
+    "titel": "Landhausidylle mit Scheune, Stadel und vielfältigen Möglichkeiten",
     "region": "Dillingen (Haus)",
     "region_key": "dillingen",
     "typ": "haus",
     "ort": "Dillingen",
-    "preis": 99000,
-    "flaeche_qm": 149.0,
-    "rendite_prozent": 18.96,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/platz-da-viel-haus-wenig-preis-/3546956513-208-7262",
-    "datum": "2026-12-29 19:40"
+    "preis": 328000,
+    "flaeche_qm": 165.0,
+    "rendite_prozent": 6.34,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/landhausidylle-mit-scheune-stadel-und-vielfaeltigen-moeglichkeiten/3599784221-208-7108",
+    "datum": "2026-12-29 19:49"
   },
   {
-    "titel": "Großzügige Wohnung in beliebter Lage!",
+    "titel": "Vermietete 2-Zimmer-Seniorenwohnung mit Aufzug & TG – Heute Kapitalanlage. Später Ihr Zuha",
     "region": "Dillingen (ETW)",
     "region_key": "dillingen",
     "typ": "etw",
     "ort": "Dillingen",
-    "preis": 254000,
-    "flaeche_qm": 90.08,
-    "rendite_prozent": 4.47,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-wohnung-in-beliebter-lage-/3420682070-196-7262",
-    "datum": "2026-12-29 19:40"
+    "preis": 149000,
+    "flaeche_qm": 62.0,
+    "rendite_prozent": 5.24,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-2-zimmer-seniorenwohnung-mit-aufzug-tg-heute-kapitalanlage-spaeter-ihr-zuhause-/3586917701-196-7112",
+    "datum": "2026-12-29 19:49"
   },
   {
-    "titel": "Eigenheim statt Miete-wunderschönes Traumhaus",
-    "region": "Dillingen (Haus)",
-    "region_key": "dillingen",
-    "typ": "haus",
-    "ort": "Dillingen",
-    "preis": 349000,
-    "flaeche_qm": 110.0,
-    "rendite_prozent": 3.97,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/eigenheim-statt-miete-wunderschoenes-traumhaus/3025586298-208-7080",
-    "datum": "2026-12-29 19:40"
-  },
-  {
-    "titel": "Angebot im Bieterverfahren - 2 ZKB mit Potenzial zur individuellen Modernisierung",
+    "titel": "Familienfreundliche 4-Zimmer-EG-Wohnung mit Terrasse, Bad + Gäste-WC & Einzelgarage",
     "region": "Dillingen (ETW)",
     "region_key": "dillingen",
     "typ": "etw",
     "ort": "Dillingen",
-    "preis": 175000,
-    "flaeche_qm": 53.11,
-    "rendite_prozent": 3.82,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/angebot-im-bieterverfahren-2-zkb-mit-potenzial-zur-individuellen-modernisierung/3582036385-196-7095",
-    "datum": "2026-12-29 19:40"
+    "preis": 229000,
+    "flaeche_qm": 95.0,
+    "rendite_prozent": 5.23,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/familienfreundliche-4-zimmer-eg-wohnung-mit-terrasse-bad-gaeste-wc-einzelgarage/3604851888-196-7105",
+    "datum": "2026-12-29 19:49"
   },
   {
-    "titel": "Ihr neues Zuhause in Schwabmünchen: Großzügige 3-Zimmer-Wohnung mit kl. Garten, ab sofort ",
+    "titel": "In Günzburg, zentral gelegene, gepflegte 3,5-Zimmer-Etagenwohnung mit Loggia + Garage!",
     "region": "Dillingen (ETW)",
     "region_key": "dillingen",
     "typ": "etw",
     "ort": "Dillingen",
-    "preis": 257000,
-    "flaeche_qm": 74.5,
-    "rendite_prozent": 3.65,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/ihr-neues-zuhause-in-schwabmuenchen-grosszuegige-3-zimmer-wohnung-mit-kl-garten-ab-sofort-bezugsfrei/3552158399-196-7119",
-    "datum": "2026-12-29 19:40"
+    "preis": 239000,
+    "flaeche_qm": 84.0,
+    "rendite_prozent": 4.85,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/in-guenzburg-zentral-gelegene-gepflegte-3-5-zimmer-etagenwohnung-mit-loggia-garage-/3596041680-196-6712",
+    "datum": "2026-12-29 19:49"
   }
 ]

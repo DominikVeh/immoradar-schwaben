@@ -48,6 +48,19 @@
     "erstmal_gesehen": "2026-12-26"
   },
   {
+    "titel": "Großzügige Maisonette-Wohnung mit Wintergarten, Terrasse, Gartenfläche & weiteren Nutzfläc",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Dillingen",
+    "preis": 295000,
+    "flaeche_qm": 159.67,
+    "rendite_prozent": 6.43,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-maisonette-wohnung-mit-wintergarten-terrasse-gartenflaeche-weiteren-nutzflaechen/3606204245-196-7157",
+    "datum": "2026-12-29 19:49",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
     "titel": "Vermietete 1,5-Zimmer-Wohnung mit Balkon und Tageslichtbad in Schelklingen",
     "region": "Ulm (ETW)",
     "region_key": "ulm",
@@ -59,6 +72,19 @@
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-1-5-zimmer-wohnung-mit-balkon-und-tageslichtbad-in-schelklingen/3589850155-196-8810",
     "datum": "2026-12-29 19:27",
     "erstmal_gesehen": "2026-12-27"
+  },
+  {
+    "titel": "Landhausidylle mit Scheune, Stadel und vielfältigen Möglichkeiten",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Dillingen",
+    "preis": 328000,
+    "flaeche_qm": 165.0,
+    "rendite_prozent": 6.34,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/landhausidylle-mit-scheune-stadel-und-vielfaeltigen-moeglichkeiten/3599784221-208-7108",
+    "datum": "2026-12-29 19:49",
+    "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "zentral gelegenes Haus in 89257 Illertissen",
@@ -93,32 +119,6 @@
     "rendite_prozent": 5.31,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosse-2-zimmer-wohnung-in-zentralerlage/3580202491-196-7524",
     "datum": "2026-12-27 18:53",
-    "erstmal_gesehen": "2026-12-26"
-  },
-  {
-    "titel": "Attraktive Kapitalanlage in Augsburg-Kriegshaber | 84 m² mit Balkon | Bereits vermietet",
-    "region": "Augsburg (ETW)",
-    "region_key": "augsburg",
-    "typ": "etw",
-    "ort": "Augsburg",
-    "preis": 270000,
-    "flaeche_qm": 84.0,
-    "rendite_prozent": 4.78,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-kapitalanlage-in-augsburg-kriegshaber-84-m-mit-balkon-bereits-vermietet/3556953399-196-7529",
-    "datum": "2026-12-29 11:55",
-    "erstmal_gesehen": "2026-12-26"
-  },
-  {
-    "titel": "4-Zimmer-Eigentumswohnung mit großzügigem Gartenanteil in Neu-Ulm/Burlafingen!",
-    "region": "Ulm (ETW)",
-    "region_key": "ulm",
-    "typ": "etw",
-    "ort": "Ulm",
-    "preis": 325000,
-    "flaeche_qm": 100.55,
-    "rendite_prozent": 4.64,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-eigentumswohnung-mit-grosszuegigem-gartenanteil-in-neu-ulm-burlafingen-/3596149756-196-6682",
-    "datum": "2026-12-29 19:27",
     "erstmal_gesehen": "2026-12-26"
   }
 ]
