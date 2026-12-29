@@ -24,13 +24,13 @@ HEUTE_DATEI = "angebote.json"
 GESAMT_DATEI = "angebote_gesamt.json"
 
 SUCH_URLS = [
-    ("Dillingen (ETW)", "dillingen", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/dillingen-donau/c196l7063r20"),
+    ("Dillingen (ETW)", "dillingen", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/89407/c196l7106r20"),
     ("Günzburg (ETW)", "günzburg", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/guenzburg/c196l7024r20"),
     ("Donauwörth (ETW)", "donauwörth", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/donauwoerth/c196l6998r20"),
     ("Augsburg (ETW)", "augsburg", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/augsburg/c196l7518r20"),
     ("Neu-Ulm (ETW)", "neu-ulm", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/neu-ulm/c196l7051r20"),
     ("Ulm (ETW)", "ulm", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/ulm/c196l9341r20"),
-    ("Dillingen (Haus)", "dillingen", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/dillingen-donau/c208l7063r20"),
+    ("Dillingen (Haus)", "dillingen", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/89407/c208l7106r20"),
     ("Günzburg (Haus)", "günzburg", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/guenzburg/c208l7024r20"),
     ("Donauwörth (Haus)", "donauwörth", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/donauwoerth/c208l6998r20"),
     ("Augsburg (Haus)", "augsburg", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/augsburg/c208l7518r20"),
