@@ -2,9 +2,21 @@ name: ImmoRadar Täglicher Scan
 
 on:
   schedule:
-    # Läuft jeden Tag um 07:00 UTC (08:00 Uhr Winterzeit / 09:00 Uhr Sommerzeit in Deutschland)
-    - cron: '0 7 * * *'
-  workflow_dispatch: # Erlaubt dir auch manuelles Starten zum Testen
+    - cron: '0 7 * * *' # Täglich 07:00 UTC (08:00 MEZ / 09:00 MESZ)
+  workflow_dispatch:
+    inputs:
+      region:
+        description: 'Region (alle, Dillingen, Günzburg, Donauwörth, Augsburg, Neu-Ulm, Ulm)'
+        required: false
+        default: 'alle'
+      typ:
+        description: 'Objektart (alle, ETW, Haus)'
+        required: false
+        default: 'alle'
+      send_telegram:
+        description: 'Telegram senden? (true/false)'
+        required: false
+        default: 'true'
 
 permissions:
   contents: write
@@ -28,6 +40,9 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SCAN_REGION: ${{ github.event.inputs.region || 'alle' }}
+          SCAN_TYP: ${{ github.event.inputs.typ || 'alle' }}
+          SEND_TELEGRAM: ${{ github.event.inputs.send_telegram || 'true' }}
         run: python immoradar_bot.py
 
       - name: JSON-Daten ins Repository speichern
