@@ -2,17 +2,21 @@ name: ImmoRadar Täglicher Scan
 
 on:
   schedule:
-    - cron: '0 7 * * *' # Täglich 07:00 UTC (08:00 MEZ / 09:00 MESZ)
+    - cron: '0 7 * * *'
   workflow_dispatch:
     inputs:
       region:
-        description: 'Region (alle, Dillingen, Günzburg, Donauwörth, Augsburg, Neu-Ulm, Ulm)'
+        description: 'Region (alle, dillingen, günzburg, donauwörth, augsburg, neu-ulm, ulm)'
         required: false
         default: 'alle'
       typ:
-        description: 'Objektart (alle, ETW, Haus)'
+        description: 'Objektart (alle, etw, haus)'
         required: false
         default: 'alle'
+      radius:
+        description: 'Umkreis in km (0, 5, 10, 20, 30, 50)'
+        required: false
+        default: '20'
       max_preis:
         description: 'Max. Kaufpreis in Euro'
         required: false
@@ -26,7 +30,7 @@ on:
         required: false
         default: ''
       limit:
-        description: 'Anzahl Top-Treffer (z.B. 3, 5, 10)'
+        description: 'Anzahl Top-Treffer'
         required: false
         default: '10'
       send_telegram:
@@ -58,6 +62,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SCAN_REGION: ${{ github.event.inputs.region || 'alle' }}
           SCAN_TYP: ${{ github.event.inputs.typ || 'alle' }}
+          SCAN_RADIUS: ${{ github.event.inputs.radius || '20' }}
           SCAN_MAX_PREIS: ${{ github.event.inputs.max_preis || '350000' }}
           SCAN_MIN_RENDITE: ${{ github.event.inputs.min_rendite || '0' }}
           SCAN_SUCHE: ${{ github.event.inputs.suche || '' }}
