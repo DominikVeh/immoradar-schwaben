@@ -29,8 +29,14 @@
     }
     h1 { margin: 0; font-size: 1.65rem; letter-spacing: -0.02em; }
     .sub { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
-    .tabs { display: flex; gap: 0.4rem; background: var(--panel); padding: 0.35rem; border-radius: 12px; border: 1px solid var(--border); flex-wrap: wrap; }
-    .tab { border: 0; background: transparent; color: var(--muted); padding: 0.5rem 0.85rem; border-radius: 9px; font-weight: 600; cursor: pointer; }
+    .tabs {
+      display: flex; gap: 0.4rem; background: var(--panel);
+      padding: 0.35rem; border-radius: 12px; border: 1px solid var(--border); flex-wrap: wrap;
+    }
+    .tab {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 0.5rem 0.85rem; border-radius: 9px; font-weight: 600; cursor: pointer;
+    }
     .tab.active { background: var(--accent); color: #062033; }
     .filters {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
@@ -48,7 +54,10 @@
       padding: 0.65rem 1rem; font-weight: 800; font-size: 0.92rem; cursor: pointer; width: 100%;
     }
     .btn-live:disabled { opacity: 0.6; cursor: wait; }
-    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; margin-bottom: 1rem; }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.75rem; margin-bottom: 1rem;
+    }
     .stat { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 0.85rem 1rem; }
     .stat .k { font-size: 0.78rem; color: var(--muted); }
     .stat .v { font-size: 1.3rem; font-weight: 700; margin-top: 0.2rem; }
@@ -58,7 +67,10 @@
       padding: 1rem 1.1rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.8rem;
     }
     .badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem; }
-    .badge { font-size: 0.75rem; font-weight: 600; padding: 0.22rem 0.55rem; border-radius: 999px; background: rgba(56, 189, 248, 0.15); color: var(--accent); }
+    .badge {
+      font-size: 0.75rem; font-weight: 600; padding: 0.22rem 0.55rem;
+      border-radius: 999px; background: rgba(56, 189, 248, 0.15); color: var(--accent);
+    }
     .badge.rendite { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
     .title { font-weight: 700; font-size: 1rem; line-height: 1.35; }
     .meta { color: var(--muted); font-size: 0.86rem; line-height: 1.5; }
@@ -68,7 +80,10 @@
       background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35);
       padding: 0.55rem 0.8rem; border-radius: 10px;
     }
-    .empty { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; text-align: center; color: var(--muted); }
+    .empty {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+      padding: 2rem; text-align: center; color: var(--muted);
+    }
   </style>
 </head>
 <body>
@@ -99,22 +114,23 @@
         </select>
       </label>
       <label>
-        Umkreis
-        <select id="fRadius">
-          <option value="0">Nur Ort (0 km)</option>
-          <option value="5">5 km</option>
-          <option value="10">10 km</option>
-          <option value="20" selected>20 km</option>
-          <option value="30">30 km</option>
-          <option value="50">50 km</option>
-        </select>
-      </label>
-      <label>
         Objektart
         <select id="fTyp" onchange="render()">
           <option value="alle">ETW & Haus</option>
           <option value="etw">Nur Wohnungen (ETW)</option>
           <option value="haus">Nur Häuser</option>
+        </select>
+      </label>
+      <label>
+        Umkreis
+        <select id="fRadius">
+          <option value="0">Nur Ort (0 km)</option>
+          <option value="5">5 km</option>
+          <option value="10">10 km</option>
+          <option value="15">15 km</option>
+          <option value="20" selected>20 km</option>
+          <option value="30">30 km</option>
+          <option value="50">50 km</option>
         </select>
       </label>
       <label>
@@ -289,6 +305,7 @@
 
       const region = document.getElementById("fRegion").value;
       const typ = document.getElementById("fTyp").value;
+      const radius = document.getElementById("fRadius").value;
       const maxPreis = document.getElementById("fPreis").value || "350000";
       const minRendite = document.getElementById("fRendite").value || "0";
       const suche = document.getElementById("fSuche").value.trim();
@@ -298,7 +315,7 @@
       const status = document.getElementById("statusText");
       btn.disabled = true;
       btn.textContent = "Starte Suchlauf...";
-      status.textContent = `Suchlauf gestartet: Region=${region}, Typ=${typ}, Top ${limitVal}...`;
+      status.textContent = `Suchlauf gestartet: Region=${region}, Typ=${typ}, Radius=${radius}km, Top ${limitVal}...`;
 
       try {
         const res = await fetch(
@@ -315,6 +332,7 @@
               inputs: {
                 region: region,
                 typ: typ,
+                radius: String(radius),
                 max_preis: String(maxPreis),
                 min_rendite: String(minRendite),
                 suche: suche,
