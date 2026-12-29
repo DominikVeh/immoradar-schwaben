@@ -31,18 +31,20 @@
     "flaeche_qm": 95.0,
     "rendite_prozent": 6.47,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-3-zimmer-eigentumswohnung-mit-garage-in-westerstetten-ab-2027-bezugsfrei-/3516099273-196-8690",
-    "datum": "2026-12-29 19:25",
+    "datum": "2026-12-29 19:27",
     "erstmal_gesehen": "2026-12-26"
   },
   {
     "titel": "Vermietete 1,5-Zimmer-Wohnung mit Balkon und Tageslichtbad in Schelklingen",
     "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
     "ort": "Ulm",
     "preis": 88000,
     "flaeche_qm": 36.0,
     "rendite_prozent": 6.38,
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-1-5-zimmer-wohnung-mit-balkon-und-tageslichtbad-in-schelklingen/3589850155-196-8810",
-    "datum": "2026-12-27 07:48",
+    "datum": "2026-12-29 19:27",
     "erstmal_gesehen": "2026-12-27"
   },
   {
@@ -66,7 +68,7 @@
     "flaeche_qm": 92.0,
     "rendite_prozent": 5.76,
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-dachgeschosswohnung-mit-garage-in-westerstetten-vermietet-/3516099950-196-8690",
-    "datum": "2026-12-29 19:25",
+    "datum": "2026-12-29 19:27",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -103,7 +105,7 @@
     "flaeche_qm": 100.55,
     "rendite_prozent": 4.64,
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-eigentumswohnung-mit-grosszuegigem-gartenanteil-in-neu-ulm-burlafingen-/3596149756-196-6682",
-    "datum": "2026-12-29 19:25",
+    "datum": "2026-12-29 19:27",
     "erstmal_gesehen": "2026-12-26"
   },
   {
