@@ -9,7 +9,7 @@
     "flaeche_qm": 96.0,
     "rendite_prozent": 5.05,
     "link": "https://www.kleinanzeigen.de/s-anzeige/miami-beach-lodge-96-m-voll-moebliert-schluesselfertig-/3261910814-208-7138",
-    "datum": "2026-12-29 19:58"
+    "datum": "2026-12-29 20:16"
   },
   {
     "titel": "48m² Tiny House | barrierefrei | voll ausgestattet | schlüsselfertig",
@@ -21,42 +21,6 @@
     "flaeche_qm": 48.0,
     "rendite_prozent": 4.48,
     "link": "https://www.kleinanzeigen.de/s-anzeige/48m-tiny-house-barrierefrei-voll-ausgestattet-schluesselfertig/3261660717-208-7138",
-    "datum": "2026-12-29 19:58"
-  },
-  {
-    "titel": "Zentrale 3-Zimmer Wohnung in Kriegshaber",
-    "region": "Augsburg (ETW)",
-    "region_key": "augsburg",
-    "typ": "etw",
-    "ort": "Augsburg",
-    "preis": 265000,
-    "flaeche_qm": 75.0,
-    "rendite_prozent": 4.35,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/zentrale-3-zimmer-wohnung-in-kriegshaber/3471939764-196-7529",
-    "datum": "2026-12-29 19:58"
-  },
-  {
-    "titel": "Schorer-Immobilien: Gepflegte Kapitalanlage mit Fernblick in Augsburg-Haunstetten",
-    "region": "Augsburg (ETW)",
-    "region_key": "augsburg",
-    "typ": "etw",
-    "ort": "Augsburg",
-    "preis": 199000,
-    "flaeche_qm": 55.0,
-    "rendite_prozent": 4.25,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/schorer-immobilien-gepflegte-kapitalanlage-mit-fernblick-in-augsburg-haunstetten/3573244396-196-7531",
-    "datum": "2026-12-29 19:58"
-  },
-  {
-    "titel": "2-Zimmer-Wohnung mit guter Infrastruktur",
-    "region": "Augsburg (ETW)",
-    "region_key": "augsburg",
-    "typ": "etw",
-    "ort": "Augsburg",
-    "preis": 189000,
-    "flaeche_qm": 59.0,
-    "rendite_prozent": 3.93,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-guter-infrastruktur/3555777407-196-7519",
-    "datum": "2026-12-29 19:58"
+    "datum": "2026-12-29 20:16"
   }
 ]
