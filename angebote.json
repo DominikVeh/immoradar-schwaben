@@ -9,7 +9,19 @@
     "flaeche_qm": 69.0,
     "rendite_prozent": 14.49,
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-3-zimmer-eigentumswohnung-im-baudenkmal-in-ichenhausen-provisionsfrei-/3583523572-196-6706",
-    "datum": "2026-12-29 21:10"
+    "datum": "2026-12-29 21:20"
+  },
+  {
+    "titel": "Gepflegte 3-Zimmer Eigentumswohnung mit Garage in Westerstetten – ab 2027 bezugsfrei!",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Ulm",
+    "preis": 229000,
+    "flaeche_qm": 95.0,
+    "rendite_prozent": 6.47,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-3-zimmer-eigentumswohnung-mit-garage-in-westerstetten-ab-2027-bezugsfrei-/3516099273-196-8690",
+    "datum": "2026-12-29 21:20"
   },
   {
     "titel": "Großzügige Maisonette-Wohnung mit Wintergarten, Terrasse, Gartenfläche & weiteren Nutzfläc",
@@ -21,102 +33,30 @@
     "flaeche_qm": 159.67,
     "rendite_prozent": 6.43,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-maisonette-wohnung-mit-wintergarten-terrasse-gartenflaeche-weiteren-nutzflaechen/3606204245-196-7157",
-    "datum": "2026-12-29 21:10"
+    "datum": "2026-12-29 21:20"
   },
   {
-    "titel": "360° I Attraktive Wohnung in der beliebten Ulmer Weststadt – zentral wohnen und kurze Wege",
+    "titel": "Ein echtes Raumwunder mit Potenzial - gestalten Sie Ihr neues Zuhause",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
+    "typ": "haus",
+    "ort": "Donauwörth",
+    "preis": 295000,
+    "flaeche_qm": 140.0,
+    "rendite_prozent": 6.15,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/ein-echtes-raumwunder-mit-potenzial-gestalten-sie-ihr-neues-zuhause/3577113664-208-7112",
+    "datum": "2026-12-29 21:20"
+  },
+  {
+    "titel": "Modernisierte Dachgeschosswohnung mit Garage in Westerstetten - vermietet!",
     "region": "Ulm (ETW)",
     "region_key": "ulm",
     "typ": "etw",
     "ort": "Ulm",
-    "preis": 199000,
-    "flaeche_qm": 68.0,
-    "rendite_prozent": 5.33,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/360-i-attraktive-wohnung-in-der-beliebten-ulmer-weststadt-zentral-wohnen-und-kurze-wege-geniessen/3580553698-196-9344",
-    "datum": "2026-12-29 21:10"
-  },
-  {
-    "titel": "360° | SOFORT FREI!\n5-Zimmer-Wohnung mit Garage im Zentrum von Neu-Ulm.",
-    "region": "Neu-Ulm (ETW)",
-    "region_key": "neu-ulm",
-    "typ": "etw",
-    "ort": "Neu-ulm",
-    "preis": 315000,
-    "flaeche_qm": 105.0,
-    "rendite_prozent": 5.0,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/360-sofort-frei-5-zimmer-wohnung-mit-garage-im-zentrum-von-neu-ulm-/3568522386-196-6681",
-    "datum": "2026-12-29 21:10"
-  },
-  {
-    "titel": "In Günzburg, zentral gelegene, gepflegte 3,5-Zimmer-Etagenwohnung mit Loggia + Garage!",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
-    "typ": "etw",
-    "ort": "Günzburg",
-    "preis": 239000,
-    "flaeche_qm": 84.0,
-    "rendite_prozent": 4.85,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/in-guenzburg-zentral-gelegene-gepflegte-3-5-zimmer-etagenwohnung-mit-loggia-garage-/3596041680-196-6712",
-    "datum": "2026-12-29 21:10"
-  },
-  {
-    "titel": "Attraktive Kapitalanlage in Augsburg-Kriegshaber | 84 m² mit Balkon | Bereits vermietet",
-    "region": "Augsburg (ETW)",
-    "region_key": "augsburg",
-    "typ": "etw",
-    "ort": "Augsburg",
-    "preis": 270000,
-    "flaeche_qm": 84.0,
-    "rendite_prozent": 4.78,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-kapitalanlage-in-augsburg-kriegshaber-84-m-mit-balkon-bereits-vermietet/3556953399-196-7529",
-    "datum": "2026-12-29 21:10"
-  },
-  {
-    "titel": "Kleine Wohnung, großes Potenzial! 1,5-Zimmer-Wohnung mit Südbalkon in Günzburg zu verkaufe",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
-    "typ": "etw",
-    "ort": "Günzburg",
-    "preis": 122000,
-    "flaeche_qm": 41.0,
-    "rendite_prozent": 4.64,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/kleine-wohnung-grosses-potenzial-1-5-zimmer-wohnung-mit-suedbalkon-in-guenzburg-zu-verkaufen-/3599054502-196-6712",
-    "datum": "2026-12-29 21:10"
-  },
-  {
-    "titel": "Über den Dächern von Günzburg! 3-Zimmer-Wohnung mit Loggia und Gestaltungspotenzial zu ver",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
-    "typ": "etw",
-    "ort": "Günzburg",
     "preis": 249000,
-    "flaeche_qm": 83.76,
-    "rendite_prozent": 4.64,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/ueber-den-daechern-von-guenzburg-3-zimmer-wohnung-mit-loggia-und-gestaltungspotenzial-zu-verkaufen-/3589866672-196-6712",
-    "datum": "2026-12-29 21:10"
-  },
-  {
-    "titel": "4-Zimmer-Eigentumswohnung mit großzügigem Gartenanteil in Neu-Ulm/Burlafingen!",
-    "region": "Neu-Ulm (ETW)",
-    "region_key": "neu-ulm",
-    "typ": "etw",
-    "ort": "Neu-ulm",
-    "preis": 325000,
-    "flaeche_qm": 100.55,
-    "rendite_prozent": 4.64,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-eigentumswohnung-mit-grosszuegigem-gartenanteil-in-neu-ulm-burlafingen-/3596149756-196-6682",
-    "datum": "2026-12-29 21:10"
-  },
-  {
-    "titel": "3-Zimmer-Wohnung mit Südwestbalkon und Aufzug – Raum für Ihre Ideen in Günzburg",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
-    "typ": "etw",
-    "ort": "Günzburg",
-    "preis": 234000,
-    "flaeche_qm": 77.0,
-    "rendite_prozent": 4.54,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-suedwestbalkon-und-aufzug-raum-fuer-ihre-ideen-in-guenzburg/3594829684-196-6712",
-    "datum": "2026-12-29 21:10"
+    "flaeche_qm": 92.0,
+    "rendite_prozent": 5.76,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-dachgeschosswohnung-mit-garage-in-westerstetten-vermietet-/3516099950-196-8690",
+    "datum": "2026-12-29 21:20"
   }
 ]
