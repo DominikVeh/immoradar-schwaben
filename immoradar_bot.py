@@ -239,7 +239,6 @@ def aktualisiere_verlauf(neue_angebote):
         json.dump(aktualisiert, f, ensure_ascii=False, indent=2)
     return aktualisiert
 
-
 def sortiere_top(liste, limit):
     return sorted(
         liste,
