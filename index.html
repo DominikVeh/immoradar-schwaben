@@ -2,69 +2,281 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>ImmoRadar Schwaben</title>
+
+  <!-- iPhone / iOS Home-Bildschirm (PWA) -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ImmoRadar" />
+  <meta name="theme-color" content="#0f172a" />
+
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; background: #f6f7f9; color: #111; }
-    .bar { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; }
-    button { padding: 0.6rem 1rem; border: 1px solid #ccc; background: #fff; border-radius: 8px; cursor: pointer; font-weight: 600; }
-    button.active { background: #111; color: #fff; border-color: #111; }
-    .card { background: #fff; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 0.9rem; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
-    .meta { color: #555; font-size: 0.92rem; margin: 0.35rem 0 0.75rem; }
-    a { color: #0b57d0; text-decoration: none; font-weight: 600; }
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-2: #162033;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --border: rgba(148, 163, 184, 0.2);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: env(safe-area-inset-top) 1rem calc(2rem + env(safe-area-inset-bottom));
+    }
+    .wrap { max-width: 1060px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 1rem; padding: 1.25rem 0 1rem;
+    }
+    h1 { margin: 0; font-size: 1.65rem; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
+
+    .tabs { display: flex; gap: 0.5rem; background: var(--panel); padding: 0.35rem; border-radius: 12px; border: 1px solid var(--border); }
+    .tab {
+      border: 0; background: transparent; color: var(--muted); padding: 0.55rem 0.95rem;
+      border-radius: 9px; font-weight: 600; cursor: pointer;
+    }
+    .tab.active { background: var(--accent); color: #062033; }
+
+    .filters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.75rem;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      backdrop-filter: blur(10px);
+    }
+    label { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.8rem; color: var(--muted); }
+    input, select {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 10px; padding: 0.55rem 0.7rem; font-size: 0.92rem;
+    }
+
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.75rem; margin-bottom: 1rem;
+    }
+    .stat {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 0.85rem 1rem;
+    }
+    .stat .k { font-size: 0.78rem; color: var(--muted); }
+    .stat .v { font-size: 1.3rem; font-weight: 700; margin-top: 0.2rem; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.9rem; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+      padding: 1rem 1.1rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.8rem;
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem; }
+    .badge {
+      font-size: 0.75rem; font-weight: 600; padding: 0.22rem 0.55rem; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.15); color: var(--accent);
+    }
+    .badge.rendite { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
+    .title { font-weight: 700; font-size: 1rem; line-height: 1.35; }
+    .meta { color: var(--muted); font-size: 0.86rem; line-height: 1.5; }
+    .price { font-size: 1.2rem; font-weight: 800; color: var(--text); }
+    .cta {
+      display: inline-block; text-align: center; text-decoration: none; font-weight: 700;
+      background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.55rem 0.8rem; border-radius: 10px;
+    }
+    .empty {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+      padding: 2rem; text-align: center; color: var(--muted);
+    }
   </style>
 </head>
 <body>
-  <h1>ImmoRadar Schwaben</h1>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>ImmoRadar Schwaben</h1>
+        <div class="sub" id="statusText">Lade Daten...</div>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" id="tab-heute" onclick="setModus('heute')">Top 3 Heute</button>
+        <button class="tab" id="tab-gesamt" onclick="setModus('gesamt')">Top 3 Gesamt</button>
+      </div>
+    </header>
 
-  <div class="bar">
-    <button id="btn-heute" class="active" onclick="lade('heute')">Top 3 Heute</button>
-    <button id="btn-gesamt" onclick="lade('gesamt')">Top 3 Gesamt</button>
+    <section class="filters">
+      <label>
+        Suche (Titel / Stichwort)
+        <input id="fSuche" type="text" placeholder="z. B. Balkon, Garage..." oninput="render()" />
+      </label>
+      <label>
+        Objektart
+        <select id="fTyp" onchange="render()">
+          <option value="alle">Alle (ETW & Haus)</option>
+          <option value="ETW">Nur Wohnungen (ETW)</option>
+          <option value="Haus">Nur Häuser</option>
+        </select>
+      </label>
+      <label>
+        Region / Ort
+        <select id="fOrt" onchange="render()">
+          <option value="alle">Alle Regionen</option>
+        </select>
+      </label>
+      <label>
+        Max. Kaufpreis (€)
+        <input id="fPreis" type="number" step="10000" value="350000" oninput="render()" />
+      </label>
+      <label>
+        Min. Rendite (%)
+        <input id="fRendite" type="number" step="0.5" value="0" oninput="render()" />
+      </label>
+      <label>
+        Sortierung
+        <select id="fSort" onchange="render()">
+          <option value="rendite">Rendite (absteigend)</option>
+          <option value="preis_asc">Preis (aufsteigend)</option>
+          <option value="preis_desc">Preis (absteigend)</option>
+          <option value="flaeche">Fläche (absteigend)</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><div class="k">Treffer (gefiltert)</div><div class="v" id="sCount">0</div></div>
+      <div class="stat"><div class="k">Ø Rendite</div><div class="v" id="sRendite">0 %</div></div>
+      <div class="stat"><div class="k">Günstigster Preis</div><div class="v" id="sMinPreis">–</div></div>
+    </section>
+
+    <main class="grid" id="grid"></main>
   </div>
-
-  <div id="liste">Lade Angebote...</div>
 
   <script>
     const QUELLEN = {
       heute: "./angebote.json",
       gesamt: "./angebote_gesamt.json"
     };
+    let modus = "heute";
+    let rohDaten = [];
 
-    async function lade(modus) {
-      document.getElementById("btn-heute").classList.toggle("active", modus === "heute");
-      document.getElementById("btn-gesamt").classList.toggle("active", modus === "gesamt");
+    function erkenneTyp(item) {
+      const text = `${item.region || ""} ${item.titel || ""}`.toLowerCase();
+      if (text.includes("haus") || text.includes("efh") || text.includes("dhh")) return "Haus";
+      return "ETW";
+    }
 
-      const container = document.getElementById("liste");
-      container.textContent = "Lade Angebote...";
+    async function setModus(neuerModus) {
+      modus = neuerModus;
+      document.getElementById("tab-heute").classList.toggle("active", modus === "heute");
+      document.getElementById("tab-gesamt").classList.toggle("active", modus === "gesamt");
+      await ladeDaten();
+    }
 
+    async function ladeDaten() {
+      const status = document.getElementById("statusText");
+      status.textContent = "Lade Daten...";
       try {
         const res = await fetch(`${QUELLEN[modus]}?t=${Date.now()}`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const daten = await res.json();
-
-        if (!Array.isArray(daten) || daten.length === 0) {
-          container.textContent = "Keine Angebote vorhanden.";
-          return;
-        }
-
-        container.innerHTML = daten.map((item, i) => `
-          <div class="card">
-            <strong>${i + 1}. ${item.titel ?? "Ohne Titel"}</strong>
-            <div class="meta">
-              ${item.ort ?? ""} (${item.region ?? ""}) ·
-              Preis: ${item.preis ? Number(item.preis).toLocaleString("de-DE") + " €" : "k. A."} ·
-              Fläche: ${item.flaeche_qm ? item.flaeche_qm + " m²" : "k. A."} ·
-              Rendite: ${item.rendite_prozent ?? 0} %
-            </div>
-            <a href="${item.link}" target="_blank" rel="noopener noreferrer">Direkt zum Inserat →</a>
-          </div>
-        `).join("");
-      } catch (err) {
-        container.textContent = `Konnte Daten nicht laden (${err.message}). Prüfe, ob die JSON-Dateien erreichbar sind.`;
+        rohDaten = Array.isArray(daten) ? daten : [];
+        befuelleOrte();
+        status.textContent = `Ansicht: ${modus === "heute" ? "Top 3 Heute" : "Top 3 Gesamt"} · ${rohDaten.length} Datensätze geladen`;
+        render();
+      } catch (e) {
+        rohDaten = [];
+        status.textContent = `Fehler beim Laden (${e.message})`;
+        render();
       }
     }
 
-    lade("heute");
+    function befuelleOrte() {
+      const select = document.getElementById("fOrt");
+      const aktuell = select.value;
+      const orte = [...new Set(rohDaten.map(d => d.ort).filter(Boolean))].sort();
+      select.innerHTML = `<option value="alle">Alle Regionen</option>` +
+        orte.map(o => `<option value="${o}">${o}</option>`).join("");
+      if (orte.includes(aktuell)) select.value = aktuell;
+    }
+
+    function render() {
+      const suche = document.getElementById("fSuche").value.trim().toLowerCase();
+      const typ = document.getElementById("fTyp").value;
+      const ort = document.getElementById("fOrt").value;
+      const maxPreis = Number(document.getElementById("fPreis").value) || Infinity;
+      const minRendite = Number(document.getElementById("fRendite").value) || 0;
+      const sort = document.getElementById("fSort").value;
+
+      let liste = rohDaten.filter(item => {
+        const itemTyp = erkenneTyp(item);
+        const preis = Number(item.preis) || 0;
+        const rendite = Number(item.rendite_prozent) || 0;
+        const text = `${item.titel || ""} ${item.ort || ""} ${item.region || ""}`.toLowerCase();
+        if (typ !== "alle" && itemTyp !== typ) return false;
+        if (ort !== "alle" && item.ort !== ort) return false;
+        if (preis > maxPreis) return false;
+        if (rendite < minRendite) return false;
+        if (suche && !text.includes(suche)) return false;
+        return true;
+      });
+
+      liste.sort((a, b) => {
+        if (sort === "preis_asc") return (a.preis || 0) - (b.preis || 0);
+        if (sort === "preis_desc") return (b.preis || 0) - (a.preis || 0);
+        if (sort === "flaeche") return (b.flaeche_qm || 0) - (a.flaeche_qm || 0);
+        return (b.rendite_prozent || 0) - (a.rendite_prozent || 0);
+      });
+
+      document.getElementById("sCount").textContent = liste.length;
+      const avgR = liste.length
+        ? (liste.reduce((s, x) => s + (Number(x.rendite_prozent) || 0), 0) / liste.length).toFixed(2)
+        : "0";
+      document.getElementById("sRendite").textContent = `${avgR} %`;
+      const preise = liste.map(x => Number(x.preis)).filter(p => p > 0);
+      document.getElementById("sMinPreis").textContent = preise.length
+        ? `${Math.min(...preise).toLocaleString("de-DE")} €`
+        : "–";
+
+      const grid = document.getElementById("grid");
+      if (!liste.length) {
+        grid.innerHTML = `<div class="empty">Keine Angebote passen zu den aktuellen Filtern.</div>`;
+        return;
+      }
+
+      grid.innerHTML = liste.map((item, idx) => {
+        const typLabel = erkenneTyp(item);
+        const preisFmt = item.preis ? `${Number(item.preis).toLocaleString("de-DE")} €` : "k. A.";
+        const flaecheFmt = item.flaeche_qm ? `${item.flaeche_qm} m²` : "k. A.";
+        return `
+          <article class="card">
+            <div>
+              <div class="badges">
+                <span class="badge">#${idx + 1} · ${typLabel}</span>
+                <span class="badge rendite">${item.rendite_prozent ?? 0} % Rendite</span>
+              </div>
+              <div class="title">${item.titel || "Ohne Titel"}</div>
+              <div class="meta">
+                📍 ${item.ort || "–"} (${item.region || "–"})<br/>
+                📐 ${flaecheFmt} · 🕒 ${item.datum || "–"}
+              </div>
+            </div>
+            <div>
+              <div class="price" style="margin-bottom:0.65rem;">${preisFmt}</div>
+              <a class="cta" href="${item.link}" target="_blank" rel="noopener noreferrer">Zum Inserat →</a>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    ladeDaten();
   </script>
 </body>
 </html>
