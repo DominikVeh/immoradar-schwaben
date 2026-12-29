@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "titel": "Gepflegte 3-Zimmer Eigentumswohnung mit Garage in Westerstetten – ab 2027 bezugsfrei!",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Ulm",
+    "preis": 229000,
+    "flaeche_qm": 95.0,
+    "rendite_prozent": 6.47,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-3-zimmer-eigentumswohnung-mit-garage-in-westerstetten-ab-2027-bezugsfrei-/3516099273-196-8690",
+    "datum": "2026-12-29 11:55"
+  },
+  {
+    "titel": "Modernisierte Dachgeschosswohnung mit Garage in Westerstetten - vermietet!",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Ulm",
+    "preis": 249000,
+    "flaeche_qm": 92.0,
+    "rendite_prozent": 5.76,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-dachgeschosswohnung-mit-garage-in-westerstetten-vermietet-/3516099950-196-8690",
+    "datum": "2026-12-29 11:55"
+  },
+  {
+    "titel": "Attraktive Kapitalanlage in Augsburg-Kriegshaber | 84 m² mit Balkon | Bereits vermietet",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 270000,
+    "flaeche_qm": 84.0,
+    "rendite_prozent": 4.78,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-kapitalanlage-in-augsburg-kriegshaber-84-m-mit-balkon-bereits-vermietet/3556953399-196-7529",
+    "datum": "2026-12-29 11:55"
+  },
+  {
+    "titel": "4-Zimmer-Eigentumswohnung mit großzügigem Gartenanteil in Neu-Ulm/Burlafingen!",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Ulm",
+    "preis": 325000,
+    "flaeche_qm": 100.55,
+    "rendite_prozent": 4.64,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-eigentumswohnung-mit-grosszuegigem-gartenanteil-in-neu-ulm-burlafingen-/3596149756-196-6682",
+    "datum": "2026-12-29 11:55"
+  },
+  {
+    "titel": "Zentrale 3-Zimmer Wohnung in Kriegshaber",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 265000,
+    "flaeche_qm": 75.0,
+    "rendite_prozent": 4.35,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/zentrale-3-zimmer-wohnung-in-kriegshaber/3471939764-196-7529",
+    "datum": "2026-12-29 11:55"
+  },
+  {
+    "titel": "Schorer-Immobilien: Gepflegte Kapitalanlage mit Fernblick in Augsburg-Haunstetten",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 199000,
+    "flaeche_qm": 55.0,
+    "rendite_prozent": 4.25,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/schorer-immobilien-gepflegte-kapitalanlage-mit-fernblick-in-augsburg-haunstetten/3573244396-196-7531",
+    "datum": "2026-12-29 11:55"
+  },
+  {
+    "titel": "ULM - 3,5-Zimmer-Wohnung mit überdachter Loggia & PKW-Stellplatz",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Ulm",
+    "preis": 249000,
+    "flaeche_qm": 66.39,
+    "rendite_prozent": 4.16,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/ulm-3-5-zimmer-wohnung-mit-ueberdachter-loggia-pkw-stellplatz/3542176144-196-9343",
+    "datum": "2026-12-29 11:55"
+  },
+  {
+    "titel": "Vermietete 3 Zimmer Wohnung in Augsburg Oberhausen",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 249000,
+    "flaeche_qm": 62.9,
+    "rendite_prozent": 3.88,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-3-zimmer-wohnung-in-augsburg-oberhausen/3559513591-196-7528",
+    "datum": "2026-12-29 11:55"
+  },
+  {
+    "titel": "Gemütliche Stadtwohnung im beliebten Stadtjägerviertel",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 169000,
+    "flaeche_qm": 39.71,
+    "rendite_prozent": 3.61,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-stadtwohnung-im-beliebten-stadtjaegerviertel/3545808052-196-7527",
+    "datum": "2026-12-29 11:55"
+  },
+  {
+    "titel": "Großzügige 2-Zimmer-Wohnung mit zwei Balkonen und TG-Stellplatz in Königsbrunn *Provisions",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Königsbrunn",
+    "preis": 282000,
+    "flaeche_qm": 79.68,
+    "rendite_prozent": 3.56,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-2-zimmer-wohnung-mit-zwei-balkonen-und-tg-stellplatz-in-koenigsbrunn-provisionsfrei-/3608953895-196-7034",
+    "datum": "2026-12-29 11:55"
+  }
+]
