@@ -13,6 +13,22 @@ on:
         description: 'Objektart (alle, ETW, Haus)'
         required: false
         default: 'alle'
+      max_preis:
+        description: 'Max. Kaufpreis in Euro'
+        required: false
+        default: '350000'
+      min_rendite:
+        description: 'Min. Rendite in Prozent'
+        required: false
+        default: '0'
+      suche:
+        description: 'Stichwort (optional)'
+        required: false
+        default: ''
+      limit:
+        description: 'Anzahl Top-Treffer (z.B. 3, 5, 10)'
+        required: false
+        default: '10'
       send_telegram:
         description: 'Telegram senden? (true/false)'
         required: false
@@ -42,6 +58,10 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SCAN_REGION: ${{ github.event.inputs.region || 'alle' }}
           SCAN_TYP: ${{ github.event.inputs.typ || 'alle' }}
+          SCAN_MAX_PREIS: ${{ github.event.inputs.max_preis || '350000' }}
+          SCAN_MIN_RENDITE: ${{ github.event.inputs.min_rendite || '0' }}
+          SCAN_SUCHE: ${{ github.event.inputs.suche || '' }}
+          SCAN_LIMIT: ${{ github.event.inputs.limit || '10' }}
           SEND_TELEGRAM: ${{ github.event.inputs.send_telegram || 'true' }}
         run: python immoradar_bot.py
 
