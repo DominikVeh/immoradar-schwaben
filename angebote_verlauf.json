@@ -77,7 +77,7 @@
     "flaeche_qm": 39.71,
     "rendite_prozent": 3.61,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-stadtwohnung-im-beliebten-stadtjaegerviertel/3545808052-196-7527",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -101,7 +101,7 @@
     "flaeche_qm": 92.0,
     "rendite_prozent": 5.76,
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-dachgeschosswohnung-mit-garage-in-westerstetten-vermietet-/3516099950-196-8690",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -114,7 +114,7 @@
     "flaeche_qm": 95.0,
     "rendite_prozent": 6.47,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-3-zimmer-eigentumswohnung-mit-garage-in-westerstetten-ab-2027-bezugsfrei-/3516099273-196-8690",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -138,7 +138,7 @@
     "flaeche_qm": 100.55,
     "rendite_prozent": 4.64,
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-eigentumswohnung-mit-grosszuegigem-gartenanteil-in-neu-ulm-burlafingen-/3596149756-196-6682",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -151,7 +151,7 @@
     "flaeche_qm": 66.39,
     "rendite_prozent": 4.16,
     "link": "https://www.kleinanzeigen.de/s-anzeige/ulm-3-5-zimmer-wohnung-mit-ueberdachter-loggia-pkw-stellplatz/3542176144-196-9343",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -221,7 +221,7 @@
     "flaeche_qm": 75.0,
     "rendite_prozent": 4.35,
     "link": "https://www.kleinanzeigen.de/s-anzeige/zentrale-3-zimmer-wohnung-in-kriegshaber/3471939764-196-7529",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-27"
   },
   {
@@ -249,12 +249,14 @@
   {
     "titel": "Attraktive 2-Zimmer-Wohnung mit Balkon im begehrten Stadtteil Göggingen",
     "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
     "ort": "Augsburg",
     "preis": 246000,
     "flaeche_qm": 54.21,
     "rendite_prozent": 3.38,
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-2-zimmer-wohnung-mit-balkon-im-begehrten-stadtteil-goeggingen/3574259695-196-7532",
-    "datum": "2026-12-28 08:25",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-28"
   },
   {
@@ -267,7 +269,7 @@
     "flaeche_qm": 33.16,
     "rendite_prozent": 3.24,
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-lage-nahe-uniklinik-1-zimmer-apartment-mit-ausblick-im-8-og-provisionsfrei-/3608954857-196-7051",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-28"
   },
   {
@@ -280,7 +282,7 @@
     "flaeche_qm": 79.68,
     "rendite_prozent": 3.56,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-2-zimmer-wohnung-mit-zwei-balkonen-und-tg-stellplatz-in-koenigsbrunn-provisionsfrei-/3608953895-196-7034",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-28"
   },
   {
@@ -297,12 +299,14 @@
   {
     "titel": "Frisch sanierte 2-ZKB in TOP-Lage mit Loggia & Aufzug, barrierefrei – Provisionsfrei",
     "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
     "ort": "Augsburg",
     "preis": 264000,
     "flaeche_qm": 60.0,
     "rendite_prozent": 3.49,
     "link": "https://www.kleinanzeigen.de/s-anzeige/frisch-sanierte-2-zkb-in-top-lage-mit-loggia-aufzug-barrierefrei-provisionsfrei/3582004894-196-7523",
-    "datum": "2026-12-29 07:05",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -315,7 +319,7 @@
     "flaeche_qm": 62.9,
     "rendite_prozent": 3.88,
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-3-zimmer-wohnung-in-augsburg-oberhausen/3559513591-196-7528",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -328,7 +332,7 @@
     "flaeche_qm": 43.0,
     "rendite_prozent": 3.07,
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-perfekte-stadtwohnung-im-beliebten-augsburger-antonsviertel/3586923555-196-7525",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -341,7 +345,7 @@
     "flaeche_qm": 55.0,
     "rendite_prozent": 4.25,
     "link": "https://www.kleinanzeigen.de/s-anzeige/schorer-immobilien-gepflegte-kapitalanlage-mit-fernblick-in-augsburg-haunstetten/3573244396-196-7531",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -389,7 +393,20 @@
     "flaeche_qm": 30.0,
     "rendite_prozent": 3.49,
     "link": "https://www.kleinanzeigen.de/s-anzeige/sofort-bezugsfrei-gepflegte-1-zimmer-wohnung-mit-balkon-und-stellplatz-in-zentraler-lage-neu-ulms/3574196135-196-6681",
-    "datum": "2026-12-29 11:55",
+    "datum": "2026-12-29 19:25",
+    "erstmal_gesehen": "2026-12-29"
+  },
+  {
+    "titel": "Gartenwohnung in Friedberg bei Augsburg kaufen – eigener Garten und Südwestterrasse",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 215000,
+    "flaeche_qm": 37.0,
+    "rendite_prozent": 2.64,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/gartenwohnung-in-friedberg-bei-augsburg-kaufen-eigener-garten-und-suedwestterrasse/3585759486-196-7138",
+    "datum": "2026-12-29 19:25",
     "erstmal_gesehen": "2026-12-29"
   }
 ]
