@@ -39,16 +39,39 @@
     h1 { margin: 0; font-size: 1.65rem; letter-spacing: -0.02em; }
     .sub { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
 
-    .tabs { display: flex; gap: 0.5rem; background: var(--panel); padding: 0.35rem; border-radius: 12px; border: 1px solid var(--border); }
+    .tabs { display: flex; gap: 0.4rem; background: var(--panel); padding: 0.35rem; border-radius: 12px; border: 1px solid var(--border); flex-wrap: wrap; }
     .tab {
-      border: 0; background: transparent; color: var(--muted); padding: 0.55rem 0.95rem;
+      border: 0; background: transparent; color: var(--muted); padding: 0.5rem 0.85rem;
       border-radius: 9px; font-weight: 600; cursor: pointer;
     }
     .tab.active { background: var(--accent); color: #062033; }
 
+    .live-box {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(34, 197, 94, 0.10));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 16px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.75rem;
+      align-items: end;
+    }
+    .btn-live {
+      background: var(--accent-2);
+      color: #052e16;
+      border: 0;
+      border-radius: 10px;
+      padding: 0.65rem 1rem;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .btn-live:disabled { opacity: 0.6; cursor: wait; }
+
     .filters {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
       gap: 0.75rem;
       background: rgba(30, 41, 59, 0.85);
       border: 1px solid var(--border);
@@ -67,9 +90,7 @@
       display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
       gap: 0.75rem; margin-bottom: 1rem;
     }
-    .stat {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 0.85rem 1rem;
-    }
+    .stat { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 0.85rem 1rem; }
     .stat .k { font-size: 0.78rem; color: var(--muted); }
     .stat .v { font-size: 1.3rem; font-weight: 700; margin-top: 0.2rem; }
 
@@ -106,18 +127,56 @@
         <div class="sub" id="statusText">Lade Daten...</div>
       </div>
       <div class="tabs" role="tablist">
-        <button class="tab active" id="tab-heute" onclick="setModus('heute')">Top 3 Heute</button>
-        <button class="tab" id="tab-gesamt" onclick="setModus('gesamt')">Top 3 Gesamt</button>
+        <button class="tab active" id="tab-heute" onclick="setModus('heute')">Letzter Scan</button>
+        <button class="tab" id="tab-gesamt" onclick="setModus('gesamt')">Top Gesamt</button>
+        <button class="tab" id="tab-verlauf" onclick="setModus('verlauf')">Alle im Verlauf</button>
       </div>
     </header>
 
+    <!-- Live-Suchlauf direkt starten -->
+    <section class="live-box">
+      <label>
+        Live-Scan Region
+        <select id="scanRegion">
+          <option value="alle">Alle 6 Regionen</option>
+          <option value="Dillingen">Dillingen / Donau</option>
+          <option value="Günzburg">Günzburg</option>
+          <option value="Donauwörth">Donauwörth</option>
+          <option value="Augsburg">Augsburg</option>
+          <option value="Neu-Ulm">Neu-Ulm</option>
+          <option value="Ulm">Ulm</option>
+        </select>
+      </label>
+      <label>
+        Live-Scan Objektart
+        <select id="scanTyp">
+          <option value="alle">ETW & Haus</option>
+          <option value="ETW">Nur Wohnungen (ETW)</option>
+          <option value="Haus">Nur Häuser</option>
+        </select>
+      </label>
+      <button id="btnLiveScan" class="btn-live" onclick="starteLiveScan()">
+        Suchlauf starten
+      </button>
+    </section>
+
+    <!-- Filter-Leiste -->
     <section class="filters">
       <label>
-        Suche (Titel / Stichwort)
+        Anzahl anzeigen
+        <select id="fLimit" onchange="render()">
+          <option value="3">Top 3</option>
+          <option value="5">Top 5</option>
+          <option value="10" selected>Top 10</option>
+          <option value="alle">Alle Treffer</option>
+        </select>
+      </label>
+      <label>
+        Suche (Stichwort)
         <input id="fSuche" type="text" placeholder="z. B. Balkon, Garage..." oninput="render()" />
       </label>
       <label>
-        Objektart
+        Objektart filtern
         <select id="fTyp" onchange="render()">
           <option value="alle">Alle (ETW & Haus)</option>
           <option value="ETW">Nur Wohnungen (ETW)</option>
@@ -150,7 +209,7 @@
     </section>
 
     <section class="stats">
-      <div class="stat"><div class="k">Treffer (gefiltert)</div><div class="v" id="sCount">0</div></div>
+      <div class="stat"><div class="k">Angezeigte Treffer</div><div class="v" id="sCount">0</div></div>
       <div class="stat"><div class="k">Ø Rendite</div><div class="v" id="sRendite">0 %</div></div>
       <div class="stat"><div class="k">Günstigster Preis</div><div class="v" id="sMinPreis">–</div></div>
     </section>
@@ -159,9 +218,15 @@
   </div>
 
   <script>
+    // HIER DEINEN GITHUB-BENUTZERNAMEN EINTRAGEN:
+    const GH_USER = "DominikVeh";
+    const GH_REPO = "immoradar-schwaben";
+    const GH_WORKFLOW = "immoradar.yml";
+
     const QUELLEN = {
       heute: "./angebote.json",
-      gesamt: "./angebote_gesamt.json"
+      gesamt: "./angebote_gesamt.json",
+      verlauf: "./angebote_verlauf.json"
     };
     let modus = "heute";
     let rohDaten = [];
@@ -174,8 +239,9 @@
 
     async function setModus(neuerModus) {
       modus = neuerModus;
-      document.getElementById("tab-heute").classList.toggle("active", modus === "heute");
-      document.getElementById("tab-gesamt").classList.toggle("active", modus === "gesamt");
+      ["heute", "gesamt", "verlauf"].forEach(m =>
+        document.getElementById(`tab-${m}`).classList.toggle("active", m === modus)
+      );
       await ladeDaten();
     }
 
@@ -188,7 +254,7 @@
         const daten = await res.json();
         rohDaten = Array.isArray(daten) ? daten : [];
         befuelleOrte();
-        status.textContent = `Ansicht: ${modus === "heute" ? "Top 3 Heute" : "Top 3 Gesamt"} · ${rohDaten.length} Datensätze geladen`;
+        status.textContent = `${rohDaten.length} Datensätze geladen`;
         render();
       } catch (e) {
         rohDaten = [];
@@ -213,6 +279,7 @@
       const maxPreis = Number(document.getElementById("fPreis").value) || Infinity;
       const minRendite = Number(document.getElementById("fRendite").value) || 0;
       const sort = document.getElementById("fSort").value;
+      const limitVal = document.getElementById("fLimit").value;
 
       let liste = rohDaten.filter(item => {
         const itemTyp = erkenneTyp(item);
@@ -233,6 +300,10 @@
         if (sort === "flaeche") return (b.flaeche_qm || 0) - (a.flaeche_qm || 0);
         return (b.rendite_prozent || 0) - (a.rendite_prozent || 0);
       });
+
+      if (limitVal !== "alle") {
+        liste = liste.slice(0, Number(limitVal));
+      }
 
       document.getElementById("sCount").textContent = liste.length;
       const avgR = liste.length
@@ -274,6 +345,65 @@
           </article>
         `;
       }).join("");
+    }
+
+    async function starteLiveScan() {
+      let token = localStorage.getItem("immoradar_gh_token");
+      if (!token) {
+        token = prompt("Einmalig dein GitHub Fine-grained Token (Actions: Read & Write) eingeben:");
+        if (!token) return;
+        localStorage.setItem("immoradar_gh_token", token.trim());
+      }
+
+      const region = document.getElementById("scanRegion").value;
+      const typ = document.getElementById("scanTyp").value;
+      const btn = document.getElementById("btnLiveScan");
+      const status = document.getElementById("statusText");
+
+      btn.disabled = true;
+      btn.textContent = "Starte Scan...";
+      status.textContent = `Live-Scan gestartet: ${region} / ${typ} ...`;
+
+      try {
+        const res = await fetch(
+          `https://api.github.com/repos/${GH_USER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`,
+          {
+            method: "POST",
+            headers: {
+              "Accept": "application/vnd.github+json",
+              "Authorization": `Bearer ${token}`,
+              "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+              ref: "main",
+              inputs: {
+                region: region,
+                typ: typ,
+                send_telegram: "false"
+              }
+            })
+          }
+        );
+
+        if (res.status === 204) {
+          btn.textContent = "Scan läuft (lädt in 45s)...";
+          setTimeout(async () => {
+            await setModus("heute");
+            btn.disabled = false;
+            btn.textContent = "Suchlauf starten";
+          }, 45000);
+        } else if (res.status === 401 || res.status === 403) {
+          localStorage.removeItem("immoradar_gh_token");
+          throw new Error("Token ungültig oder ohne Actions-Rechte.");
+        } else {
+          throw new Error(`HTTP ${res.status}`);
+        }
+      } catch (e) {
+        alert(`Fehler beim Starten: ${e.message}`);
+        btn.disabled = false;
+        btn.textContent = "Suchlauf starten";
+        status.textContent = "Bereit";
+      }
     }
 
     ladeDaten();
