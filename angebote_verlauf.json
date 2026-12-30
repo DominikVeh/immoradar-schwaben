@@ -671,8 +671,9 @@
     "preis": 122000,
     "flaeche_qm": 41.0,
     "rendite_prozent": 4.64,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/kleine-wohnung-grosses-potenzial-1-5-zimmer-wohnung-mit-suedbalkon-in-guenzburg-zu-verkaufen-/3599054502-196-6712",
-    "datum": "2026-12-30 18:56",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -738,8 +739,9 @@
     "preis": 239000,
     "flaeche_qm": 84.0,
     "rendite_prozent": 4.85,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/in-guenzburg-zentral-gelegene-gepflegte-3-5-zimmer-etagenwohnung-mit-loggia-garage-/3596041680-196-6712",
-    "datum": "2026-12-30 18:56",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -751,8 +753,9 @@
     "preis": 185000,
     "flaeche_qm": 59.0,
     "rendite_prozent": 4.4,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-2-zimmer-wohnung-mit-wohlfuehlfaktor-in-guenzburg/3527213597-196-6712",
-    "datum": "2026-12-30 18:56",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -764,8 +767,9 @@
     "preis": 325496,
     "flaeche_qm": 52.81,
     "rendite_prozent": 2.24,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zimmer-neubauwohnung-mit-grossem-balkon-in-guenzburg/3606356668-196-6712",
-    "datum": "2026-12-30 18:56",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -777,8 +781,9 @@
     "preis": 234000,
     "flaeche_qm": 77.0,
     "rendite_prozent": 4.54,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-suedwestbalkon-und-aufzug-raum-fuer-ihre-ideen-in-guenzburg/3594829684-196-6712",
-    "datum": "2026-12-30 08:18",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -796,15 +801,16 @@
   },
   {
     "titel": "2-Zimmer-Wohnung mit Gestaltungspotenzial, großzügiger Dachterrasse und Garage!",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Dillingen",
+    "ort": "Raum Günzburg",
     "preis": 169000,
     "flaeche_qm": 58.91,
     "rendite_prozent": 4.39,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-gestaltungspotenzial-grosszuegiger-dachterrasse-und-garage-/3594558461-196-6712",
-    "datum": "2026-12-29 19:50",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1129,8 +1135,9 @@
     "preis": 310000,
     "flaeche_qm": 84.0,
     "rendite_prozent": 3.54,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-in-top-lage-in-leipheim-provisionsfrei/3605621386-196-6703",
-    "datum": "2026-12-29 21:10",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1155,8 +1162,9 @@
     "preis": 249000,
     "flaeche_qm": 83.76,
     "rendite_prozent": 4.64,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/ueber-den-daechern-von-guenzburg-3-zimmer-wohnung-mit-loggia-und-gestaltungspotenzial-zu-verkaufen-/3589866672-196-6712",
-    "datum": "2026-12-29 21:10",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1168,8 +1176,9 @@
     "preis": 220000,
     "flaeche_qm": 69.0,
     "rendite_prozent": 4.1,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-eigentumswohnung-in-leipheim/3599916819-196-6703",
-    "datum": "2026-12-29 21:10",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1181,8 +1190,9 @@
     "preis": 192500,
     "flaeche_qm": 37.0,
     "rendite_prozent": 2.65,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/kapitalanlage-attraktive-seniorenwohnung-im-zentrum/3570008189-196-6712",
-    "datum": "2026-12-29 21:10",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1194,8 +1204,9 @@
     "preis": 327000,
     "flaeche_qm": 87.3,
     "rendite_prozent": 3.68,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/schoene-3-zimmer-wohnung-in-traumlage-mit-balkon-und-tiefgaragenstellplatz/3569492350-196-6712",
-    "datum": "2026-12-29 21:10",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1207,8 +1218,9 @@
     "preis": 238000,
     "flaeche_qm": 72.0,
     "rendite_prozent": 4.17,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-maisonette-wohnung-in-89312-guenzburg/3569674308-196-6712",
-    "datum": "2026-12-29 21:10",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1220,8 +1232,9 @@
     "preis": 139000,
     "flaeche_qm": 35.0,
     "rendite_prozent": 3.47,
+    "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-wohnung-in-guenzburg/3539871596-196-6712",
-    "datum": "2026-12-29 21:10",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1734,6 +1747,216 @@
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/professionell-geplant-individuell-ausgebaut-clever-gespart/3487081122-208-7100",
     "datum": "2026-12-30 23:06",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Charmante 4-Zimmer-Dachgeschosswohnung in ruhiger Lage von Reisensburg",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 199000,
+    "flaeche_qm": 75.0,
+    "rendite_prozent": 4.75,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-4-zimmer-dachgeschosswohnung-in-ruhiger-lage-von-reisensburg/3587145625-196-6712",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Modernes 2-Zimmer-Dachstudio mit Loggia | KfW 40!",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 249000,
+    "flaeche_qm": 52.27,
+    "rendite_prozent": 2.64,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-2-zimmer-dachstudio-mit-loggia-kfw-40-/3549251561-196-6707",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "2-Zimmer-Neubau mit Terrasse & ca. 75 m² Garten | KfW 40!",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 335000,
+    "flaeche_qm": 75.0,
+    "rendite_prozent": 2.82,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-neubau-mit-terrasse-ca-75-m-garten-kfw-40-/2754973096-196-6707",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Gemütliche 3-Zimmer Wohnung / Balkon / Neubau / KfW-40!",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 339000,
+    "flaeche_qm": 73.17,
+    "rendite_prozent": 2.72,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-3-zimmer-wohnung-balkon-neubau-kfw-40-/2700858203-196-6707",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "1 Zimmer - Wohnung mit Dachterrasse Provisionsfrei - schnell sein!",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 182400,
+    "flaeche_qm": 49.0,
+    "rendite_prozent": 3.38,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-wohnung-mit-dachterrasse-provisionsfrei-schnell-sein-/3496058870-196-6702",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "85 m², Balkon & Stellplatz – großzügige 3-Zimmer-Wohnung in Reisensburg",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 249000,
+    "flaeche_qm": 85.0,
+    "rendite_prozent": 4.3,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/85-m-balkon-stellplatz-grosszuegige-3-zimmer-wohnung-in-reisensburg/3528784000-196-6712",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Möblierte Dachgeschosswohnung im Herzen der Günzburger Altstadt",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Günzburg",
+    "preis": 288000,
+    "flaeche_qm": 80.75,
+    "rendite_prozent": 3.87,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/moeblierte-dachgeschosswohnung-im-herzen-der-guenzburger-altstadt/3604887298-196-6712",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Altstadtflair trifft Kapitalanlage – 2-Zimmerwohnung in Günzburg",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Günzburg",
+    "preis": 132500,
+    "flaeche_qm": 37.8,
+    "rendite_prozent": 3.94,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/altstadtflair-trifft-kapitalanlage-2-zimmerwohnung-in-guenzburg/3604896444-196-6712",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Ohne Makler  1 Zimmer - Wohnung mit Dachterrasse",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 182400,
+    "flaeche_qm": 49.0,
+    "rendite_prozent": 3.38,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/ohne-makler-1-zimmer-wohnung-mit-dachterrasse/3600689000-196-6702",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "3-Zimmer-Wohnung im Herzen Reisensburgs",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Günzburg",
+    "preis": 239000,
+    "flaeche_qm": 78.0,
+    "rendite_prozent": 4.5,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-im-herzen-reisensburgs/3600163158-196-6712",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Bei Günzburg:  Große Doppelhaushälfte mit zwei Wohnbereichen",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "haus",
+    "ort": "Günzburg",
+    "preis": null,
+    "flaeche_qm": 240.0,
+    "rendite_prozent": 0.0,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/bei-guenzburg-grosse-doppelhaushaelfte-mit-zwei-wohnbereichen/3606927174-208-6697",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Professionell geplant - Individuell ausgebaut - Clever gespart",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "haus",
+    "ort": "Raum Günzburg",
+    "preis": 295900,
+    "flaeche_qm": 120.0,
+    "rendite_prozent": 5.11,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/professionell-geplant-individuell-ausgebaut-clever-gespart/3487052147-208-6697",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Professionell geplant - Individuell ausgebaut - Clever gespart",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "haus",
+    "ort": "Raum Günzburg",
+    "preis": 325900,
+    "flaeche_qm": 120.0,
+    "rendite_prozent": 4.64,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/professionell-geplant-individuell-ausgebaut-clever-gespart/3487062557-208-6702",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Professionell geplant - Individuell ausgebaut - Clever gespart",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "haus",
+    "ort": "Raum Günzburg",
+    "preis": 295900,
+    "flaeche_qm": 120.0,
+    "rendite_prozent": 5.11,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/professionell-geplant-individuell-ausgebaut-clever-gespart/3487094691-208-6707",
+    "datum": "2026-12-30 23:12",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "Attraktives Reihenhaus in Günzburg",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "haus",
+    "ort": "Günzburg",
+    "preis": 300000,
+    "flaeche_qm": 120.0,
+    "rendite_prozent": 5.52,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/attraktives-reihenhaus-in-guenzburg/3587612221-208-6712",
+    "datum": "2026-12-30 23:12",
     "erstmal_gesehen": "2026-12-30"
   }
 ]
