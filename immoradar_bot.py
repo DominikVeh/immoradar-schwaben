@@ -14,7 +14,8 @@ TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 SCAN_REGION = os.environ.get("SCAN_REGION", "alle").strip().lower()
 SCAN_TYP = os.environ.get("SCAN_TYP", "alle").strip().lower()
 SCAN_RADIUS = os.environ.get("SCAN_RADIUS", "20").strip()
-SCAN_MAX_PREIS = int(float(os.environ.get("SCAN_MAX_PREIS", "350000") or 350000))
+SCAN_MAX_PREIS_RAW = os.environ.get("SCAN_MAX_PREIS", "").strip()
+SCAN_MAX_PREIS = int(float(SCAN_MAX_PREIS_RAW)) if SCAN_MAX_PREIS_RAW else None
 SCAN_MIN_RENDITE = float(os.environ.get("SCAN_MIN_RENDITE", "0") or 0)
 SCAN_SUCHE = os.environ.get("SCAN_SUCHE", "").strip().lower()
 SCAN_LIMIT = int(os.environ.get("SCAN_LIMIT", "10") or 10)
@@ -85,10 +86,19 @@ MIETSPIEGEL = {
     "default": 10.50
 }
 
+# Nur noch echte Zustands-/Abbruch-Kriterien (kein "suche", kein "erbbaurecht", Versteigerung ist optional in der App)
 AUSSCHLUSS_KEYWORDS = [
     "entkernung", "abriss", "sanierungsbedürftig", "stark renovierungsbedürftig",
-    "kernsanierung", "schrott", "handwerkerobjekt", "abbruchobjekt",
-    "erbbaurecht", "zwangsversteigerung", "teilungsversteigerung", "suche"
+    "kernsanierung", "schrott", "handwerkerobjekt", "abbruchobjekt"
+]
+
+MFH_KEYWORDS = [
+    "mehrfamilienhaus", "mfh", "zweifamilienhaus", "dreifamilienhaus",
+    "renditeobjekt", "zinshaus", "kapitalanlage"
+]
+
+VERSTEIGERUNG_KEYWORDS = [
+    "zwangsversteigerung", "teilungsversteigerung", "versteigerung"
 ]
 
 HEADERS = {
@@ -101,16 +111,17 @@ def extrahiere_preis(text):
     treffer = re.findall(r'(\d{1,3}(?:\.\d{3})+|\d{5,7})\s*€', text)
     if treffer:
         zahl = int(treffer[0].replace(".", ""))
-        if 30000 <= zahl <= 2000000:
+        if 1000 <= zahl <= 10000000:
             return zahl
     return None
 
 
 def extrahiere_flaeche(text):
-    treffer = re.search(r'(\d{2,3}(?:[.,]\d{1,2})?)\s*(?:m²|qm|m2)', text, re.IGNORECASE)
+    # Keine Obergrenze mehr, damit auch große MFH sauber erkannt werden
+    treffer = re.search(r'(\d{2,4}(?:[.,]\d{1,2})?)\s*(?:m²|qm|m2)', text, re.IGNORECASE)
     if treffer:
         val = float(treffer.group(1).replace(",", "."))
-        if 20 <= val <= 450:
+        if val >= 15:
             return val
     return None
 
@@ -134,7 +145,10 @@ def hole_kleinanzeigen():
     for label, region_key, typ_key, basis_url in SUCH_BASIS_URLS:
         if SCAN_REGION not in ("", "alle") and SCAN_REGION != region_key:
             continue
-        if SCAN_TYP not in ("", "alle") and SCAN_TYP != typ_key:
+        # Bei Suche nach "mfh" muss die Haus-Kategorie (c208) durchsucht werden
+        if SCAN_TYP == "mfh" and typ_key != "haus":
+            continue
+        elif SCAN_TYP not in ("", "alle", "mfh") and SCAN_TYP != typ_key:
             continue
 
         url = baue_url(basis_url)
@@ -177,26 +191,39 @@ def hole_kleinanzeigen():
                     karte_text = karte.get_text(" ", strip=True)
 
             gesamt_text = f"{titel} {karte_text}".lower()
+
             if any(kw in gesamt_text for kw in AUSSCHLUSS_KEYWORDS):
                 continue
             if SCAN_SUCHE and SCAN_SUCHE not in gesamt_text:
                 continue
 
+            # MFH-Erkennung
+            objekt_typ = typ_key
+            if typ_key == "haus" and any(kw in gesamt_text for kw in MFH_KEYWORDS):
+                objekt_typ = "mfh"
+            if SCAN_TYP == "mfh" and objekt_typ != "mfh":
+                continue
+
+            # Versteigerung als optionales Flag (nicht hart ausschließen!)
+            ist_versteigerung = any(kw in gesamt_text for kw in VERSTEIGERUNG_KEYWORDS)
+
+            # Ort erkennen – mit Fallback auf die über die Umkreis-URL abgefragte Region
             gefundener_ort = None
             for ort_name in erlaubte_fuer_region:
                 if ort_name in gesamt_text:
                     gefundener_ort = ort_name.capitalize()
                     break
             if not gefundener_ort:
-                continue
+                gefundener_ort = f"Raum {region_key.capitalize()}"
 
+            # Preis: VB / Preis auf Anfrage (None) bleibt erhalten!
             preis = extrahiere_preis(karte_text)
-            if not preis or preis > SCAN_MAX_PREIS:
+            if SCAN_MAX_PREIS is not None and preis is not None and preis > SCAN_MAX_PREIS:
                 continue
 
             flaeche = extrahiere_flaeche(gesamt_text)
             rendite = schaetze_rendite(preis, flaeche, gesamt_text)
-            if rendite < SCAN_MIN_RENDITE:
+            if SCAN_MIN_RENDITE > 0 and rendite < SCAN_MIN_RENDITE:
                 continue
 
             gesehene_links.add(voll_link)
@@ -204,11 +231,12 @@ def hole_kleinanzeigen():
                 "titel": titel[:90],
                 "region": label,
                 "region_key": region_key,
-                "typ": typ_key,
+                "typ": objekt_typ,
                 "ort": gefundener_ort,
                 "preis": preis,
                 "flaeche_qm": flaeche,
                 "rendite_prozent": rendite,
+                "ist_versteigerung": ist_versteigerung,
                 "link": voll_link,
                 "datum": datetime.now().strftime("%Y-%m-%d %H:%M")
             })
@@ -267,8 +295,8 @@ def sende_telegram(top_angebote):
     else:
         nachricht = f"🏠 *ImmoRadar Schwaben – Deine Top {len(top_angebote)}:*\n\n"
         for idx, item in enumerate(top_angebote, 1):
-            preis_str = f"{item['preis']:,} €".replace(",", ".")
-            flaeche_str = f"{item['flaeche_qm']} m²" if item["flaeche_qm"] else "k. A."
+            preis_str = f"{item['preis']:,} €".replace(",", ".") if item.get("preis") else "VB / auf Anfrage"
+            flaeche_str = f"{item['flaeche_qm']} m²" if item.get("flaeche_qm") else "k. A."
             nachricht += (
                 f"*{idx}. {item['titel']}*\n"
                 f"📍 {item['ort']} ({item['region']})\n"
@@ -288,7 +316,7 @@ def sende_telegram(top_angebote):
 
 
 if __name__ == "__main__":
-    print(f"Starte Scan (Region={SCAN_REGION}, Typ={SCAN_TYP}, Radius={SCAN_RADIUS}km, Limit={SCAN_LIMIT})")
+    print(f"Starte Scan (Region={SCAN_REGION}, Typ={SCAN_TYP}, Radius={SCAN_RADIUS}km, MaxPreis={SCAN_MAX_PREIS}, Limit={SCAN_LIMIT})")
     alle_treffer = hole_kleinanzeigen()
     verlauf = aktualisiere_verlauf(alle_treffer)
     top_heute = sortiere_top(alle_treffer, SCAN_LIMIT)
