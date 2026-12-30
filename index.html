@@ -427,12 +427,12 @@
         );
 
         if (res.status === 204) {
-          btn.textContent = "Scan läuft (lädt in 45s)...";
+          btn.textContent = "Scan läuft (lädt in 75s)...";
           setTimeout(async () => {
             await setModus("heute");
             btn.disabled = false;
             btn.textContent = "Suchlauf starten";
-          }, 45000);
+          }, 75000);
         } else if (res.status === 401 || res.status === 403) {
           localStorage.removeItem("immoradar_gh_token");
           throw new Error("Token ungültig oder ohne Actions-Rechte.");
