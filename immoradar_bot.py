@@ -15,7 +15,8 @@ SCAN_REGION = os.environ.get("SCAN_REGION", "alle").strip().lower()
 SCAN_TYP = os.environ.get("SCAN_TYP", "alle").strip().lower()
 SCAN_RADIUS = os.environ.get("SCAN_RADIUS", "20").strip()
 SCAN_MAX_PREIS_RAW = os.environ.get("SCAN_MAX_PREIS", "").strip()
-SCAN_MAX_PREIS = int(float(SCAN_MAX_PREIS_RAW)) if SCAN_MAX_PREIS_RAW else None
+_max_preis_val = int(float(SCAN_MAX_PREIS_RAW)) if SCAN_MAX_PREIS_RAW else 0
+SCAN_MAX_PREIS = _max_preis_val if _max_preis_val > 0 else None
 SCAN_MIN_RENDITE = float(os.environ.get("SCAN_MIN_RENDITE", "0") or 0)
 SCAN_SUCHE = os.environ.get("SCAN_SUCHE", "").strip().lower()
 SCAN_LIMIT = int(os.environ.get("SCAN_LIMIT", "10") or 10)
@@ -86,7 +87,6 @@ MIETSPIEGEL = {
     "default": 10.50
 }
 
-# Nur noch echte Zustands-/Abbruch-Kriterien (kein "suche", kein "erbbaurecht", Versteigerung ist optional in der App)
 AUSSCHLUSS_KEYWORDS = [
     "entkernung", "abriss", "sanierungsbedürftig", "stark renovierungsbedürftig",
     "kernsanierung", "schrott", "handwerkerobjekt", "abbruchobjekt"
@@ -117,7 +117,6 @@ def extrahiere_preis(text):
 
 
 def extrahiere_flaeche(text):
-    # Keine Obergrenze mehr, damit auch große MFH sauber erkannt werden
     treffer = re.search(r'(\d{2,4}(?:[.,]\d{1,2})?)\s*(?:m²|qm|m2)', text, re.IGNORECASE)
     if treffer:
         val = float(treffer.group(1).replace(",", "."))
@@ -145,7 +144,6 @@ def hole_kleinanzeigen():
     for label, region_key, typ_key, basis_url in SUCH_BASIS_URLS:
         if SCAN_REGION not in ("", "alle") and SCAN_REGION != region_key:
             continue
-        # Bei Suche nach "mfh" muss die Haus-Kategorie (c208) durchsucht werden
         if SCAN_TYP == "mfh" and typ_key != "haus":
             continue
         elif SCAN_TYP not in ("", "alle", "mfh") and SCAN_TYP != typ_key:
@@ -197,17 +195,14 @@ def hole_kleinanzeigen():
             if SCAN_SUCHE and SCAN_SUCHE not in gesamt_text:
                 continue
 
-            # MFH-Erkennung
             objekt_typ = typ_key
             if typ_key == "haus" and any(kw in gesamt_text for kw in MFH_KEYWORDS):
                 objekt_typ = "mfh"
             if SCAN_TYP == "mfh" and objekt_typ != "mfh":
                 continue
 
-            # Versteigerung als optionales Flag (nicht hart ausschließen!)
             ist_versteigerung = any(kw in gesamt_text for kw in VERSTEIGERUNG_KEYWORDS)
 
-            # Ort erkennen – mit Fallback auf die über die Umkreis-URL abgefragte Region
             gefundener_ort = None
             for ort_name in erlaubte_fuer_region:
                 if ort_name in gesamt_text:
@@ -216,7 +211,6 @@ def hole_kleinanzeigen():
             if not gefundener_ort:
                 gefundener_ort = f"Raum {region_key.capitalize()}"
 
-            # Preis: VB / Preis auf Anfrage (None) bleibt erhalten!
             preis = extrahiere_preis(karte_text)
             if SCAN_MAX_PREIS is not None and preis is not None and preis > SCAN_MAX_PREIS:
                 continue
