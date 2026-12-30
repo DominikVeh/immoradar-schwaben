@@ -12,7 +12,7 @@
     :root {
       --bg: #0f172a; --panel: #1e293b; --panel-2: #162033;
       --text: #f8fafc; --muted: #94a3b8;
-      --accent: #38bdf8; --accent-2: #22c55e;
+      --accent: #38bdf8; --accent-2: #22c55e; --star: #facc15;
       --border: rgba(148, 163, 184, 0.2);
     }
     * { box-sizing: border-box; }
@@ -72,14 +72,21 @@
       border-radius: 999px; background: rgba(56, 189, 248, 0.15); color: var(--accent);
     }
     .badge.rendite { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
+    .badge.verst { background: rgba(250, 204, 21, 0.18); color: var(--star); }
     .title { font-weight: 700; font-size: 1rem; line-height: 1.35; }
     .meta { color: var(--muted); font-size: 0.86rem; line-height: 1.5; }
     .price { font-size: 1.2rem; font-weight: 800; color: var(--text); }
+    .actions { display: flex; gap: 0.5rem; }
     .cta {
-      display: inline-block; text-align: center; text-decoration: none; font-weight: 700;
+      flex: 1; display: inline-block; text-align: center; text-decoration: none; font-weight: 700;
       background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35);
       padding: 0.55rem 0.8rem; border-radius: 10px;
     }
+    .btn-save {
+      background: var(--panel-2); color: var(--muted); border: 1px solid var(--border);
+      padding: 0.55rem 0.75rem; border-radius: 10px; font-weight: 700; cursor: pointer;
+    }
+    .btn-save.saved { color: var(--star); border-color: rgba(250, 204, 21, 0.5); }
     .empty {
       background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
       padding: 2rem; text-align: center; color: var(--muted);
@@ -97,6 +104,7 @@
         <button class="tab active" id="tab-heute" onclick="setModus('heute')">Letzter Scan</button>
         <button class="tab" id="tab-gesamt" onclick="setModus('gesamt')">Top Gesamt</button>
         <button class="tab" id="tab-verlauf" onclick="setModus('verlauf')">Alle im Verlauf</button>
+        <button class="tab" id="tab-merkliste" onclick="setModus('merkliste')">★ Merkliste (<span id="merkCount">0</span>)</button>
       </div>
     </header>
 
@@ -116,9 +124,18 @@
       <label>
         Objektart
         <select id="fTyp" onchange="render()">
-          <option value="alle">ETW & Haus</option>
+          <option value="alle">Alle (ETW, Haus, MFH)</option>
           <option value="etw">Nur Wohnungen (ETW)</option>
           <option value="haus">Nur Häuser</option>
+          <option value="mfh">Nur Mehrfamilienhäuser (MFH)</option>
+        </select>
+      </label>
+      <label>
+        Versteigerung
+        <select id="fVerst" onchange="render()">
+          <option value="alle">Alle anzeigen</option>
+          <option value="ohne" selected>Ohne Versteigerungen</option>
+          <option value="nur">Nur Versteigerungen</option>
         </select>
       </label>
       <label>
@@ -143,8 +160,8 @@
         </select>
       </label>
       <label>
-        Max. Kaufpreis (€)
-        <input id="fPreis" type="number" step="10000" value="350000" oninput="render()" />
+        Max. Kaufpreis (€, leer = alle)
+        <input id="fPreis" type="number" step="10000" placeholder="unbegrenzt" oninput="render()" />
       </label>
       <label>
         Min. Rendite (%)
@@ -182,6 +199,7 @@
     const GH_USER = "DominikVeh";
     const GH_REPO = "immoradar-schwaben";
     const GH_WORKFLOW = "immoradar.yml";
+    const MERK_KEY = "immoradar_merkliste_v1";
 
     const QUELLEN = {
       heute: "./angebote.json",
@@ -191,10 +209,45 @@
     let modus = "heute";
     let rohDaten = [];
 
+    function ladeMerkliste() {
+      try {
+        const arr = JSON.parse(localStorage.getItem(MERK_KEY) || "[]");
+        return Array.isArray(arr) ? arr : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function speichereMerkliste(arr) {
+      localStorage.setItem(MERK_KEY, JSON.stringify(arr));
+      document.getElementById("merkCount").textContent = arr.length;
+    }
+
+    function toggleMerken(link) {
+      const merk = ladeMerkliste();
+      const idx = merk.findIndex(x => x.link === link);
+      if (idx >= 0) {
+        merk.splice(idx, 1);
+      } else {
+        const item = rohDaten.find(x => x.link === link);
+        if (item) merk.push(item);
+      }
+      speichereMerkliste(merk);
+      if (modus === "merkliste") rohDaten = merk;
+      render();
+    }
+
     function erkenneTyp(item) {
       if (item.typ) return item.typ.toLowerCase();
       const text = `${item.region || ""} ${item.titel || ""}`.toLowerCase();
+      if (text.includes("mehrfamilienhaus") || text.includes("mfh") || text.includes("zweifamilienhaus")) return "mfh";
       return (text.includes("haus") || text.includes("efh") || text.includes("dhh")) ? "haus" : "etw";
+    }
+
+    function typLabel(t) {
+      if (t === "mfh") return "MFH";
+      if (t === "haus") return "Haus";
+      return "ETW";
     }
 
     function erkenneRegionKey(item) {
@@ -211,9 +264,15 @@
 
     async function setModus(neuerModus) {
       modus = neuerModus;
-      ["heute", "gesamt", "verlauf"].forEach(m =>
+      ["heute", "gesamt", "verlauf", "merkliste"].forEach(m =>
         document.getElementById(`tab-${m}`).classList.toggle("active", m === modus)
       );
+      if (modus === "merkliste") {
+        rohDaten = ladeMerkliste();
+        document.getElementById("statusText").textContent = `${rohDaten.length} gemerkte Objekte`;
+        render();
+        return;
+      }
       await ladeDaten();
     }
 
@@ -237,16 +296,22 @@
     function render() {
       const region = document.getElementById("fRegion").value;
       const typ = document.getElementById("fTyp").value;
-      const maxPreis = Number(document.getElementById("fPreis").value) || Infinity;
+      const verst = document.getElementById("fVerst").value;
+      const preisRaw = document.getElementById("fPreis").value.trim();
+      const maxPreis = preisRaw ? Number(preisRaw) : Infinity;
       const minRendite = Number(document.getElementById("fRendite").value) || 0;
       const suche = document.getElementById("fSuche").value.trim().toLowerCase();
       const sort = document.getElementById("fSort").value;
       const limitVal = document.getElementById("fLimit").value;
+      const merkSet = new Set(ladeMerkliste().map(x => x.link));
 
       let liste = rohDaten.filter(item => {
         if (region !== "alle" && erkenneRegionKey(item) !== region) return false;
         if (typ !== "alle" && erkenneTyp(item) !== typ) return false;
-        if ((Number(item.preis) || 0) > maxPreis) return false;
+        const istV = Boolean(item.ist_versteigerung);
+        if (verst === "ohne" && istV) return false;
+        if (verst === "nur" && !istV) return false;
+        if (item.preis !== null && item.preis !== undefined && Number(item.preis) > maxPreis) return false;
         if ((Number(item.rendite_prozent) || 0) < minRendite) return false;
         const text = `${item.titel || ""} ${item.ort || ""} ${item.region || ""}`.toLowerCase();
         if (suche && !text.includes(suche)) return false;
@@ -254,7 +319,7 @@
       });
 
       liste.sort((a, b) => {
-        if (sort === "preis_asc") return (a.preis || 0) - (b.preis || 0);
+        if (sort === "preis_asc") return (a.preis || Infinity) - (b.preis || Infinity);
         if (sort === "preis_desc") return (b.preis || 0) - (a.preis || 0);
         if (sort === "flaeche") return (b.flaeche_qm || 0) - (a.flaeche_qm || 0);
         return (b.rendite_prozent || 0) - (a.rendite_prozent || 0);
@@ -270,16 +335,21 @@
 
       const grid = document.getElementById("grid");
       if (!liste.length) {
-        grid.innerHTML = `<div class="empty">Keine Angebote passen zu diesen Filtern. Klicke auf „Suchlauf starten“, um gezielt neu zu suchen.</div>`;
+        grid.innerHTML = `<div class="empty">${modus === "merkliste" ? "Noch keine Objekte gemerkt." : "Keine Angebote passen zu diesen Filtern. Klicke auf „Suchlauf starten“, um gezielt neu zu suchen."}</div>`;
         return;
       }
 
-      grid.innerHTML = liste.map((item, idx) => `
+      grid.innerHTML = liste.map((item, idx) => {
+        const saved = merkSet.has(item.link);
+        const safeLink = (item.link || "").replace(/'/g, "\\'");
+        const preisText = item.preis ? `${Number(item.preis).toLocaleString("de-DE")} €` : "VB / auf Anfrage";
+        return `
         <article class="card">
           <div>
             <div class="badges">
-              <span class="badge">#${idx + 1} · ${erkenneTyp(item) === "haus" ? "Haus" : "ETW"}</span>
+              <span class="badge">#${idx + 1} · ${typLabel(erkenneTyp(item))}</span>
               <span class="badge rendite">${item.rendite_prozent ?? 0} % Rendite</span>
+              ${item.ist_versteigerung ? `<span class="badge verst">Versteigerung</span>` : ""}
             </div>
             <div class="title">${item.titel || "Ohne Titel"}</div>
             <div class="meta">
@@ -288,11 +358,14 @@
             </div>
           </div>
           <div>
-            <div class="price" style="margin-bottom:0.65rem;">${item.preis ? Number(item.preis).toLocaleString("de-DE") + " €" : "k. A."}</div>
-            <a class="cta" href="${item.link}" target="_blank" rel="noopener noreferrer">Zum Inserat →</a>
+            <div class="price" style="margin-bottom:0.65rem;">${preisText}</div>
+            <div class="actions">
+              <a class="cta" href="${item.link}" target="_blank" rel="noopener noreferrer">Zum Inserat →</a>
+              <button class="btn-save ${saved ? "saved" : ""}" onclick="toggleMerken('${safeLink}')">${saved ? "★ Gemerkt" : "☆ Merken"}</button>
+            </div>
           </div>
-        </article>
-      `).join("");
+        </article>`;
+      }).join("");
     }
 
     async function starteLiveScan() {
@@ -306,7 +379,7 @@
       const region = document.getElementById("fRegion").value;
       const typ = document.getElementById("fTyp").value;
       const radius = document.getElementById("fRadius").value;
-      const maxPreis = document.getElementById("fPreis").value || "350000";
+      const maxPreis = document.getElementById("fPreis").value.trim();
       const minRendite = document.getElementById("fRendite").value || "0";
       const suche = document.getElementById("fSuche").value.trim();
       const limitVal = document.getElementById("fLimit").value === "alle" ? "50" : document.getElementById("fLimit").value;
@@ -364,6 +437,7 @@
       }
     }
 
+    document.getElementById("merkCount").textContent = ladeMerkliste().length;
     ladeDaten();
   </script>
 </body>
