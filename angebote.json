@@ -9,7 +9,7 @@
     "flaeche_qm": 69.0,
     "rendite_prozent": 14.49,
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-3-zimmer-eigentumswohnung-im-baudenkmal-in-ichenhausen-provisionsfrei-/3583523572-196-6706",
-    "datum": "2026-12-30 07:51"
+    "datum": "2026-12-30 07:59"
   },
   {
     "titel": "Gepflegte 3-Zimmer Eigentumswohnung mit Garage in Westerstetten – ab 2027 bezugsfrei!",
@@ -21,7 +21,7 @@
     "flaeche_qm": 95.0,
     "rendite_prozent": 6.47,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-3-zimmer-eigentumswohnung-mit-garage-in-westerstetten-ab-2027-bezugsfrei-/3516099273-196-8690",
-    "datum": "2026-12-30 07:52"
+    "datum": "2026-12-30 07:59"
   },
   {
     "titel": "Großzügige Maisonette-Wohnung mit Wintergarten, Terrasse, Gartenfläche & weiteren Nutzfläc",
@@ -33,7 +33,7 @@
     "flaeche_qm": 159.67,
     "rendite_prozent": 6.43,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-maisonette-wohnung-mit-wintergarten-terrasse-gartenflaeche-weiteren-nutzflaechen/3606204245-196-7157",
-    "datum": "2026-12-30 07:51"
+    "datum": "2026-12-30 07:59"
   },
   {
     "titel": "Modernisierte Dachgeschosswohnung mit Garage in Westerstetten - vermietet!",
@@ -45,19 +45,7 @@
     "flaeche_qm": 92.0,
     "rendite_prozent": 5.76,
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-dachgeschosswohnung-mit-garage-in-westerstetten-vermietet-/3516099950-196-8690",
-    "datum": "2026-12-30 07:52"
-  },
-  {
-    "titel": "Zweifamilienhaus in Ichenhausen mit attraktiven Mieteinnahmen",
-    "region": "Günzburg (Haus)",
-    "region_key": "günzburg",
-    "typ": "haus",
-    "ort": "Ichenhausen",
-    "preis": 330000,
-    "flaeche_qm": 140.0,
-    "rendite_prozent": 5.35,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/zweifamilienhaus-in-ichenhausen-mit-attraktiven-mieteinnahmen/3610184798-208-6706",
-    "datum": "2026-12-30 07:52"
+    "datum": "2026-12-30 07:59"
   },
   {
     "titel": "In Günzburg, zentral gelegene, gepflegte 3,5-Zimmer-Etagenwohnung mit Loggia + Garage!",
@@ -69,7 +57,7 @@
     "flaeche_qm": 84.0,
     "rendite_prozent": 4.85,
     "link": "https://www.kleinanzeigen.de/s-anzeige/in-guenzburg-zentral-gelegene-gepflegte-3-5-zimmer-etagenwohnung-mit-loggia-garage-/3596041680-196-6712",
-    "datum": "2026-12-30 07:51"
+    "datum": "2026-12-30 07:59"
   },
   {
     "titel": "Kleine Wohnung, großes Potenzial! 1,5-Zimmer-Wohnung mit Südbalkon in Günzburg zu verkaufe",
@@ -81,7 +69,7 @@
     "flaeche_qm": 41.0,
     "rendite_prozent": 4.64,
     "link": "https://www.kleinanzeigen.de/s-anzeige/kleine-wohnung-grosses-potenzial-1-5-zimmer-wohnung-mit-suedbalkon-in-guenzburg-zu-verkaufen-/3599054502-196-6712",
-    "datum": "2026-12-30 07:51"
+    "datum": "2026-12-30 07:59"
   },
   {
     "titel": "3-Zimmer-Wohnung mit Südwestbalkon und Aufzug – Raum für Ihre Ideen in Günzburg",
@@ -93,7 +81,7 @@
     "flaeche_qm": 77.0,
     "rendite_prozent": 4.54,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-suedwestbalkon-und-aufzug-raum-fuer-ihre-ideen-in-guenzburg/3594829684-196-6712",
-    "datum": "2026-12-30 07:51"
+    "datum": "2026-12-30 07:59"
   },
   {
     "titel": "Gemütliche 2 Zimmer Wohnung mit Wohlfühlfaktor in Günzburg",
@@ -105,7 +93,7 @@
     "flaeche_qm": 59.0,
     "rendite_prozent": 4.4,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-2-zimmer-wohnung-mit-wohlfuehlfaktor-in-guenzburg/3527213597-196-6712",
-    "datum": "2026-12-30 07:51"
+    "datum": "2026-12-30 07:59"
   },
   {
     "titel": "Wohnen mit Blick ins Grüne – 3-Zimmer-Wohnung mit Einbauküche und Südbalkon in der Parksta",
@@ -117,6 +105,18 @@
     "flaeche_qm": 72.25,
     "rendite_prozent": 4.4,
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-mit-blick-ins-gruene-3-zimmer-wohnung-mit-einbaukueche-und-suedbalkon-in-der-parkstadt/3609258683-196-7157",
-    "datum": "2026-12-30 07:51"
+    "datum": "2026-12-30 07:59"
+  },
+  {
+    "titel": "Schorer-Immobilien: Gepflegte Kapitalanlage mit Fernblick in Augsburg-Haunstetten",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 199000,
+    "flaeche_qm": 55.0,
+    "rendite_prozent": 4.25,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/schorer-immobilien-gepflegte-kapitalanlage-mit-fernblick-in-augsburg-haunstetten/3573244396-196-7531",
+    "datum": "2026-12-30 07:59"
   }
 ]
