@@ -37,6 +37,20 @@
     "erstmal_gesehen": "2026-12-29"
   },
   {
+    "titel": "Einfamilienhaus Ziertheim",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Raum Dillingen",
+    "preis": 124900,
+    "flaeche_qm": 114.0,
+    "rendite_prozent": 11.5,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-ziertheim/3566498088-208-7103",
+    "datum": "2026-12-30 23:05",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
     "titel": "Vermietete 3,5-Zimmer-Wohnung mit 86 m² und offener Küche in Schelklingen",
     "region": "Ulm (ETW)",
     "ort": "Ulm",
@@ -46,6 +60,34 @@
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-3-5-zimmer-wohnung-mit-86-m-und-offener-kueche-in-schelklingen/3589853178-196-8810",
     "datum": "2026-12-27 18:49",
     "erstmal_gesehen": "2026-12-27"
+  },
+  {
+    "titel": "\"Bestlage direkt an der Donau\", älteres EFH/ZFH sucht Eigennutzer/Investor(6%-er) zur Opti",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Raum Dillingen",
+    "preis": 299350,
+    "flaeche_qm": 160.0,
+    "rendite_prozent": 6.73,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/-bestlage-direkt-an-der-donau-aelteres-efh-zfh-sucht-eigennutzer-investor-6-er-zur-optimierung/3465285141-208-7105",
+    "datum": "2026-12-30 23:05",
+    "erstmal_gesehen": "2026-12-30"
+  },
+  {
+    "titel": "3 - Zimmer Erdgeschosswohnung",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Raum Dillingen",
+    "preis": 170000,
+    "flaeche_qm": 89.0,
+    "rendite_prozent": 6.6,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-erdgeschosswohnung/3554172321-196-7113",
+    "datum": "2026-12-30 23:05",
+    "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Gepflegte 3-Zimmer Eigentumswohnung mit Garage in Westerstetten – ab 2027 bezugsfrei!",
@@ -85,42 +127,5 @@
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-1-5-zimmer-wohnung-mit-balkon-und-tageslichtbad-in-schelklingen/3589850155-196-8810",
     "datum": "2026-12-29 19:27",
     "erstmal_gesehen": "2026-12-27"
-  },
-  {
-    "titel": "Landhausidylle mit Scheune, Stadel und vielfältigen Möglichkeiten",
-    "region": "Dillingen (Haus)",
-    "region_key": "dillingen",
-    "typ": "haus",
-    "ort": "Dillingen",
-    "preis": 328000,
-    "flaeche_qm": 165.0,
-    "rendite_prozent": 6.34,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/landhausidylle-mit-scheune-stadel-und-vielfaeltigen-moeglichkeiten/3599784221-208-7108",
-    "datum": "2026-12-29 19:50",
-    "erstmal_gesehen": "2026-12-29"
-  },
-  {
-    "titel": "Ein echtes Raumwunder mit Potenzial - gestalten Sie Ihr neues Zuhause",
-    "region": "Donauwörth (Haus)",
-    "region_key": "donauwörth",
-    "typ": "haus",
-    "ort": "Donauwörth",
-    "preis": 295000,
-    "flaeche_qm": 140.0,
-    "rendite_prozent": 6.15,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/ein-echtes-raumwunder-mit-potenzial-gestalten-sie-ihr-neues-zuhause/3577113664-208-7112",
-    "datum": "2026-12-29 21:20",
-    "erstmal_gesehen": "2026-12-29"
-  },
-  {
-    "titel": "zentral gelegenes Haus in 89257 Illertissen",
-    "region": "Ulm (Haus)",
-    "ort": "Illertissen",
-    "preis": 247000,
-    "flaeche_qm": 116.0,
-    "rendite_prozent": 5.92,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/zentral-gelegenes-haus-in-89257-illertissen/3609152476-208-6651",
-    "datum": "2026-12-29 08:06",
-    "erstmal_gesehen": "2026-12-29"
   }
 ]
