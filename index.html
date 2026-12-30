@@ -250,14 +250,24 @@
       return "ETW";
     }
 
+    function normalisiereRegion(str) {
+      return (str || "")
+        .toLowerCase()
+        .replace(/ä/g, "ae")
+        .replace(/ö/g, "oe")
+        .replace(/ü/g, "ue")
+        .replace(/ß/g, "ss")
+        .trim();
+    }
+
     function erkenneRegionKey(item) {
-      if (item.region_key) return item.region_key.toLowerCase();
-      const text = `${item.region || ""} ${item.ort || ""}`.toLowerCase();
-      if (text.includes("dillingen") || text.includes("lauingen") || text.includes("höchstädt") || text.includes("wertingen") || text.includes("gundelfingen")) return "dillingen";
-      if (text.includes("günzburg") || text.includes("guenzburg") || text.includes("leipheim") || text.includes("krumbach") || text.includes("burgau")) return "günzburg";
-      if (text.includes("donauwörth") || text.includes("donauwoerth") || text.includes("nördlingen")) return "donauwörth";
+      if (item.region_key) return normalisiereRegion(item.region_key);
+      const text = normalisiereRegion(`${item.region || ""} ${item.ort || ""}`);
+      if (text.includes("dillingen") || text.includes("lauingen") || text.includes("hoechstaedt") || text.includes("wertingen") || text.includes("gundelfingen")) return "dillingen";
+      if (text.includes("guenzburg") || text.includes("leipheim") || text.includes("krumbach") || text.includes("burgau")) return "guenzburg";
+      if (text.includes("donauwoerth") || text.includes("noerdlingen")) return "donauwoerth";
       if (text.includes("augsburg") || text.includes("friedberg") || text.includes("gersthofen")) return "augsburg";
-      if (text.includes("neu-ulm") || text.includes("senden") || text.includes("weißenhorn")) return "neu-ulm";
+      if (text.includes("neu-ulm") || text.includes("senden") || text.includes("weissenhorn")) return "neu-ulm";
       if (text.includes("ulm")) return "ulm";
       return "sonstige";
     }
@@ -306,7 +316,7 @@
       const merkSet = new Set(ladeMerkliste().map(x => x.link));
 
       let liste = rohDaten.filter(item => {
-        if (region !== "alle" && erkenneRegionKey(item) !== region) return false;
+        if (region !== "alle" && erkenneRegionKey(item) !== normalisiereRegion(region)) return false;
         if (typ !== "alle" && erkenneTyp(item) !== typ) return false;
         const istV = Boolean(item.ist_versteigerung);
         if (verst === "ohne" && istV) return false;
