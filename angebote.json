@@ -1,42 +1,42 @@
 [
   {
-    "titel": "Ältere, in die Jahre gekommene DHH mit Appartement, Doppelgrg.  u. 802 m² in Bobingen-Sied",
-    "region": "Augsburg (Haus)",
-    "region_key": "augsburg",
+    "titel": "„Modernisiertes EFH auf 990 m² Grundstück mit Baupotenzial“",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
     "typ": "haus",
-    "ort": "Bobingen",
-    "preis": 499200,
-    "flaeche_qm": 802.0,
-    "rendite_prozent": 20.24,
+    "ort": "Raum Günzburg",
+    "preis": 469000,
+    "flaeche_qm": 990.0,
+    "rendite_prozent": 26.6,
     "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/aeltere-in-die-jahre-gekommene-dhh-mit-appartement-doppelgrg-u-802-m-in-bobingen-siedlung/3518796826-208-7129",
-    "datum": "2026-12-31 08:03"
+    "link": "https://www.kleinanzeigen.de/s-anzeige/-modernisiertes-efh-auf-990-m-grundstueck-mit-baupotenzial-/3593130789-208-6706",
+    "datum": "2026-12-31 09:31"
   },
   {
-    "titel": "Einfamilienhaus mit Einliegerwohnung & 753 m² Grund in Laupheim",
-    "region": "Neu-Ulm (Haus)",
-    "region_key": "neu-ulm",
-    "typ": "haus",
-    "ort": "Raum Neu-ulm",
-    "preis": 498000,
-    "flaeche_qm": 753.0,
-    "rendite_prozent": 19.05,
-    "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-einliegerwohnung-753-m-grund-in-laupheim/3611621947-208-8553",
-    "datum": "2026-12-31 08:03"
-  },
-  {
-    "titel": "Handwerker aufgepasst! Sanierungsobjekt- Schaffen Sie sich Ihr neues Zuhause!",
+    "titel": "DHH auf einem rund 688 m² großem Grundstück mit Terrasse, zwei Garagen und Keller",
     "region": "Donauwörth (Haus)",
     "region_key": "donauwörth",
     "typ": "haus",
-    "ort": "Raum Donauwörth",
-    "preis": 140000,
-    "flaeche_qm": 181.9,
-    "rendite_prozent": 16.37,
+    "ort": "Nördlingen",
+    "preis": 365000,
+    "flaeche_qm": 688.0,
+    "rendite_prozent": 22.39,
     "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/handwerker-aufgepasst-sanierungsobjekt-schaffen-sie-sich-ihr-neues-zuhause-/3610192286-208-7363",
-    "datum": "2026-12-31 08:03"
+    "link": "https://www.kleinanzeigen.de/s-anzeige/dhh-auf-einem-rund-688-m-grossem-grundstueck-mit-terrasse-zwei-garagen-und-keller/3549775073-208-7170",
+    "datum": "2026-12-31 09:31"
+  },
+  {
+    "titel": "Bezahlbares Wohneigentum mit Gestaltungsmöglichkeiten",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "haus",
+    "ort": "Raum Günzburg",
+    "preis": 80000,
+    "flaeche_qm": 127.0,
+    "rendite_prozent": 20.0,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/bezahlbares-wohneigentum-mit-gestaltungsmoeglichkeiten/3568955971-208-8961",
+    "datum": "2026-12-31 09:31"
   },
   {
     "titel": "Charmante 3-Zimmer-Eigentumswohnung im Baudenkmal in Ichenhausen *PROVISIONSFREI*",
@@ -49,33 +49,33 @@
     "rendite_prozent": 14.49,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-3-zimmer-eigentumswohnung-im-baudenkmal-in-ichenhausen-provisionsfrei-/3583523572-196-6706",
-    "datum": "2026-12-31 08:03"
+    "datum": "2026-12-31 09:31"
   },
   {
-    "titel": "Gepflegtes Stadthaus mit besonderem Charme - Im Erbbaurecht",
-    "region": "Donauwörth (Haus)",
-    "region_key": "donauwörth",
+    "titel": "Architektur mit Charakter – individuelles Wohnen auf versetzten Ebenen",
+    "region": "Neu-Ulm (Haus)",
+    "region_key": "neu-ulm",
     "typ": "haus",
-    "ort": "Raum Donauwörth",
-    "preis": 246000,
-    "flaeche_qm": 225.32,
-    "rendite_prozent": 11.54,
+    "ort": "Raum Neu-ulm",
+    "preis": 349900,
+    "flaeche_qm": 385.0,
+    "rendite_prozent": 13.86,
     "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegtes-stadthaus-mit-besonderem-charme-im-erbbaurecht/3457869214-208-6608",
-    "datum": "2026-12-31 08:03"
+    "link": "https://www.kleinanzeigen.de/s-anzeige/architektur-mit-charakter-individuelles-wohnen-auf-versetzten-ebenen/3604796133-208-8683",
+    "datum": "2026-12-31 09:31"
   },
   {
-    "titel": "Provisionsfrei! Zweifamilienhaus mit Garten & Garage – in Senden",
-    "region": "Ulm (Haus)",
-    "region_key": "ulm",
-    "typ": "mfh",
-    "ort": "Raum Ulm",
-    "preis": 409000,
-    "flaeche_qm": 342.0,
-    "rendite_prozent": 10.54,
+    "titel": "Einfamilienhaus Ziertheim",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Raum Dillingen",
+    "preis": 124900,
+    "flaeche_qm": 114.0,
+    "rendite_prozent": 11.5,
     "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-zweifamilienhaus-mit-garten-garage-in-senden/3596611468-208-6688",
-    "datum": "2026-12-31 08:04"
+    "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-ziertheim/3566498088-208-7103",
+    "datum": "2026-12-31 09:31"
   },
   {
     "titel": "360° | Design in seiner schönsten Form – exklusives Familienhaus mit Einliegerwohnung Ulm",
@@ -88,7 +88,20 @@
     "rendite_prozent": 8.89,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/360-design-in-seiner-schoensten-form-exklusives-familienhaus-mit-einliegerwohnung-ulm/3605505965-208-9340",
-    "datum": "2026-12-31 08:03"
+    "datum": "2026-12-31 09:31"
+  },
+  {
+    "titel": "Mehrfamilienhaus mit Seltenheitswert – 448 m² Wohnfläche, 1.230 m² Grundstück und vielseit",
+    "region": "Neu-Ulm (Haus)",
+    "region_key": "neu-ulm",
+    "typ": "mfh",
+    "ort": "Raum Neu-ulm",
+    "preis": 665000,
+    "flaeche_qm": 448.0,
+    "rendite_prozent": 8.49,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/mehrfamilienhaus-mit-seltenheitswert-448-m-wohnflaeche-1-230-m-grundstueck-und-vielseitige-nutzungsmoeglichkeiten/3431225928-208-18964",
+    "datum": "2026-12-31 09:31"
   },
   {
     "titel": "Gepflegte, vermietete 2-ZKB im Erbbaurecht",
@@ -101,32 +114,19 @@
     "rendite_prozent": 8.14,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-vermietete-2-zkb-im-erbbaurecht/3610719260-196-7531",
-    "datum": "2026-12-31 08:03"
+    "datum": "2026-12-31 09:31"
   },
   {
-    "titel": "Mehrfamilienhaus mit 8 Wohneinheiten + Kita im Augsburger Univiertel",
-    "region": "Augsburg (Haus)",
-    "region_key": "augsburg",
-    "typ": "mfh",
-    "ort": "Augsburg",
-    "preis": 1600000,
-    "flaeche_qm": 832.0,
-    "rendite_prozent": 7.99,
-    "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/mehrfamilienhaus-mit-8-wohneinheiten-kita-im-augsburger-univiertel/3399473065-208-7525",
-    "datum": "2026-12-31 08:03"
-  },
-  {
-    "titel": "Kapitalanleger oder Wohnen und Gewerbe oder 2 Generationenhaus , 2-Fam. Haus in Sontheim a",
+    "titel": "„4.377 m² Freiheit – vom Bauernhaus zum Familienparadies oder Kapitalanleger",
     "region": "Dillingen (Haus)",
     "region_key": "dillingen",
     "typ": "haus",
     "ort": "Raum Dillingen",
-    "preis": 335000,
-    "flaeche_qm": 207.0,
-    "rendite_prozent": 7.79,
+    "preis": 594800,
+    "flaeche_qm": 377.0,
+    "rendite_prozent": 7.99,
     "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/kapitalanleger-oder-wohnen-und-gewerbe-oder-2-generationenhaus-2-fam-haus-in-sontheim-a-d-brenz-mit-grossem-grundstueck-und-nebengebaeuden/3575419814-208-8955",
-    "datum": "2026-12-31 08:03"
+    "link": "https://www.kleinanzeigen.de/s-anzeige/-4-377-m-freiheit-vom-bauernhaus-zum-familienparadies-oder-kapitalanleger/3409014547-208-7106",
+    "datum": "2026-12-31 09:31"
   }
 ]
