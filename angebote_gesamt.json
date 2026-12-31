@@ -21,7 +21,7 @@
     "rendite_prozent": 20.24,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/aeltere-in-die-jahre-gekommene-dhh-mit-appartement-doppelgrg-u-802-m-in-bobingen-siedlung/3518796826-208-7129",
-    "datum": "2026-12-31 00:00",
+    "datum": "2026-12-31 08:03",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -35,7 +35,7 @@
     "rendite_prozent": 19.05,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-einliegerwohnung-753-m-grund-in-laupheim/3611621947-208-8553",
-    "datum": "2026-12-30 23:34",
+    "datum": "2026-12-31 08:03",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -62,7 +62,7 @@
     "rendite_prozent": 16.37,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/handwerker-aufgepasst-sanierungsobjekt-schaffen-sie-sich-ihr-neues-zuhause-/3610192286-208-7363",
-    "datum": "2026-12-30 23:34",
+    "datum": "2026-12-31 08:03",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -76,7 +76,7 @@
     "rendite_prozent": 14.49,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-3-zimmer-eigentumswohnung-im-baudenkmal-in-ichenhausen-provisionsfrei-/3583523572-196-6706",
-    "datum": "2026-12-30 23:34",
+    "datum": "2026-12-31 08:03",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -90,7 +90,7 @@
     "rendite_prozent": 11.54,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegtes-stadthaus-mit-besonderem-charme-im-erbbaurecht/3457869214-208-6608",
-    "datum": "2026-12-30 23:34",
+    "datum": "2026-12-31 08:03",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -108,31 +108,31 @@
     "erstmal_gesehen": "2026-12-30"
   },
   {
-    "titel": "Gepflegte, vermietete 2-ZKB im Erbbaurecht",
-    "region": "Augsburg (ETW)",
-    "region_key": "augsburg",
-    "typ": "etw",
-    "ort": "Raum Augsburg",
-    "preis": 96000,
-    "flaeche_qm": 62.0,
-    "rendite_prozent": 8.14,
+    "titel": "Provisionsfrei! Zweifamilienhaus mit Garten & Garage – in Senden",
+    "region": "Ulm (Haus)",
+    "region_key": "ulm",
+    "typ": "mfh",
+    "ort": "Raum Ulm",
+    "preis": 409000,
+    "flaeche_qm": 342.0,
+    "rendite_prozent": 10.54,
     "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-vermietete-2-zkb-im-erbbaurecht/3610719260-196-7531",
-    "datum": "2026-12-31 00:00",
-    "erstmal_gesehen": "2026-12-30"
+    "link": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-zweifamilienhaus-mit-garten-garage-in-senden/3596611468-208-6688",
+    "datum": "2026-12-31 08:04",
+    "erstmal_gesehen": "2026-12-31"
   },
   {
-    "titel": "„4.377 m² Freiheit – vom Bauernhaus zum Familienparadies oder Kapitalanleger",
-    "region": "Donauwörth (Haus)",
-    "region_key": "donauwörth",
+    "titel": "360° | Design in seiner schönsten Form – exklusives Familienhaus mit Einliegerwohnung Ulm",
+    "region": "Neu-Ulm (Haus)",
+    "region_key": "neu-ulm",
     "typ": "haus",
-    "ort": "Raum Donauwörth",
-    "preis": 594800,
-    "flaeche_qm": 377.0,
-    "rendite_prozent": 7.99,
+    "ort": "Raum Neu-ulm",
+    "preis": 1199999,
+    "flaeche_qm": 684.0,
+    "rendite_prozent": 8.89,
     "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/-4-377-m-freiheit-vom-bauernhaus-zum-familienparadies-oder-kapitalanleger/3409014547-208-7106",
-    "datum": "2026-12-30 23:34",
-    "erstmal_gesehen": "2026-12-30"
+    "link": "https://www.kleinanzeigen.de/s-anzeige/360-design-in-seiner-schoensten-form-exklusives-familienhaus-mit-einliegerwohnung-ulm/3605505965-208-9340",
+    "datum": "2026-12-31 08:03",
+    "erstmal_gesehen": "2026-12-31"
   }
 ]
