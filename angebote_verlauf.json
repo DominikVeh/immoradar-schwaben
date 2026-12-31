@@ -102,7 +102,7 @@
     "rendite_prozent": 5.76,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-dachgeschosswohnung-mit-garage-in-westerstetten-vermietet-/3516099950-196-8690",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -116,7 +116,7 @@
     "rendite_prozent": 6.47,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-3-zimmer-eigentumswohnung-mit-garage-in-westerstetten-ab-2027-bezugsfrei-/3516099273-196-8690",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-26"
   },
   {
@@ -203,7 +203,7 @@
     "rendite_prozent": 3.81,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/weissenhorn-leerstehende-neu-sanierte-1-zimmer-einheit-mit-einbaukueche-bad-und-kleiner-terrasse-vorm-wohnzimmer-im-souterain-einer-wohnanlage-von-1992/3589390337-196-6686",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-27"
   },
   {
@@ -217,7 +217,7 @@
     "rendite_prozent": 3.11,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-gersthofen-2-zimmer-eigentumswohnung-mit-balkon-und-stellplatz/3575699378-196-7042",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-27"
   },
   {
@@ -266,7 +266,7 @@
     "rendite_prozent": 3.38,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-2-zimmer-wohnung-mit-balkon-im-begehrten-stadtteil-goeggingen/3574259695-196-7532",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-28"
   },
   {
@@ -297,16 +297,16 @@
   },
   {
     "titel": "Helle 2-Zimmer-Wohnung mit Terrasse und Gartenanteil in Senden-Ay",
-    "region": "Neu-Ulm (ETW)",
-    "region_key": "neu-ulm",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Senden",
+    "ort": "Raum Günzburg",
     "preis": 214000,
     "flaeche_qm": 57.0,
     "rendite_prozent": 3.36,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-wohnung-mit-terrasse-und-gartenanteil-in-senden-ay/3609080426-196-6688",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-28"
   },
   {
@@ -409,7 +409,7 @@
     "rendite_prozent": 3.49,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/sofort-bezugsfrei-gepflegte-1-zimmer-wohnung-mit-balkon-und-stellplatz-in-zentraler-lage-neu-ulms/3574196135-196-6681",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -423,7 +423,7 @@
     "rendite_prozent": 2.64,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gartenwohnung-in-friedberg-bei-augsburg-kaufen-eigener-garten-und-suedwestterrasse/3585759486-196-7138",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -633,7 +633,7 @@
     "rendite_prozent": 4.4,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-mit-blick-ins-gruene-3-zimmer-wohnung-mit-einbaukueche-und-suedbalkon-in-der-parkstadt/3609258683-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -661,7 +661,7 @@
     "rendite_prozent": 4.1,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/ein-ort-zum-wohlfuehlen-gemuetliche-4-zimmer-wohnung-mit-balkon/3335255012-196-7113",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -675,21 +675,21 @@
     "rendite_prozent": 3.92,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/galerie-der-wohnfreude-3-5-zimmer-eigentumswohnung-in-lauingen/3556885842-196-7105",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "Kleine Wohnung, großes Potenzial! 1,5-Zimmer-Wohnung mit Südbalkon in Günzburg zu verkaufe",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 122000,
     "flaeche_qm": 41.0,
     "rendite_prozent": 4.64,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/kleine-wohnung-grosses-potenzial-1-5-zimmer-wohnung-mit-suedbalkon-in-guenzburg-zu-verkaufen-/3599054502-196-6712",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -703,7 +703,7 @@
     "rendite_prozent": 5.24,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-2-zimmer-seniorenwohnung-mit-aufzug-tg-heute-kapitalanlage-spaeter-ihr-zuhause-/3586917701-196-7112",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -722,16 +722,16 @@
   },
   {
     "titel": "Rollstuhlgerechtes Wohnen in attraktiver Lage",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Burgau",
+    "ort": "Raum Dillingen",
     "preis": 270000,
     "flaeche_qm": 87.0,
     "rendite_prozent": 4.06,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/rollstuhlgerechtes-wohnen-in-attraktiver-lage/3559451896-196-6711",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -745,63 +745,63 @@
     "rendite_prozent": 3.39,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/weihnachts-after-sale-geraeumige-4-zimmer-dachgeschoss-wohnung/3607490833-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "In Günzburg, zentral gelegene, gepflegte 3,5-Zimmer-Etagenwohnung mit Loggia + Garage!",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 239000,
     "flaeche_qm": 84.0,
     "rendite_prozent": 4.85,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/in-guenzburg-zentral-gelegene-gepflegte-3-5-zimmer-etagenwohnung-mit-loggia-garage-/3596041680-196-6712",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "Gemütliche 2 Zimmer Wohnung mit Wohlfühlfaktor in Günzburg",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 185000,
     "flaeche_qm": 59.0,
     "rendite_prozent": 4.4,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-2-zimmer-wohnung-mit-wohlfuehlfaktor-in-guenzburg/3527213597-196-6712",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "Moderne 2-Zimmer-Neubauwohnung mit großem Balkon in Günzburg",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 325496,
     "flaeche_qm": 52.81,
     "rendite_prozent": 2.24,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zimmer-neubauwohnung-mit-grossem-balkon-in-guenzburg/3606356668-196-6712",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "3-Zimmer-Wohnung mit Südwestbalkon und Aufzug – Raum für Ihre Ideen in Günzburg",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 234000,
     "flaeche_qm": 77.0,
     "rendite_prozent": 4.54,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-suedwestbalkon-und-aufzug-raum-fuer-ihre-ideen-in-guenzburg/3594829684-196-6712",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -815,21 +815,21 @@
     "rendite_prozent": 6.43,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-maisonette-wohnung-mit-wintergarten-terrasse-gartenflaeche-weiteren-nutzflaechen/3606204245-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "2-Zimmer-Wohnung mit Gestaltungspotenzial, großzügiger Dachterrasse und Garage!",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 169000,
     "flaeche_qm": 58.91,
     "rendite_prozent": 4.39,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-gestaltungspotenzial-grosszuegiger-dachterrasse-und-garage-/3594558461-196-6712",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -843,21 +843,21 @@
     "rendite_prozent": 3.19,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zimmer-wohnung-in-dillingen-zu-verkaufen-/3605699501-196-7113",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
     "titel": "Helle 2-Zimmer-Wohnung mit Balkon & Außenstellplatz – Gepflegte Kapitalanlage",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (ETW)",
+    "region_key": "donauwörth",
     "typ": "etw",
-    "ort": "Raum Dillingen",
+    "ort": "Donauwörth",
     "preis": 160000,
     "flaeche_qm": 48.0,
     "rendite_prozent": 3.89,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-wohnung-mit-balkon-aussenstellplatz-gepflegte-kapitalanlage/3553638546-196-7112",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -994,7 +994,7 @@
     "rendite_prozent": 3.33,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-zuhause-oder-lohnende-kapitalanlage-2-zimmer-in-lauingen/3600577656-196-7105",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1146,7 +1146,7 @@
     "rendite_prozent": 14.49,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-3-zimmer-eigentumswohnung-im-baudenkmal-in-ichenhausen-provisionsfrei-/3583523572-196-6706",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1272,7 +1272,7 @@
     "rendite_prozent": 2.28,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593535524-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1286,7 +1286,7 @@
     "rendite_prozent": 2.24,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593531243-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1328,7 +1328,7 @@
     "rendite_prozent": 2.09,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/kompakte-kapitalanlage-zentral-in-neu-ulm/3500636436-196-6681",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1424,7 +1424,7 @@
     "rendite_prozent": 2.86,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zkb-gartenwohnung-mit-tiefgaragenstellplatz-in-monheim-zu-verkaufen-/3576880814-196-7169",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1438,7 +1438,7 @@
     "rendite_prozent": 4.14,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/noerdlingen-3-5-zimmerwohnung-im-1-og-mit-balkon-und-tiefgaragenstellplatz/3496933669-196-7359",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1452,7 +1452,7 @@
     "rendite_prozent": 2.73,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/kapitalanlage-in-augsburg-vermietete-2-zimmer-wohnung-zum-verkauf/3610181149-196-7528",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1466,7 +1466,7 @@
     "rendite_prozent": 3.59,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-3-zimmer-eigentumswohnung-mit-75-m-wohnflaeche-und-loggia-in-augsburg-lechhausen-/3610181098-196-7521",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1480,7 +1480,7 @@
     "rendite_prozent": 4.19,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/erstbezug-nach-sanierung-116-m-3-5-zimmer-fernwaerme-garage-in-weissenhorn/3532950404-196-6686",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1520,7 +1520,7 @@
     "rendite_prozent": 3.88,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/sonnige-2-zimmer-wohnung-in-absolut-ruhiger-lage/3586686319-196-7138",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1534,7 +1534,7 @@
     "rendite_prozent": 3.34,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/seltenes-juwel-2-zimmer-penthousewohnung/3588250036-196-7526",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1548,7 +1548,7 @@
     "rendite_prozent": 3.1,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/altbaucharme-trifft-maisonette-stilvoll-wohnen-auf-zwei-ebenen/3413820066-196-7523",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1576,7 +1576,7 @@
     "rendite_prozent": 4.43,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/lichtdurchflutete-4-zimmer-wohnung-mit-grosszuegigem-suedbalkon-fuer-erholsame-stunden-/3610181159-196-7105",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1791,16 +1791,16 @@
   },
   {
     "titel": "Charmante 4-Zimmer-Dachgeschosswohnung in ruhiger Lage von Reisensburg",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 199000,
     "flaeche_qm": 75.0,
     "rendite_prozent": 4.75,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-4-zimmer-dachgeschosswohnung-in-ruhiger-lage-von-reisensburg/3587145625-196-6712",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2010,35 +2010,35 @@
     "rendite_prozent": 2.16,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/schoener-leben-welden-haus-3-penthouse-wohnung-3-19-/3513286346-196-7052",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Investieren und selbst genießen – Ferienwohnung mit Seeblick am Sonnensee!",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 269000,
     "flaeche_qm": 75.63,
     "rendite_prozent": 3.54,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/investieren-und-selbst-geniessen-ferienwohnung-mit-seeblick-am-sonnensee-/3587630842-196-6703",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "NEUBAU: Sehr helle Dachgeschoß--Wohnung mit Lift",
-    "region": "Donauwörth (ETW)",
-    "region_key": "donauwörth",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Raum Donauwörth",
+    "ort": "Raum Dillingen",
     "preis": 387150,
     "flaeche_qm": 87.0,
     "rendite_prozent": 2.83,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/neubau-sehr-helle-dachgeschoss-wohnung-mit-lift/3506285469-196-7167",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2052,7 +2052,7 @@
     "rendite_prozent": 4.54,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/penthouse-mit-traumhafter-sonnenterrasse-und-beeindruckendem-weitblick-provisionsfrei/3469631460-196-9054",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2066,35 +2066,35 @@
     "rendite_prozent": 2.68,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-eigentumswohnung-mit-hochwertiger-ausstattung-und-sonnigem-balkon/3467187867-196-9054",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Modernisierte Wohnung mit Balkon & Kaminofen – Einzelgarage inklusive",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Günzburg",
+    "ort": "Raum Dillingen",
     "preis": null,
     "flaeche_qm": 83.0,
     "rendite_prozent": 0.0,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-wohnung-mit-balkon-kaminofen-einzelgarage-inklusive/3606959733-196-6711",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Seniorenwohnanlage Wohnung 10 im 1. OG: 2-Zimmer-Wohnung QNG",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 278248,
     "flaeche_qm": 58.0,
     "rendite_prozent": 2.63,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/seniorenwohnanlage-wohnung-10-im-1-og-2-zimmer-wohnung-qng/3419286168-196-8954",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2108,7 +2108,7 @@
     "rendite_prozent": 2.62,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/-kfw-55-foerderung-moeglich-4-zimmerwohnung-neubau-eg/3124372886-196-7105",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2122,7 +2122,7 @@
     "rendite_prozent": 2.24,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/exklusives-penthouse-im-herzen-von-wertingen/3513407466-196-7107",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2136,21 +2136,21 @@
     "rendite_prozent": 2.15,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/schoener-leben-welden-haus-3-penthouse-wohnung-3-16-/3513270550-196-7052",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "3 Zimmer Dachgeschoss Wohnung in ruhiger Lage provisionsfrei - 5% deg. Afa möglich",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Burgau",
+    "ort": "Raum Dillingen",
     "preis": 434600,
     "flaeche_qm": 82.0,
     "rendite_prozent": 2.38,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-dachgeschoss-wohnung-in-ruhiger-lage-provisionsfrei-5-deg-afa-moeglich/3500492195-196-6711",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2169,16 +2169,16 @@
   },
   {
     "titel": "GERÄUMIGE 2-ZIMMERWOHNUNG MIT LOGGIA IN ZENTRALER CITY-LAGE VON SENDEN",
-    "region": "Neu-Ulm (ETW)",
-    "region_key": "neu-ulm",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Senden",
+    "ort": "Raum Günzburg",
     "preis": 179000,
     "flaeche_qm": 70.66,
     "rendite_prozent": 4.97,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/geraeumige-2-zimmerwohnung-mit-loggia-in-zentraler-city-lage-von-senden/3588548508-196-6688",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2192,7 +2192,7 @@
     "rendite_prozent": 4.07,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-4-zimmer-wohnung/3586513964-196-6687",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2206,7 +2206,7 @@
     "rendite_prozent": 2.69,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-auf-zwei-ebenen/3483077797-196-6687",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2220,7 +2220,7 @@
     "rendite_prozent": 4.25,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-wohnen-mit-privatgarten/3610323521-196-6687",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2234,7 +2234,7 @@
     "rendite_prozent": 2.62,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/lichtfeld-an-der-wilhelmshoehe-qng-a06-2-zimmer-wohnung-mit-garten-im-eg/3545641735-196-18679",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2248,35 +2248,35 @@
     "rendite_prozent": 2.29,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/exklusive-2-zimmer-eigentumswohnungen-willkommen-in-ihrem-neuen-zuhause/3447930815-196-6686",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Pfuhl: Wohlfühl-Wohnung",
-    "region": "Neu-Ulm (ETW)",
-    "region_key": "neu-ulm",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Raum Neu-ulm",
+    "ort": "Raum Günzburg",
     "preis": 295000,
     "flaeche_qm": 82.75,
     "rendite_prozent": 3.53,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/pfuhl-wohlfuehl-wohnung/3607980456-196-6682",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Pfuhl: Wohnen, wie Sie es sich wünschen !",
-    "region": "Neu-Ulm (ETW)",
-    "region_key": "neu-ulm",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Raum Neu-ulm",
+    "ort": "Raum Günzburg",
     "preis": 590000,
     "flaeche_qm": 99.0,
     "rendite_prozent": 2.11,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/pfuhl-wohnen-wie-sie-es-sich-wuenschen-/3420637527-196-6682",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2304,7 +2304,7 @@
     "rendite_prozent": 3.27,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/erstbezug-dachgeschosswohnung-mit-sued-balkon-und-carport-stellplaetzen/3471981790-196-7363",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2318,7 +2318,7 @@
     "rendite_prozent": 2.46,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/weihnachts-after-sale-wunderschoene-gartenwohnung-mit-tg-stellplatz/3543725342-196-7151",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2332,7 +2332,7 @@
     "rendite_prozent": 3.31,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-3-zkb-erdgeschosswohnung-mit-terrasse-in-asbach-baeumenheim-zu-verkaufen-/3495280165-196-7166",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2346,7 +2346,7 @@
     "rendite_prozent": 4.62,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/sonnige-wohnung-sonne-im-herzen/3602162955-196-7155",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2360,7 +2360,7 @@
     "rendite_prozent": 4.32,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmantes-wohnen-auf-zwei-ebenen-zwei-balkone-schwedenofen-und-stellplatz/3589265627-196-7166",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2388,7 +2388,7 @@
     "rendite_prozent": 2.54,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/neubau-moderne-3-zimmer-erdgeschosswohnung-mit-eigenem-garten/3596754566-196-7167",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2402,7 +2402,7 @@
     "rendite_prozent": 3.22,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/hochwertige-3-zi-dachgeschosswohnung-mit-balkon/3595101722-196-943",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2416,7 +2416,7 @@
     "rendite_prozent": 2.31,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3594323814-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2430,7 +2430,7 @@
     "rendite_prozent": 2.32,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593535522-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2444,7 +2444,7 @@
     "rendite_prozent": 2.32,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593535521-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2458,7 +2458,7 @@
     "rendite_prozent": 2.32,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593531241-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2472,7 +2472,7 @@
     "rendite_prozent": 2.28,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593531238-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2486,7 +2486,7 @@
     "rendite_prozent": 2.32,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593531236-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2528,7 +2528,7 @@
     "rendite_prozent": 2.98,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/top-lage-und-grundriss-in-kissing-heute-investieren-und-morgen-selbst-einziehen/3588931371-196-7144",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2542,7 +2542,7 @@
     "rendite_prozent": 2.21,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-wohnung-inkl-tg-stellplatz-mit-wallbox-im-prinz-karl-viertel-naehe-zughaltestelle/3600611935-196-7525",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2556,7 +2556,7 @@
     "rendite_prozent": 2.62,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/frisch-sanierte-3-zkb-mit-sued-loggia-tiefgarage-separatem-wc-abstellraum-provisionsfrei/3447800924-196-7520",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2570,7 +2570,7 @@
     "rendite_prozent": 2.0,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/zentraler-geht-s-nicht-helle-3-zi-neubauwohnung-am-augsburger-stadtmarkt-bezugsfertig-prov-frei-/3588535293-196-7522",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2584,7 +2584,7 @@
     "rendite_prozent": 2.41,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-kernsanierte-2-zkb-ca-40-m-smart-home-vollmoebliert-bezugsfertig-nach-absprache/3588476869-196-7520",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2598,7 +2598,7 @@
     "rendite_prozent": 3.46,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/sofort-beziehbar-stilvolle-4-zkb-maisonette-whg-ueber-3-etagen-/3447214471-196-7051",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2612,7 +2612,7 @@
     "rendite_prozent": 1.55,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/tuer-auf-garten-an-barrierefrei-ca-80-m-eigenes-gruen-sofort-verfuegbar-energieklasse-b-/3587675479-196-7532",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2626,7 +2626,7 @@
     "rendite_prozent": 3.39,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-i-zentralgelegene-wohnung-mit-blick-ueber-augsburg-/3600025283-196-7519",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2640,7 +2640,7 @@
     "rendite_prozent": 8.14,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-vermietete-2-zkb-im-erbbaurecht/3610719260-196-7531",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2654,7 +2654,7 @@
     "rendite_prozent": 3.45,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/ebenerdig-wohnen-mit-garten-und-kamin-erdgeschosswohnung-in-mering/3507264951-196-7040",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2668,7 +2668,7 @@
     "rendite_prozent": 2.0,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/schorer-immobilien-wohnglueck-in-bester-innenstadtlage/3532690620-196-7522",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2682,7 +2682,7 @@
     "rendite_prozent": 1.78,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/exklusives-penthouse-mit-42-m-dachterrasse-und-traumhaftem-blick-auf-den-fuenfgratturm-in-augsburg/3610181246-196-7526",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2696,7 +2696,7 @@
     "rendite_prozent": 3.16,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-3-zimmer-eigentumswohnung-mit-westloggia-blick-ins-gruene-und-attraktiven-mieteinnahmen/3610181125-196-7034",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2766,7 +2766,7 @@
     "rendite_prozent": 2.7,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/-neubau-stilvolle-2-zimmer-mit-galerie/3078070370-196-19145",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2780,7 +2780,7 @@
     "rendite_prozent": 2.89,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/hier-stimmt-das-gesamtpaket-stilvolle-3-zimmer-wohnung-mit-designkueche-waermepumpe-tg-stellplatz-/3600894954-196-8553",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2794,7 +2794,7 @@
     "rendite_prozent": 2.54,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-5-zimmer-maisonettewohnung-drei-ebenen-mit-garten-und-kellerraum/3501053195-196-8683",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2808,7 +2808,7 @@
     "rendite_prozent": 4.3,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-4-zimmer-wohnung-sucht-sie-als-neuen-eigentuemer-/3560372488-196-14799",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2822,7 +2822,7 @@
     "rendite_prozent": 4.15,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/maisonettewohnung-mit-loftcharakter-und-loggia-in-begehrter-lage-von-ulm-soeflingen/3610174348-196-9344",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2836,7 +2836,7 @@
     "rendite_prozent": 3.95,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/selten-besonders-wunderschoen-3-zimmer-gartentraum-mit-sauna-in-laupheim/3598992026-196-8553",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2850,7 +2850,7 @@
     "rendite_prozent": 3.51,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-wohnen-im-dachgeschoss/3554907079-196-6651",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2864,7 +2864,7 @@
     "rendite_prozent": 3.38,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-3-zimmer-wohnung/3554907071-196-6651",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2878,7 +2878,7 @@
     "rendite_prozent": 3.39,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/ruhig-und-zentrumsnah-/3553955882-196-6651",
-    "datum": "2026-12-31 08:03",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -4577,30 +4577,30 @@
   },
   {
     "titel": "Attraktive 1-Zimmer-Wohnung mit Balkon und EBK in Senden",
-    "region": "Neu-Ulm (ETW)",
-    "region_key": "neu-ulm",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Senden",
+    "ort": "Raum Günzburg",
     "preis": 129000,
     "flaeche_qm": 34.0,
     "rendite_prozent": 3.32,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-1-zimmer-wohnung-mit-balkon-und-ebk-in-senden/2861245466-196-6688",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
     "titel": "Viel Platz für Ihre Familie!",
-    "region": "Neu-Ulm (ETW)",
-    "region_key": "neu-ulm",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Raum Neu-ulm",
+    "ort": "Raum Günzburg",
     "preis": 360000,
     "flaeche_qm": 128.0,
     "rendite_prozent": 4.48,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/viel-platz-fuer-ihre-familie-/3528784077-196-6688",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4614,7 +4614,7 @@
     "rendite_prozent": 2.28,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593527675-196-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4628,7 +4628,7 @@
     "rendite_prozent": 2.98,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/naehe-uniklinik-sofort-nutzen-langfristig-werte-schaffen-/3589461928-196-7051",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4642,7 +4642,7 @@
     "rendite_prozent": 3.17,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/-kaeufer-provisionsfrei-bezugsfreie-maisonette-wohnung-in-haunstetten/3611630481-196-7531",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4656,7 +4656,7 @@
     "rendite_prozent": 2.89,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnungen-in-dornstadt-hahnenweide-/3508745461-403-18964",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4670,7 +4670,7 @@
     "rendite_prozent": 2.35,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-gartenanteil/3516345799-196-18964",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4684,7 +4684,7 @@
     "rendite_prozent": 2.39,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-gartenanteil/3515430823-196-18964",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4698,7 +4698,7 @@
     "rendite_prozent": 2.5,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-/3515430845-196-18964",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4712,7 +4712,7 @@
     "rendite_prozent": 2.65,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/5-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-gartenanteil/3515430803-196-18964",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4726,7 +4726,7 @@
     "rendite_prozent": 2.89,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/5-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-/3515430767-196-18964",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5062,7 +5062,7 @@
     "rendite_prozent": 2.83,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/traumhafte-barrierearme-eigentumswohnung-in-asbach-baeumenheim/3590395595-196-7166",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5160,7 +5160,7 @@
     "rendite_prozent": 2.97,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/historische-maisonettewohnung-im-herzen-der-innenstadt/3534736037-196-7526",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5174,7 +5174,7 @@
     "rendite_prozent": 1.51,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/tolles-studentenapartment-mit-balkon/3401865689-196-7525",
-    "datum": "2026-12-31 09:31",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -6337,6 +6337,76 @@
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/zwei-wohneinheiten-zahlreiche-moeglichkeiten-gepflegtes-wohnhaus-mit-flexiblem-nutzungskonzept/3606372021-208-8683",
     "datum": "2026-12-31 09:31",
+    "erstmal_gesehen": "2026-12-31"
+  },
+  {
+    "titel": "Raus aus der Miete, rein ins Eigentum - 3 Zimmer * NEUBAU*",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 399000,
+    "flaeche_qm": 81.21,
+    "rendite_prozent": 2.56,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/raus-aus-der-miete-rein-ins-eigentum-3-zimmer-neubau-/3581195336-196-6692",
+    "datum": "2026-12-31 10:00",
+    "erstmal_gesehen": "2026-12-31"
+  },
+  {
+    "titel": "2-Zimmer Wohnung 66qm PROVISIONSFREI",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Raum Augsburg",
+    "preis": 269000,
+    "flaeche_qm": 66.0,
+    "rendite_prozent": 3.09,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-66qm-provisionsfrei/3601325715-196-7531",
+    "datum": "2026-12-31 10:00",
+    "erstmal_gesehen": "2026-12-31"
+  },
+  {
+    "titel": "Schorer-Immobilien: Wohntraum im Bismarckviertel - Neidhart-Palais",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Raum Augsburg",
+    "preis": 1390000,
+    "flaeche_qm": 160.0,
+    "rendite_prozent": 1.45,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/schorer-immobilien-wohntraum-im-bismarckviertel-neidhart-palais/3555575604-196-7525",
+    "datum": "2026-12-31 10:00",
+    "erstmal_gesehen": "2026-12-31"
+  },
+  {
+    "titel": "*NEUBAU* Jetzt Eigentum in Pfaffenhofen sichern!",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Raum Ulm",
+    "preis": 399000,
+    "flaeche_qm": 81.21,
+    "rendite_prozent": 2.56,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/-neubau-jetzt-eigentum-in-pfaffenhofen-sichern-/3581195852-196-6692",
+    "datum": "2026-12-31 10:00",
+    "erstmal_gesehen": "2026-12-31"
+  },
+  {
+    "titel": "Drei Zimmer. Viele Möglichkeiten. Ihr Eigentum.",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Raum Ulm",
+    "preis": 399000,
+    "flaeche_qm": 81.21,
+    "rendite_prozent": 2.56,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/drei-zimmer-viele-moeglichkeiten-ihr-eigentum-/3581196966-196-6692",
+    "datum": "2026-12-31 10:00",
     "erstmal_gesehen": "2026-12-31"
   }
 ]
