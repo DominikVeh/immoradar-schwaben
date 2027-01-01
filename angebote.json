@@ -11,7 +11,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ihre-neue-kapitalanlage-voll-vermietetes-mehrfamilienhaus-freie-gewerbeeinheit/3501316414-208-6698",
-    "datum": "2027-01-01 20:04"
+    "datum": "2027-01-01 20:07"
   },
   {
     "titel": "Ein Zuhause zum Wohlfühlen, ruhig und geschützt",
@@ -25,7 +25,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ein-zuhause-zum-wohlfuehlen-ruhig-und-geschuetzt/3588250175-196-6682",
-    "datum": "2027-01-01 20:04"
+    "datum": "2027-01-01 20:07"
   },
   {
     "titel": "Modernes Wohnen in perfekter Harmonie",
@@ -39,7 +39,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-in-perfekter-harmonie/3588250181-196-6682",
-    "datum": "2027-01-01 20:04"
+    "datum": "2027-01-01 20:07"
   },
   {
     "titel": "Das perfekte Zuhause für moderne Ansprüche",
@@ -53,7 +53,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/das-perfekte-zuhause-fuer-moderne-ansprueche/3588250174-196-6682",
-    "datum": "2027-01-01 20:04"
+    "datum": "2027-01-01 20:07"
   },
   {
     "titel": "DHH auf einem rund 688 m² großem Grundstück mit Terrasse, zwei Garagen und Keller",
@@ -67,7 +67,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/dhh-auf-einem-rund-688-m-grossem-grundstueck-mit-terrasse-zwei-garagen-und-keller/3549775073-208-7170",
-    "datum": "2027-01-01 20:04"
+    "datum": "2027-01-01 20:07"
   },
   {
     "titel": "Einfamilienhaus mit Einliegerwohnung & 753 m² Grund in Laupheim",
@@ -81,35 +81,21 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-einliegerwohnung-753-m-grund-in-laupheim/3611621947-208-8553",
-    "datum": "2027-01-01 20:04"
+    "datum": "2027-01-01 20:07"
   },
   {
-    "titel": "Provisionsfrei! Zweifamilienhaus mit Garten & Garage – in Senden",
-    "region": "Günzburg (Haus)",
-    "region_key": "günzburg",
-    "typ": "mfh",
-    "ort": "Raum Günzburg",
-    "preis": 409000,
-    "flaeche_qm": 342.0,
-    "rendite_prozent": 10.54,
-    "ist_versteigerung": false,
-    "quelle": "Kleinanzeigen",
-    "link": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-zweifamilienhaus-mit-garten-garage-in-senden/3596611468-208-6688",
-    "datum": "2027-01-01 20:04"
-  },
-  {
-    "titel": "Raus aufs Land und die Natur geniesen - Autarkes Wohnen auf 2.625 m² Grundstück - Bestand ",
-    "region": "Donauwörth (Haus)",
-    "region_key": "donauwörth",
+    "titel": "Architektur mit Charakter – individuelles Wohnen auf versetzten Ebenen",
+    "region": "Ulm (Haus)",
+    "region_key": "ulm",
     "typ": "haus",
-    "ort": "Raum Donauwörth",
-    "preis": 895000,
-    "flaeche_qm": 625.0,
-    "rendite_prozent": 8.8,
+    "ort": "Raum Ulm",
+    "preis": 349900,
+    "flaeche_qm": 385.0,
+    "rendite_prozent": 13.86,
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
-    "link": "https://www.kleinanzeigen.de/s-anzeige/raus-aufs-land-und-die-natur-geniesen-autarkes-wohnen-auf-2-625-m-grundstueck-bestand-und-neubau/3370095497-208-7171",
-    "datum": "2027-01-01 20:04"
+    "link": "https://www.kleinanzeigen.de/s-anzeige/architektur-mit-charakter-individuelles-wohnen-auf-versetzten-ebenen/3604796133-208-8683",
+    "datum": "2027-01-01 20:07"
   },
   {
     "titel": "Mehrfamilienhaus mit Seltenheitswert – 448 m² Wohnfläche, 1.230 m² Grundstück und vielseit",
@@ -123,7 +109,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/mehrfamilienhaus-mit-seltenheitswert-448-m-wohnflaeche-1-230-m-grundstueck-und-vielseitige-nutzungsmoeglichkeiten/3576404350-208-18964",
-    "datum": "2027-01-01 20:04"
+    "datum": "2027-01-01 20:07"
   },
   {
     "titel": "Minihaus / Tiny House / Holzhaus / Ferienhaus / Gartenhaus",
@@ -137,6 +123,20 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/minihaus-tiny-house-holzhaus-ferienhaus-gartenhaus/3396005727-208-9344",
-    "datum": "2027-01-01 20:04"
+    "datum": "2027-01-01 20:07"
+  },
+  {
+    "titel": "Vermietete 3,5-Zimmer-Wohnung mit 86 m² und offener Küche in Schelklingen",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Ulm",
+    "preis": 170000,
+    "flaeche_qm": 86.0,
+    "rendite_prozent": 7.89,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-3-5-zimmer-wohnung-mit-86-m-und-offener-kueche-in-schelklingen/3589853178-196-8810",
+    "datum": "2027-01-01 20:07"
   }
 ]
