@@ -34,6 +34,7 @@ SUCH_BASIS_URLS = [
     ("Neu-Ulm (ETW)", "neu-ulm", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/neu-ulm/c196l6676"),
     ("Ulm (ETW)", "ulm", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/ulm/c196l9339"),
     ("München (ETW)", "münchen", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/muenchen/c196l6411"),
+    ("Stuttgart (ETW)", "stuttgart", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/stuttgart/c196l9280"),
     ("Dillingen (Haus)", "dillingen", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/89407/c208l7106"),
     ("Günzburg (Haus)", "günzburg", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/guenzburg/c208l6693"),
     ("Donauwörth (Haus)", "donauwörth", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/donauwoerth/c208l7145"),
@@ -41,6 +42,7 @@ SUCH_BASIS_URLS = [
     ("Neu-Ulm (Haus)", "neu-ulm", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/neu-ulm/c208l6676"),
     ("Ulm (Haus)", "ulm", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/ulm/c208l9339"),
     ("München (Haus)", "münchen", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/muenchen/c208l6411"),
+    ("Stuttgart (Haus)", "stuttgart", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/stuttgart/c208l9280"),
 ]
 
 # Hier kannst du direkte Angebotsseiten lokaler Makler (Off-Market/Exklusiv) eintragen:
@@ -91,13 +93,18 @@ REGION_ORTE = {
         "fuerstenfeldbruck", "germering", "unterhaching", "garching", "ottobrunn",
         "80331", "80333", "80335", "80336", "80337", "80339", "80469", "80538", "80539"
     ],
+    "stuttgart": [
+        "stuttgart", "esslingen", "böblingen", "boeblingen", "sindelfingen", "ludwigsburg",
+        "fellbach", "waiblingen", "filderstadt", "leinfelden", "leonberg", "kornwestheim",
+        "70173", "70174", "70176", "70178", "70182", "70184", "70190", "70191", "70193"
+    ],
 }
 
 MIETSPIEGEL = {
     "dillingen": 9.80, "lauingen": 9.50, "günzburg": 11.50, "guenzburg": 11.50,
     "leipheim": 10.90, "krumbach": 9.90, "donauwörth": 10.80, "donauwoerth": 10.80,
     "nördlingen": 9.90, "augsburg": 12.80, "neu-ulm": 12.50, "ulm": 13.00,
-    "münchen": 20.50, "muenchen": 20.50,
+    "münchen": 20.50, "muenchen": 20.50, "stuttgart": 15.80,
     "default": 10.50
 }
 
@@ -350,9 +357,9 @@ def sende_telegram(top_angebote):
         return
 
     if not top_angebote:
-        nachricht = "ℹ️ *ImmoRadar Schwaben:* Keine passenden Angebote für deine Filter gefunden."
+        nachricht = "ℹ️ *ImmoRadar:* Keine passenden Angebote für deine Filter gefunden."
     else:
-        nachricht = f"🏠 *ImmoRadar Schwaben – Deine Top {len(top_angebote)}:*\n\n"
+        nachricht = f"🏠 *ImmoRadar – Deine Top {len(top_angebote)}:*\n\n"
         for idx, item in enumerate(top_angebote, 1):
             preis_str = f"{item['preis']:,} €".replace(",", ".") if item.get("preis") else "VB / auf Anfrage"
             flaeche_str = f"{item['flaeche_qm']} m²" if item.get("flaeche_qm") else "k. A."
