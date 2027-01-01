@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>ImmoRadar Schwaben</title>
+  <title>ImmoRadar Schwaben & München</title>
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="ImmoRadar" />
@@ -12,7 +12,7 @@
     :root {
       --bg: #0f172a; --panel: #1e293b; --panel-2: #162033;
       --text: #f8fafc; --muted: #94a3b8;
-      --accent: #38bdf8; --accent-2: #22c55e; --star: #facc15;
+      --accent: #38bdf8; --accent-2: #22c55e; --star: #facc15; --danger: #f87171;
       --border: rgba(148, 163, 184, 0.2);
     }
     * { box-sizing: border-box; }
@@ -22,7 +22,7 @@
       color: var(--text); min-height: 100vh;
       padding: env(safe-area-inset-top) 1rem calc(2rem + env(safe-area-inset-bottom));
     }
-    .wrap { max-width: 1060px; margin: 0 auto; }
+    .wrap { max-width: 1080px; margin: 0 auto; }
     header {
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
       gap: 1rem; padding: 1.25rem 0 1rem;
@@ -38,17 +38,21 @@
       padding: 0.5rem 0.85rem; border-radius: 9px; font-weight: 600; cursor: pointer;
     }
     .tab.active { background: var(--accent); color: #062033; }
+    .filters, .panel-box {
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 16px;
+      padding: 1rem; margin-bottom: 1rem;
+    }
     .filters {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-      gap: 0.75rem; background: rgba(30, 41, 59, 0.9);
-      border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 16px;
-      padding: 1rem; margin-bottom: 1rem; align-items: end;
+      gap: 0.75rem; align-items: end;
     }
     label { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.8rem; color: var(--muted); }
-    input, select {
+    input, select, textarea {
       background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
-      border-radius: 10px; padding: 0.55rem 0.7rem; font-size: 0.92rem;
+      border-radius: 10px; padding: 0.55rem 0.7rem; font-size: 0.92rem; font-family: inherit;
     }
+    textarea { width: 100%; min-height: 120px; resize: vertical; }
     .btn-live {
       background: var(--accent-2); color: #052e16; border: 0; border-radius: 10px;
       padding: 0.65rem 1rem; font-weight: 800; font-size: 0.92rem; cursor: pointer; width: 100%;
@@ -73,6 +77,7 @@
     }
     .badge.rendite { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
     .badge.verst { background: rgba(250, 204, 21, 0.18); color: var(--star); }
+    .badge.warn { background: rgba(248, 113, 113, 0.2); color: var(--danger); }
     .title { font-weight: 700; font-size: 1rem; line-height: 1.35; }
     .meta { color: var(--muted); font-size: 0.86rem; line-height: 1.5; }
     .price { font-size: 1.2rem; font-weight: 800; color: var(--text); }
@@ -91,13 +96,15 @@
       background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
       padding: 2rem; text-align: center; color: var(--muted);
     }
+    .hidden { display: none !important; }
+    .expose-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.75rem; margin: 0.8rem 0; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <div>
-        <h1>ImmoRadar Schwaben</h1>
+        <h1>ImmoRadar Schwaben & München</h1>
         <div class="sub" id="statusText">Wähle deine Filter und starte einen Suchlauf.</div>
       </div>
       <div class="tabs" role="tablist">
@@ -105,93 +112,134 @@
         <button class="tab" id="tab-gesamt" onclick="setModus('gesamt')">Top Gesamt</button>
         <button class="tab" id="tab-verlauf" onclick="setModus('verlauf')">Alle im Verlauf</button>
         <button class="tab" id="tab-merkliste" onclick="setModus('merkliste')">★ Merkliste (<span id="merkCount">0</span>)</button>
+        <button class="tab" id="tab-expose" onclick="setModus('expose')">📄 Exposé-Check</button>
       </div>
     </header>
 
-    <section class="filters">
-      <label>
-        Region
-        <select id="fRegion" onchange="render()">
-          <option value="alle">Alle 6 Regionen</option>
-          <option value="dillingen">Dillingen / Donau</option>
-          <option value="günzburg">Günzburg</option>
-          <option value="donauwörth">Donauwörth</option>
-          <option value="augsburg">Augsburg</option>
-          <option value="neu-ulm">Neu-Ulm</option>
-          <option value="ulm">Ulm</option>
-        </select>
-      </label>
-      <label>
-        Objektart
-        <select id="fTyp" onchange="render()">
-          <option value="alle">Alle (ETW, Haus, MFH)</option>
-          <option value="etw">Nur Wohnungen (ETW)</option>
-          <option value="haus">Nur Häuser</option>
-          <option value="mfh">Nur Mehrfamilienhäuser (MFH)</option>
-        </select>
-      </label>
-      <label>
-        Versteigerung
-        <select id="fVerst" onchange="render()">
-          <option value="alle">Alle anzeigen</option>
-          <option value="ohne" selected>Ohne Versteigerungen</option>
-          <option value="nur">Nur Versteigerungen</option>
-        </select>
-      </label>
-      <label>
-        Umkreis
-        <select id="fRadius">
-          <option value="0">Nur Ort (0 km)</option>
-          <option value="5">5 km</option>
-          <option value="10">10 km</option>
-          <option value="15">15 km</option>
-          <option value="20" selected>20 km</option>
-          <option value="30">30 km</option>
-          <option value="50">50 km</option>
-        </select>
-      </label>
-      <label>
-        Anzahl Top-Treffer
-        <select id="fLimit" onchange="render()">
-          <option value="3">Top 3</option>
-          <option value="5">Top 5</option>
-          <option value="10" selected>Top 10</option>
-          <option value="alle">Alle Treffer</option>
-        </select>
-      </label>
-      <label>
-        Max. Kaufpreis (€, leer = alle)
-        <input id="fPreis" type="number" step="10000" placeholder="unbegrenzt" oninput="render()" />
-      </label>
-      <label>
-        Min. Rendite (%)
-        <input id="fRendite" type="number" step="0.5" value="0" oninput="render()" />
-      </label>
-      <label>
-        Stichwort (optional)
-        <input id="fSuche" type="text" placeholder="z. B. Balkon, Garage..." oninput="render()" />
-      </label>
-      <label>
-        Sortierung
-        <select id="fSort" onchange="render()">
-          <option value="rendite">Rendite (absteigend)</option>
-          <option value="preis_asc">Preis (aufsteigend)</option>
-          <option value="preis_desc">Preis (absteigend)</option>
-          <option value="flaeche">Fläche (absteigend)</option>
-        </select>
-      </label>
-      <button id="btnLiveScan" class="btn-live" onclick="starteLiveScan()">
-        Suchlauf starten
-      </button>
-    </section>
+    <!-- ANSICHT 1: RADAR & MERKLISTE -->
+    <div id="radarView">
+      <section class="filters">
+        <label>
+          Region
+          <select id="fRegion" onchange="render()">
+            <option value="alle">Alle 7 Regionen</option>
+            <option value="dillingen">Dillingen / Donau</option>
+            <option value="günzburg">Günzburg</option>
+            <option value="donauwörth">Donauwörth</option>
+            <option value="augsburg">Augsburg</option>
+            <option value="neu-ulm">Neu-Ulm</option>
+            <option value="ulm">Ulm</option>
+            <option value="münchen">München</option>
+          </select>
+        </label>
+        <label>
+          Objektart
+          <select id="fTyp" onchange="render()">
+            <option value="alle">Alle (ETW, Haus, MFH)</option>
+            <option value="etw">Nur Wohnungen (ETW)</option>
+            <option value="haus">Nur Häuser</option>
+            <option value="mfh">Nur Mehrfamilienhäuser (MFH)</option>
+          </select>
+        </label>
+        <label>
+          Versteigerung
+          <select id="fVerst" onchange="render()">
+            <option value="alle">Alle anzeigen</option>
+            <option value="ohne" selected>Ohne Versteigerungen</option>
+            <option value="nur">Nur Versteigerungen</option>
+          </select>
+        </label>
+        <label>
+          Umkreis
+          <select id="fRadius">
+            <option value="0">Nur Ort (0 km)</option>
+            <option value="5">5 km</option>
+            <option value="10">10 km</option>
+            <option value="15">15 km</option>
+            <option value="20" selected>20 km</option>
+            <option value="30">30 km</option>
+            <option value="50">50 km</option>
+          </select>
+        </label>
+        <label>
+          Anzahl Top-Treffer
+          <select id="fLimit" onchange="render()">
+            <option value="3">Top 3</option>
+            <option value="5">Top 5</option>
+            <option value="10" selected>Top 10</option>
+            <option value="alle">Alle Treffer</option>
+          </select>
+        </label>
+        <label>
+          Max. Kaufpreis (€, leer = alle)
+          <input id="fPreis" type="number" step="10000" placeholder="unbegrenzt" oninput="render()" />
+        </label>
+        <label>
+          Min. Rendite (%)
+          <input id="fRendite" type="number" step="0.5" value="0" oninput="render()" />
+        </label>
+        <label>
+          Stichwort (optional)
+          <input id="fSuche" type="text" placeholder="z. B. Balkon, Garage..." oninput="render()" />
+        </label>
+        <label>
+          Sortierung
+          <select id="fSort" onchange="render()">
+            <option value="rendite">Rendite (absteigend)</option>
+            <option value="preis_asc">Preis (aufsteigend)</option>
+            <option value="preis_desc">Preis (absteigend)</option>
+            <option value="flaeche">Fläche (absteigend)</option>
+          </select>
+        </label>
+        <button id="btnLiveScan" class="btn-live" onclick="starteLiveScan()">
+          Suchlauf starten
+        </button>
+      </section>
 
-    <section class="stats">
-      <div class="stat"><div class="k">Angezeigte Treffer</div><div class="v" id="sCount">0</div></div>
-      <div class="stat"><div class="k">Ø Rendite</div><div class="v" id="sRendite">0 %</div></div>
-      <div class="stat"><div class="k">Günstigster Preis</div><div class="v" id="sMinPreis">–</div></div>
-    </section>
+      <section class="stats">
+        <div class="stat"><div class="k">Angezeigte Treffer</div><div class="v" id="sCount">0</div></div>
+        <div class="stat"><div class="k">Ø Rendite</div><div class="v" id="sRendite">0 %</div></div>
+        <div class="stat"><div class="k">Günstigster Preis</div><div class="v" id="sMinPreis">–</div></div>
+      </section>
 
-    <main class="grid" id="grid"></main>
+      <main class="grid" id="grid"></main>
+    </div>
+
+    <!-- ANSICHT 2: EXPOSÉ & WIRTSCHAFTSPLAN BEWERTEN -->
+    <div id="exposeView" class="hidden">
+      <section class="panel-box">
+        <h2 style="margin:0 0 0.35rem;">Exposé- & Wirtschaftsplan-Check</h2>
+        <div class="sub" style="margin-bottom:0.85rem;">
+          Lade eine Textdatei hoch (`.txt` / `.csv`) oder füge den kopierten Text aus deinem Exposé bzw. Wirtschaftsplan ein – die Daten werden lokal in deinem Browser analysiert.
+        </div>
+
+        <label style="margin-bottom:0.75rem;">
+          Datei hochladen (optional, .txt / .csv)
+          <input type="file" id="exFile" accept=".txt,.csv,.md" onchange="ladeExposeDatei(event)" />
+        </label>
+
+        <label style="margin-bottom:0.75rem;">
+          Exposé- / Wirtschaftsplans-Text einfügen
+          <textarea id="exText" placeholder="Beispiel: Kaufpreis 285.000 €, Wohnfläche 92 m², Kaltmiete 1.050 € / Monat, Hausgeld nicht umlagefähig 145 € ..."></textarea>
+        </label>
+
+        <button class="btn-save" style="margin-bottom:0.75rem;" onclick="analysiereExposeText()">
+          Werte automatisch aus Text erkennen
+        </button>
+
+        <div class="expose-grid">
+          <label>Kaufpreis (€)<input id="exPreis" type="number" placeholder="z. B. 285000" /></label>
+          <label>Wohnfläche (m²)<input id="exFlaeche" type="number" placeholder="z. B. 92" /></label>
+          <label>Monatl. Kaltmiete (€)<input id="exMiete" type="number" placeholder="z. B. 1050" /></label>
+          <label>Nicht umlagefähige Kosten / Hausgeld (€/Monat)<input id="exHausgeld" type="number" value="0" /></label>
+          <label>Kaufnebenkosten (%)<input id="exNbk" type="number" step="0.5" value="8.5" /></label>
+        </div>
+
+        <button class="btn-live" onclick="bewerteExpose()">Jetzt bewerten</button>
+      </section>
+
+      <div id="exResult"></div>
+    </div>
   </div>
 
   <script>
@@ -269,14 +317,24 @@
       if (text.includes("augsburg") || text.includes("friedberg") || text.includes("gersthofen")) return "augsburg";
       if (text.includes("neu-ulm") || text.includes("senden") || text.includes("weissenhorn")) return "neu-ulm";
       if (text.includes("ulm")) return "ulm";
+      if (text.includes("muenchen")) return "muenchen";
       return "sonstige";
     }
 
     async function setModus(neuerModus) {
       modus = neuerModus;
-      ["heute", "gesamt", "verlauf", "merkliste"].forEach(m =>
+      ["heute", "gesamt", "verlauf", "merkliste", "expose"].forEach(m =>
         document.getElementById(`tab-${m}`).classList.toggle("active", m === modus)
       );
+
+      const isExpose = modus === "expose";
+      document.getElementById("radarView").classList.toggle("hidden", isExpose);
+      document.getElementById("exposeView").classList.toggle("hidden", !isExpose);
+      if (isExpose) {
+        document.getElementById("statusText").textContent = "Exposé oder Wirtschaftsplan direkt lokal bewerten";
+        return;
+      }
+
       if (modus === "merkliste") {
         rohDaten = ladeMerkliste();
         document.getElementById("statusText").textContent = `${rohDaten.length} gemerkte Objekte`;
@@ -359,6 +417,7 @@
             <div class="badges">
               <span class="badge">#${idx + 1} · ${typLabel(erkenneTyp(item))}</span>
               <span class="badge rendite">${item.rendite_prozent ?? 0} % Rendite</span>
+              ${item.quelle === "Makler" ? `<span class="badge">Makler</span>` : ""}
               ${item.ist_versteigerung ? `<span class="badge verst">Versteigerung</span>` : ""}
             </div>
             <div class="title">${item.titel || "Ohne Titel"}</div>
@@ -376,6 +435,84 @@
           </div>
         </article>`;
       }).join("");
+    }
+
+    // ---------- EXPOSÉ-CHECK ----------
+    function ladeExposeDatei(ev) {
+      const file = ev.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        document.getElementById("exText").value = reader.result || "";
+        analysiereExposeText();
+      };
+      reader.readAsText(file);
+    }
+
+    function analysiereExposeText() {
+      const txt = document.getElementById("exText").value || "";
+      const pMatch = txt.match(/(?:kaufpreis|preis)[:\s]*(\d{1,3}(?:\.\d{3})+|\d{5,7})/i) || txt.match(/(\d{1,3}(?:\.\d{3})+|\d{5,7})\s*€/);
+      if (pMatch) document.getElementById("exPreis").value = pMatch[1].replace(/\./g, "");
+
+      const fMatch = txt.match(/(\d{2,4}(?:[.,]\d{1,2})?)\s*(?:m²|qm|m2)/i);
+      if (fMatch) document.getElementById("exFlaeche").value = fMatch[1].replace(",", ".");
+
+      const mMatch = txt.match(/(?:kaltmiete|mieteinnahmen|miete)[:\s]*(\d{1,3}(?:\.\d{3})*|\d{3,5})/i);
+      if (mMatch) document.getElementById("exMiete").value = mMatch[1].replace(/\./g, "");
+
+      const hMatch = txt.match(/(?:hausgeld|nebenkosten|nicht\s+umlagef[äa]hig)[:\s]*(\d{2,4})/i);
+      if (hMatch) document.getElementById("exHausgeld").value = hMatch[1];
+    }
+
+    function bewerteExpose() {
+      const preis = Number(document.getElementById("exPreis").value) || 0;
+      const flaeche = Number(document.getElementById("exFlaeche").value) || 0;
+      const miete = Number(document.getElementById("exMiete").value) || 0;
+      const hausgeld = Number(document.getElementById("exHausgeld").value) || 0;
+      const nbkPct = Number(document.getElementById("exNbk").value) || 8.5;
+      const txt = (document.getElementById("exText").value || "").toLowerCase();
+
+      const el = document.getElementById("exResult");
+      if (!preis) {
+        el.innerHTML = `<div class="empty">Bitte mindestens den Kaufpreis angeben.</div>`;
+        return;
+      }
+
+      const gesamtInvest = preis * (1 + nbkPct / 100);
+      const jahresKalt = miete * 12;
+      const jahresNetto = (miete - hausgeld) * 12;
+      const bruttoRendite = miete ? (jahresKalt / preis) * 100 : 0;
+      const nettoRendite = miete ? (jahresNetto / gesamtInvest) * 100 : 0;
+      const faktor = miete ? preis / jahresKalt : 0;
+      const qmPreis = flaeche ? preis / flaeche : 0;
+
+      const risiken = ["sanierungsbedürftig", "kernsanierung", "abriss", "handwerkerobjekt", "feuchtigkeit", "schimmel", "erbbaurecht", "sonderumlage"]
+        .filter(w => txt.includes(w));
+
+      let urteil = "Solide – genauer prüfen";
+      let badgeClass = "verst";
+      if (nettoRendite >= 4.5 && risiken.length === 0) {
+        urteil = "Attraktiver Deal";
+        badgeClass = "rendite";
+      } else if ((miete > 0 && nettoRendite < 3.0) || risiken.length >= 2) {
+        urteil = "Eher unattraktiv / Risiko";
+        badgeClass = "warn";
+      }
+
+      el.innerHTML = `
+        <section class="panel-box">
+          <div class="badges">
+            <span class="badge ${badgeClass}">${urteil}</span>
+            ${risiken.map(r => `<span class="badge warn">Hinweis: ${r}</span>`).join("")}
+          </div>
+          <div class="stats" style="margin-top:0.75rem;">
+            <div class="stat"><div class="k">Gesamtinvest (inkl. NBK)</div><div class="v">${Math.round(gesamtInvest).toLocaleString("de-DE")} €</div></div>
+            <div class="stat"><div class="k">Preis / m²</div><div class="v">${qmPreis ? Math.round(qmPreis).toLocaleString("de-DE") + " €" : "–"}</div></div>
+            <div class="stat"><div class="k">Brutto-Rendite</div><div class="v">${bruttoRendite ? bruttoRendite.toFixed(2) + " %" : "–"}</div></div>
+            <div class="stat"><div class="k">Netto-Rendite (nach Hausgeld)</div><div class="v">${nettoRendite ? nettoRendite.toFixed(2) + " %" : "–"}</div></div>
+            <div class="stat"><div class="k">Kaufpreisfaktor</div><div class="v">${faktor ? faktor.toFixed(1) + "×" : "–"}</div></div>
+          </div>
+        </section>`;
     }
 
     async function starteLiveScan() {
