@@ -1,5 +1,19 @@
 [
   {
+    "titel": "Ihre neue Kapitalanlage  - Voll vermietetes Mehrfamilienhaus + freie Gewerbeeinheit",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "mfh",
+    "ort": "Raum Dillingen",
+    "preis": 2250,
+    "flaeche_qm": 365.0,
+    "rendite_prozent": 2044.0,
+    "ist_versteigerung": false,
+    "link": "https://www.kleinanzeigen.de/s-anzeige/ihre-neue-kapitalanlage-voll-vermietetes-mehrfamilienhaus-freie-gewerbeeinheit/3501316414-208-6698",
+    "datum": "2027-01-01 08:07",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
     "titel": "„Modernisiertes EFH auf 990 m² Grundstück mit Baupotenzial“",
     "region": "Günzburg (Haus)",
     "region_key": "günzburg",
@@ -24,7 +38,7 @@
     "rendite_prozent": 22.39,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/dhh-auf-einem-rund-688-m-grossem-grundstueck-mit-terrasse-zwei-garagen-und-keller/3549775073-208-7170",
-    "datum": "2026-12-31 09:31",
+    "datum": "2027-01-01 08:07",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -77,7 +91,7 @@
     "rendite_prozent": 19.05,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-einliegerwohnung-753-m-grund-in-laupheim/3611621947-208-8553",
-    "datum": "2026-12-31 08:03",
+    "datum": "2027-01-01 08:07",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -118,21 +132,7 @@
     "rendite_prozent": 14.49,
     "ist_versteigerung": false,
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-3-zimmer-eigentumswohnung-im-baudenkmal-in-ichenhausen-provisionsfrei-/3583523572-196-6706",
-    "datum": "2026-12-31 10:00",
+    "datum": "2027-01-01 08:07",
     "erstmal_gesehen": "2026-12-29"
-  },
-  {
-    "titel": "Architektur mit Charakter – individuelles Wohnen auf versetzten Ebenen",
-    "region": "Neu-Ulm (Haus)",
-    "region_key": "neu-ulm",
-    "typ": "haus",
-    "ort": "Raum Neu-ulm",
-    "preis": 349900,
-    "flaeche_qm": 385.0,
-    "rendite_prozent": 13.86,
-    "ist_versteigerung": false,
-    "link": "https://www.kleinanzeigen.de/s-anzeige/architektur-mit-charakter-individuelles-wohnen-auf-versetzten-ebenen/3604796133-208-8683",
-    "datum": "2026-12-31 09:31",
-    "erstmal_gesehen": "2026-12-31"
   }
 ]
