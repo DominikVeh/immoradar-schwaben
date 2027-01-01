@@ -1,5 +1,20 @@
 [
   {
+    "titel": "8-Parteien-MFH unter 2.000 €/m² | Bad Cannstatt | 8% Rendite-& Wertsteigerungspotenzial",
+    "region": "Stuttgart (Haus)",
+    "region_key": "stuttgart",
+    "typ": "mfh",
+    "ort": "Stuttgart",
+    "preis": 2000,
+    "flaeche_qm": 640.0,
+    "rendite_prozent": 6067.2,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/8-parteien-mfh-unter-2-000-m-bad-cannstatt-8-rendite-wertsteigerungspotenzial/3602375815-208-9333",
+    "datum": "2027-01-01 21:54",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
     "titel": "Ihre neue Kapitalanlage  - Voll vermietetes Mehrfamilienhaus + freie Gewerbeeinheit",
     "region": "Dillingen (Haus)",
     "region_key": "dillingen",
@@ -16,47 +31,47 @@
   },
   {
     "titel": "Ein Zuhause zum Wohlfühlen, ruhig und geschützt",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Neu-ulm",
     "preis": 360000,
     "flaeche_qm": 809.0,
     "rendite_prozent": 33.71,
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ein-zuhause-zum-wohlfuehlen-ruhig-und-geschuetzt/3588250175-196-6682",
-    "datum": "2027-01-01 20:07",
+    "datum": "2027-01-01 21:54",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Modernes Wohnen in perfekter Harmonie",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Neu-ulm",
     "preis": 436000,
     "flaeche_qm": 809.0,
     "rendite_prozent": 27.83,
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-in-perfekter-harmonie/3588250181-196-6682",
-    "datum": "2027-01-01 20:07",
+    "datum": "2027-01-01 21:54",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Das perfekte Zuhause für moderne Ansprüche",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Neu-ulm",
     "preis": 445000,
     "flaeche_qm": 809.0,
     "rendite_prozent": 27.27,
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/das-perfekte-zuhause-fuer-moderne-ansprueche/3588250174-196-6682",
-    "datum": "2027-01-01 20:07",
+    "datum": "2027-01-01 21:54",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -85,7 +100,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/dhh-auf-einem-rund-688-m-grossem-grundstueck-mit-terrasse-zwei-garagen-und-keller/3549775073-208-7170",
-    "datum": "2027-01-01 20:07",
+    "datum": "2027-01-01 21:54",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -126,20 +141,5 @@
     "link": "https://www.kleinanzeigen.de/s-anzeige/bezahlbares-wohneigentum-mit-gestaltungsmoeglichkeiten/3568955971-208-8961",
     "datum": "2026-12-31 09:31",
     "erstmal_gesehen": "2026-12-31"
-  },
-  {
-    "titel": "Einfamilienhaus mit Einliegerwohnung & 753 m² Grund in Laupheim",
-    "region": "Neu-Ulm (Haus)",
-    "region_key": "neu-ulm",
-    "typ": "haus",
-    "ort": "Raum Neu-ulm",
-    "preis": 498000,
-    "flaeche_qm": 753.0,
-    "rendite_prozent": 19.05,
-    "ist_versteigerung": false,
-    "quelle": "Kleinanzeigen",
-    "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-einliegerwohnung-753-m-grund-in-laupheim/3611621947-208-8553",
-    "datum": "2027-01-01 20:07",
-    "erstmal_gesehen": "2026-12-30"
   }
 ]
