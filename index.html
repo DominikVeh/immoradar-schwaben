@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>ImmoRadar Schwaben & München</title>
+  <title>ImmoRadar Süd</title>
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="ImmoRadar" />
@@ -104,7 +104,7 @@
   <div class="wrap">
     <header>
       <div>
-        <h1>ImmoRadar Schwaben & München</h1>
+        <h1>ImmoRadar Süd</h1>
         <div class="sub" id="statusText">Wähle deine Filter und starte einen Suchlauf.</div>
       </div>
       <div class="tabs" role="tablist">
@@ -122,7 +122,7 @@
         <label>
           Region
           <select id="fRegion" onchange="render()">
-            <option value="alle">Alle 7 Regionen</option>
+            <option value="alle">Alle 8 Regionen</option>
             <option value="dillingen">Dillingen / Donau</option>
             <option value="günzburg">Günzburg</option>
             <option value="donauwörth">Donauwörth</option>
@@ -130,6 +130,7 @@
             <option value="neu-ulm">Neu-Ulm</option>
             <option value="ulm">Ulm</option>
             <option value="münchen">München</option>
+            <option value="stuttgart">Stuttgart</option>
           </select>
         </label>
         <label>
@@ -318,6 +319,7 @@
       if (text.includes("neu-ulm") || text.includes("senden") || text.includes("weissenhorn")) return "neu-ulm";
       if (text.includes("ulm")) return "ulm";
       if (text.includes("muenchen")) return "muenchen";
+      if (text.includes("stuttgart")) return "stuttgart";
       return "sonstige";
     }
 
