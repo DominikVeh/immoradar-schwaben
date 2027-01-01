@@ -33,12 +33,20 @@ SUCH_BASIS_URLS = [
     ("Augsburg (ETW)", "augsburg", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/augsburg/c196l7518"),
     ("Neu-Ulm (ETW)", "neu-ulm", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/neu-ulm/c196l6676"),
     ("Ulm (ETW)", "ulm", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/ulm/c196l9339"),
+    ("München (ETW)", "münchen", "etw", "https://www.kleinanzeigen.de/s-wohnung-kaufen/muenchen/c196l6411"),
     ("Dillingen (Haus)", "dillingen", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/89407/c208l7106"),
     ("Günzburg (Haus)", "günzburg", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/guenzburg/c208l6693"),
     ("Donauwörth (Haus)", "donauwörth", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/donauwoerth/c208l7145"),
     ("Augsburg (Haus)", "augsburg", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/augsburg/c208l7518"),
     ("Neu-Ulm (Haus)", "neu-ulm", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/neu-ulm/c208l6676"),
     ("Ulm (Haus)", "ulm", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/ulm/c208l9339"),
+    ("München (Haus)", "münchen", "haus", "https://www.kleinanzeigen.de/s-haus-kaufen/muenchen/c208l6411"),
+]
+
+# Hier kannst du direkte Angebotsseiten lokaler Makler (Off-Market/Exklusiv) eintragen:
+# Format: ("Makler-Name", "region_key", "https://...")
+MAKLER_URLS = [
+    # Beispiel: ("Sparkasse Immobilien Dillingen", "dillingen", "https://..."),
 ]
 
 ERLAUBTE_RADIEN = {"0", "5", "10", "15", "20", "30", "50", "100", "150", "200"}
@@ -78,12 +86,18 @@ REGION_ORTE = {
     "ulm": [
         "ulm", "blaustein", "erbach", "langenau", "89073", "89134", "89155", "89129"
     ],
+    "münchen": [
+        "münchen", "muenchen", "dachau", "freising", "starnberg", "fürstenfeldbruck",
+        "fuerstenfeldbruck", "germering", "unterhaching", "garching", "ottobrunn",
+        "80331", "80333", "80335", "80336", "80337", "80339", "80469", "80538", "80539"
+    ],
 }
 
 MIETSPIEGEL = {
     "dillingen": 9.80, "lauingen": 9.50, "günzburg": 11.50, "guenzburg": 11.50,
     "leipheim": 10.90, "krumbach": 9.90, "donauwörth": 10.80, "donauwoerth": 10.80,
     "nördlingen": 9.90, "augsburg": 12.80, "neu-ulm": 12.50, "ulm": 13.00,
+    "münchen": 20.50, "muenchen": 20.50,
     "default": 10.50
 }
 
@@ -231,10 +245,61 @@ def hole_kleinanzeigen():
                 "flaeche_qm": flaeche,
                 "rendite_prozent": rendite,
                 "ist_versteigerung": ist_versteigerung,
+                "quelle": "Kleinanzeigen",
                 "link": voll_link,
                 "datum": datetime.now().strftime("%Y-%m-%d %H:%M")
             })
 
+    return angebote
+
+
+def hole_maklerseiten():
+    angebote = []
+    for name, region_key, url in MAKLER_URLS:
+        if SCAN_REGION not in ("", "alle") and SCAN_REGION != region_key:
+            continue
+        print(f"Durchsuche Maklerseite {name} ({url}) ...")
+        try:
+            resp = requests.get(url, headers=HEADERS, timeout=15)
+            if resp.status_code != 200:
+                print(f"  -> Status {resp.status_code} bei {name}")
+                continue
+        except Exception as e:
+            print(f"  -> Fehler bei {name}: {e}")
+            continue
+
+        soup = BeautifulSoup(resp.text, "html.parser")
+        for a in soup.select("a[href]"):
+            titel = a.get_text(" ", strip=True)
+            href = a.get("href", "")
+            if len(titel) < 18 or not href:
+                continue
+            low = titel.lower()
+            if not any(w in low for w in ("wohnung", "haus", "mehrfamilien", "einfamilien", "doppelhaus", "etw")):
+                continue
+            if any(kw in low for kw in AUSSCHLUSS_KEYWORDS):
+                continue
+
+            voll_link = requests.compat.urljoin(url, href)
+            preis = extrahiere_preis(titel)
+            flaeche = extrahiere_flaeche(titel)
+            rendite = schaetze_rendite(preis, flaeche, low)
+            typ = "mfh" if any(kw in low for kw in MFH_KEYWORDS) else ("haus" if "haus" in low else "etw")
+
+            angebote.append({
+                "titel": titel[:90],
+                "region": name,
+                "region_key": region_key,
+                "typ": typ,
+                "ort": f"Raum {region_key.capitalize()}",
+                "preis": preis,
+                "flaeche_qm": flaeche,
+                "rendite_prozent": rendite,
+                "ist_versteigerung": any(kw in low for kw in VERSTEIGERUNG_KEYWORDS),
+                "quelle": "Makler",
+                "link": voll_link,
+                "datum": datetime.now().strftime("%Y-%m-%d %H:%M")
+            })
     return angebote
 
 
@@ -311,7 +376,7 @@ def sende_telegram(top_angebote):
 
 if __name__ == "__main__":
     print(f"Starte Scan (Region={SCAN_REGION}, Typ={SCAN_TYP}, Radius={SCAN_RADIUS}km, MaxPreis={SCAN_MAX_PREIS}, Limit={SCAN_LIMIT})")
-    alle_treffer = hole_kleinanzeigen()
+    alle_treffer = hole_kleinanzeigen() + hole_maklerseiten()
     verlauf = aktualisiere_verlauf(alle_treffer)
     top_heute = sortiere_top(alle_treffer, SCAN_LIMIT)
     top_gesamt = sortiere_top(verlauf, 10)
