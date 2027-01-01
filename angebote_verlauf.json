@@ -188,8 +188,10 @@
     "preis": 88000,
     "flaeche_qm": 36.0,
     "rendite_prozent": 6.38,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-1-5-zimmer-wohnung-mit-balkon-und-tageslichtbad-in-schelklingen/3589850155-196-8810",
-    "datum": "2026-12-29 19:27",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-27"
   },
   {
@@ -202,8 +204,9 @@
     "flaeche_qm": 42.0,
     "rendite_prozent": 3.81,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/weissenhorn-leerstehende-neu-sanierte-1-zimmer-einheit-mit-einbaukueche-bad-und-kleiner-terrasse-vorm-wohnzimmer-im-souterain-einer-wohnanlage-von-1992/3589390337-196-6686",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-27"
   },
   {
@@ -243,8 +246,9 @@
     "flaeche_qm": 86.0,
     "rendite_prozent": 7.89,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-3-5-zimmer-wohnung-mit-86-m-und-offener-kueche-in-schelklingen/3589853178-196-8810",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-27"
   },
   {
@@ -636,8 +640,9 @@
     "flaeche_qm": 72.25,
     "rendite_prozent": 4.4,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-mit-blick-ins-gruene-3-zimmer-wohnung-mit-einbaukueche-und-suedbalkon-in-der-parkstadt/3609258683-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -664,8 +669,9 @@
     "flaeche_qm": 75.0,
     "rendite_prozent": 4.1,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ein-ort-zum-wohlfuehlen-gemuetliche-4-zimmer-wohnung-mit-balkon/3335255012-196-7113",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -678,8 +684,9 @@
     "flaeche_qm": 80.8,
     "rendite_prozent": 3.92,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/galerie-der-wohnfreude-3-5-zimmer-eigentumswohnung-in-lauingen/3556885842-196-7105",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -692,8 +699,9 @@
     "flaeche_qm": 41.0,
     "rendite_prozent": 4.64,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/kleine-wohnung-grosses-potenzial-1-5-zimmer-wohnung-mit-suedbalkon-in-guenzburg-zu-verkaufen-/3599054502-196-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -706,8 +714,9 @@
     "flaeche_qm": 62.0,
     "rendite_prozent": 5.24,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietete-2-zimmer-seniorenwohnung-mit-aufzug-tg-heute-kapitalanlage-spaeter-ihr-zuhause-/3586917701-196-7112",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -720,8 +729,9 @@
     "flaeche_qm": 92.38,
     "rendite_prozent": 4.12,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-im-stadtkern-der-stadt-dillingen-a-d-donau/3573581635-196-7106",
-    "datum": "2026-12-31 08:03",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -734,8 +744,9 @@
     "flaeche_qm": 87.0,
     "rendite_prozent": 4.06,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/rollstuhlgerechtes-wohnen-in-attraktiver-lage/3559451896-196-6711",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -748,8 +759,9 @@
     "flaeche_qm": 75.0,
     "rendite_prozent": 3.39,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/weihnachts-after-sale-geraeumige-4-zimmer-dachgeschoss-wohnung/3607490833-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -762,8 +774,9 @@
     "flaeche_qm": 84.0,
     "rendite_prozent": 4.85,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/in-guenzburg-zentral-gelegene-gepflegte-3-5-zimmer-etagenwohnung-mit-loggia-garage-/3596041680-196-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -776,8 +789,9 @@
     "flaeche_qm": 59.0,
     "rendite_prozent": 4.4,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-2-zimmer-wohnung-mit-wohlfuehlfaktor-in-guenzburg/3527213597-196-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -790,8 +804,9 @@
     "flaeche_qm": 52.81,
     "rendite_prozent": 2.24,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zimmer-neubauwohnung-mit-grossem-balkon-in-guenzburg/3606356668-196-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -804,8 +819,9 @@
     "flaeche_qm": 77.0,
     "rendite_prozent": 4.54,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-suedwestbalkon-und-aufzug-raum-fuer-ihre-ideen-in-guenzburg/3594829684-196-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -818,8 +834,9 @@
     "flaeche_qm": 159.67,
     "rendite_prozent": 6.43,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-maisonette-wohnung-mit-wintergarten-terrasse-gartenflaeche-weiteren-nutzflaechen/3606204245-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -832,8 +849,9 @@
     "flaeche_qm": 58.91,
     "rendite_prozent": 4.39,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-gestaltungspotenzial-grosszuegiger-dachterrasse-und-garage-/3594558461-196-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -860,8 +878,9 @@
     "flaeche_qm": 48.0,
     "rendite_prozent": 3.89,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-wohnung-mit-balkon-aussenstellplatz-gepflegte-kapitalanlage/3553638546-196-7112",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -997,8 +1016,9 @@
     "flaeche_qm": 56.37,
     "rendite_prozent": 3.33,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-zuhause-oder-lohnende-kapitalanlage-2-zimmer-in-lauingen/3600577656-196-7105",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1011,8 +1031,9 @@
     "flaeche_qm": 85.44,
     "rendite_prozent": 4.24,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/lichtdurchflutete-4-zimmer-wohnung-mit-balkon-ideal-fuer-familien-und-kapitalanleger/3509322474-196-7105",
-    "datum": "2026-12-31 09:31",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1025,8 +1046,9 @@
     "flaeche_qm": 55.0,
     "rendite_prozent": 3.65,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-modernisierte-2-zkb-erdgeschosswohnung-in-beliebter-lage-von-dillingen-an-der-donau/3363633124-196-7106",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1073,16 +1095,17 @@
   },
   {
     "titel": "Helle 2-Zimmer-Eigentumswohnung in Lauingen",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Lauingen",
     "preis": 167000,
     "flaeche_qm": 51.0,
     "rendite_prozent": 3.48,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-eigentumswohnung-in-lauingen/3538877693-196-7105",
-    "datum": "2027-01-01 08:07",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1121,8 +1144,9 @@
     "flaeche_qm": 131.0,
     "rendite_prozent": 4.29,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/familienfreundliches-zuhause-in-ruhiger-lage-von-lauingen/3590374404-208-7105",
-    "datum": "2026-12-31 09:31",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1191,8 +1215,9 @@
     "flaeche_qm": 83.76,
     "rendite_prozent": 4.64,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ueber-den-daechern-von-guenzburg-3-zimmer-wohnung-mit-loggia-und-gestaltungspotenzial-zu-verkaufen-/3589866672-196-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1275,8 +1300,9 @@
     "flaeche_qm": 47.0,
     "rendite_prozent": 2.28,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593535524-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1289,8 +1315,9 @@
     "flaeche_qm": 47.5,
     "rendite_prozent": 2.24,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593531243-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1414,8 +1441,9 @@
     "flaeche_qm": 93.61,
     "rendite_prozent": 5.85,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnungen-in-neu-ulm-kingsleystrasse-/3508756074-403-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-29"
   },
   {
@@ -1428,8 +1456,9 @@
     "flaeche_qm": 52.0,
     "rendite_prozent": 2.86,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zkb-gartenwohnung-mit-tiefgaragenstellplatz-in-monheim-zu-verkaufen-/3576880814-196-7169",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1442,8 +1471,9 @@
     "flaeche_qm": 87.07,
     "rendite_prozent": 4.14,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/noerdlingen-3-5-zimmerwohnung-im-1-og-mit-balkon-und-tiefgaragenstellplatz/3496933669-196-7359",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1580,8 +1610,9 @@
     "flaeche_qm": 70.0,
     "rendite_prozent": 4.43,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/lichtdurchflutete-4-zimmer-wohnung-mit-grosszuegigem-suedbalkon-fuer-erholsame-stunden-/3610181159-196-7105",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1706,8 +1737,9 @@
     "flaeche_qm": 305.0,
     "rendite_prozent": 0.0,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-in-ehemaligem-bauernhaus/3590257561-208-6701",
-    "datum": "2026-12-31 09:31",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -1804,22 +1836,24 @@
     "flaeche_qm": 75.0,
     "rendite_prozent": 4.75,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-4-zimmer-dachgeschosswohnung-in-ruhiger-lage-von-reisensburg/3587145625-196-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Modernes 2-Zimmer-Dachstudio mit Loggia | KfW 40!",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 249000,
     "flaeche_qm": 52.27,
     "rendite_prozent": 2.64,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-2-zimmer-dachstudio-mit-loggia-kfw-40-/3549251561-196-6707",
-    "datum": "2026-12-31 09:31",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2000,8 +2034,9 @@
     "flaeche_qm": 120.0,
     "rendite_prozent": 5.52,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktives-reihenhaus-in-guenzburg/3587612221-208-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2028,8 +2063,9 @@
     "flaeche_qm": 75.63,
     "rendite_prozent": 3.54,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/investieren-und-selbst-geniessen-ferienwohnung-mit-seeblick-am-sonnensee-/3587630842-196-6703",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2042,8 +2078,9 @@
     "flaeche_qm": 87.0,
     "rendite_prozent": 2.83,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/neubau-sehr-helle-dachgeschoss-wohnung-mit-lift/3506285469-196-7167",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2056,8 +2093,9 @@
     "flaeche_qm": 66.6,
     "rendite_prozent": 4.54,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/penthouse-mit-traumhafter-sonnenterrasse-und-beeindruckendem-weitblick-provisionsfrei/3469631460-196-9054",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2070,8 +2108,9 @@
     "flaeche_qm": 76.46,
     "rendite_prozent": 2.68,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-eigentumswohnung-mit-hochwertiger-ausstattung-und-sonnigem-balkon/3467187867-196-9054",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2084,8 +2123,9 @@
     "flaeche_qm": 83.0,
     "rendite_prozent": 0.0,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-wohnung-mit-balkon-kaminofen-einzelgarage-inklusive/3606959733-196-6711",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2098,8 +2138,9 @@
     "flaeche_qm": 58.0,
     "rendite_prozent": 2.63,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/seniorenwohnanlage-wohnung-10-im-1-og-2-zimmer-wohnung-qng/3419286168-196-8954",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2112,22 +2153,24 @@
     "flaeche_qm": 87.11,
     "rendite_prozent": 2.62,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/-kfw-55-foerderung-moeglich-4-zimmerwohnung-neubau-eg/3124372886-196-7105",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Exklusives Penthouse im Herzen von Wertingen",
-    "region": "Dillingen (ETW)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (ETW)",
+    "region_key": "donauwörth",
     "typ": "etw",
-    "ort": "Wertingen",
+    "ort": "Raum Donauwörth",
     "preis": 675000,
     "flaeche_qm": 120.0,
     "rendite_prozent": 2.24,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/exklusives-penthouse-im-herzen-von-wertingen/3513407466-196-7107",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2168,8 +2211,9 @@
     "flaeche_qm": 92.18,
     "rendite_prozent": 2.59,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/-neubau-3-zimmer-wohnung/3581195508-196-6692",
-    "datum": "2026-12-30 23:34",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2182,8 +2226,9 @@
     "flaeche_qm": 70.66,
     "rendite_prozent": 4.97,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/geraeumige-2-zimmerwohnung-mit-loggia-in-zentraler-city-lage-von-senden/3588548508-196-6688",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2196,8 +2241,9 @@
     "flaeche_qm": 74.0,
     "rendite_prozent": 4.07,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-4-zimmer-wohnung/3586513964-196-6687",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2210,8 +2256,9 @@
     "flaeche_qm": 95.0,
     "rendite_prozent": 2.69,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-auf-zwei-ebenen/3483077797-196-6687",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2224,8 +2271,9 @@
     "flaeche_qm": 155.0,
     "rendite_prozent": 4.25,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-wohnen-mit-privatgarten/3610323521-196-6687",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2238,8 +2286,9 @@
     "flaeche_qm": 57.77,
     "rendite_prozent": 2.62,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/lichtfeld-an-der-wilhelmshoehe-qng-a06-2-zimmer-wohnung-mit-garten-im-eg/3545641735-196-18679",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2308,8 +2357,9 @@
     "flaeche_qm": 96.0,
     "rendite_prozent": 3.27,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/erstbezug-dachgeschosswohnung-mit-sued-balkon-und-carport-stellplaetzen/3471981790-196-7363",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2336,8 +2386,9 @@
     "flaeche_qm": 84.0,
     "rendite_prozent": 3.31,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/moderne-3-zkb-erdgeschosswohnung-mit-terrasse-in-asbach-baeumenheim-zu-verkaufen-/3495280165-196-7166",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2350,8 +2401,9 @@
     "flaeche_qm": 73.0,
     "rendite_prozent": 4.62,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/sonnige-wohnung-sonne-im-herzen/3602162955-196-7155",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2364,8 +2416,9 @@
     "flaeche_qm": 129.26,
     "rendite_prozent": 4.32,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/charmantes-wohnen-auf-zwei-ebenen-zwei-balkone-schwedenofen-und-stellplatz/3589265627-196-7166",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2392,8 +2445,9 @@
     "flaeche_qm": 80.3,
     "rendite_prozent": 2.54,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/neubau-moderne-3-zimmer-erdgeschosswohnung-mit-eigenem-garten/3596754566-196-7167",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2406,8 +2460,9 @@
     "flaeche_qm": 76.31,
     "rendite_prozent": 3.22,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/hochwertige-3-zi-dachgeschosswohnung-mit-balkon/3595101722-196-943",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2420,8 +2475,9 @@
     "flaeche_qm": 101.0,
     "rendite_prozent": 2.31,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3594323814-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2434,8 +2490,9 @@
     "flaeche_qm": 81.5,
     "rendite_prozent": 2.32,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593535522-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2448,8 +2505,9 @@
     "flaeche_qm": 82.5,
     "rendite_prozent": 2.32,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593535521-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2462,8 +2520,9 @@
     "flaeche_qm": 94.5,
     "rendite_prozent": 2.32,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593531241-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2476,8 +2535,9 @@
     "flaeche_qm": 88.5,
     "rendite_prozent": 2.28,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593531238-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2490,8 +2550,9 @@
     "flaeche_qm": 74.5,
     "rendite_prozent": 2.32,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593531236-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2748,16 +2809,17 @@
   },
   {
     "titel": "Jetzt den Traum vom Eigenheim verwirklichen! 2-Zimmer mit Balkon",
-    "region": "Neu-Ulm (ETW)",
-    "region_key": "neu-ulm",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
     "typ": "etw",
-    "ort": "Raum Neu-ulm",
+    "ort": "Raum Günzburg",
     "preis": 339000,
     "flaeche_qm": 69.02,
     "rendite_prozent": 2.57,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/jetzt-den-traum-vom-eigenheim-verwirklichen-2-zimmer-mit-balkon/3581197306-196-6692",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2770,8 +2832,9 @@
     "flaeche_qm": 84.9,
     "rendite_prozent": 2.7,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/-neubau-stilvolle-2-zimmer-mit-galerie/3078070370-196-19145",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2784,8 +2847,9 @@
     "flaeche_qm": 82.62,
     "rendite_prozent": 2.89,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/hier-stimmt-das-gesamtpaket-stilvolle-3-zimmer-wohnung-mit-designkueche-waermepumpe-tg-stellplatz-/3600894954-196-8553",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2958,16 +3022,17 @@
   },
   {
     "titel": "Traumhaftes Landhaus mit Südbalkon - Einfamilienhaus Calvus 340 von Heinz von Heiden inkl.",
-    "region": "Augsburg (Haus)",
-    "region_key": "augsburg",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
     "typ": "haus",
-    "ort": "Gersthofen",
+    "ort": "Raum Dillingen",
     "preis": 716000,
     "flaeche_qm": 154.86,
     "rendite_prozent": 2.73,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/traumhaftes-landhaus-mit-suedbalkon-einfamilienhaus-calvus-340-von-heinz-von-heiden-inkl-grundstueck/3552069172-208-7042",
-    "datum": "2026-12-31 09:31",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -2982,7 +3047,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-doppelhaushaelfte-in-randlage-neuwertig-und-viel-flaeche-zum-entfalten/3575698762-208-7054",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3037,8 +3102,9 @@
     "flaeche_qm": 140.0,
     "rendite_prozent": 4.41,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/aktion-platz-da/3546810070-208-6707",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3079,8 +3145,9 @@
     "flaeche_qm": 140.0,
     "rendite_prozent": 3.79,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/aktion-platz-da/3546781546-208-6712",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3331,8 +3398,9 @@
     "flaeche_qm": 179.0,
     "rendite_prozent": 5.65,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/auch-du-kannst-bauen-gestalte-was-deins-ist-/3414666858-208-7102",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3345,8 +3413,9 @@
     "flaeche_qm": 150.0,
     "rendite_prozent": 4.78,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/historisches-bauernhaus-bietet-vielfaeltige-moeglichkeiten-/3527945716-208-6686",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3359,8 +3428,9 @@
     "flaeche_qm": 257.0,
     "rendite_prozent": 4.84,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/vielseitiges-einfamilienhaus-mit-257-m-wohnflaeche/3528456818-208-6680",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3457,8 +3527,9 @@
     "flaeche_qm": 133.0,
     "rendite_prozent": 4.67,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/dornroeschen-sucht-handwerker-familie/3556695348-208-6688",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3485,8 +3556,9 @@
     "flaeche_qm": 140.0,
     "rendite_prozent": 4.1,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/aktion-platz-da/3546802083-208-6708",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3865,7 +3937,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/zukunftssichere-und-zertifizierte-bauweise-in-top-qualitaet/3534503987-208-7120",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3894,7 +3966,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wunderschoenes-einfamilienhaus-neubauprojekt-in-rehling-/3575137071-208-7046",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3909,7 +3981,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-oder-grundstueck-in-schoener-ortsrandlage/3316413111-208-7035",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3924,7 +3996,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-familientraum-in-koenigsbrunn-attraktive-doppelhaushaelfte-mit-schoenem-garten-in-ruhiger-lage/3547436460-208-7034",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -3939,7 +4011,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/katip-wohnkomfort-trifft-energieeffizienz-ein-zweifamilienhaus-a-in-stadtbergen/3507039829-208-7533",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -4050,8 +4122,9 @@
     "flaeche_qm": 144.0,
     "rendite_prozent": 3.42,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/idyllisches-einfamilienhaus-mit-grossem-garten-in-radersdorf/3599265698-208-7195",
-    "datum": "2026-12-31 08:03",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -4233,8 +4306,9 @@
     "flaeche_qm": 753.0,
     "rendite_prozent": 19.05,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-einliegerwohnung-753-m-grund-in-laupheim/3611621947-208-8553",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -4247,8 +4321,9 @@
     "flaeche_qm": 180.0,
     "rendite_prozent": 2.85,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/startet-in-2027-mit-der-planung-von-eurem-traumhaus-/3600678048-208-6669",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -4261,8 +4336,9 @@
     "flaeche_qm": 134.0,
     "rendite_prozent": 6.71,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/bauen-ohne-eigenkapital/3389145269-208-8549",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -4275,8 +4351,9 @@
     "flaeche_qm": 126.85,
     "rendite_prozent": 4.33,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegtes-efh-mit-ausgebautem-dachgeschoss-auf-grossem-grundstueck/3610924435-208-8549",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -4289,50 +4366,54 @@
     "flaeche_qm": 154.0,
     "rendite_prozent": 3.03,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/euer-zuhause-eure-entscheidung-euer-flexibles-einfamilienhausprojekt/3599973783-208-6688",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "AKTION - Platz da",
-    "region": "Neu-Ulm (Haus)",
-    "region_key": "neu-ulm",
+    "region": "Ulm (Haus)",
+    "region_key": "ulm",
     "typ": "haus",
-    "ort": "Raum Neu-ulm",
+    "ort": "Raum Ulm",
     "preis": 439900,
     "flaeche_qm": 140.0,
     "rendite_prozent": 4.01,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/aktion-platz-da/3546797361-208-6703",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Wohnen & Wohlfühlen: Großzügige Doppelhaushälfte mit 6 Zimmern im Herzen von Senden",
-    "region": "Neu-Ulm (Haus)",
-    "region_key": "neu-ulm",
+    "region": "Ulm (Haus)",
+    "region_key": "ulm",
     "typ": "haus",
-    "ort": "Senden",
+    "ort": "Raum Ulm",
     "preis": 897000,
     "flaeche_qm": 174.0,
     "rendite_prozent": 2.44,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-wohlfuehlen-grosszuegige-doppelhaushaelfte-mit-6-zimmern-im-herzen-von-senden/3322766150-208-6688",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
     "titel": "Gepflegtes Einfamilienhaus in Neu-Ulm mit hochwertiger Einbauküche und Sauna",
-    "region": "Neu-Ulm (Haus)",
-    "region_key": "neu-ulm",
+    "region": "Ulm (Haus)",
+    "region_key": "ulm",
     "typ": "haus",
-    "ort": "Neu-ulm",
+    "ort": "Ulm",
     "preis": 828500,
     "flaeche_qm": 140.0,
     "rendite_prozent": 2.53,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegtes-einfamilienhaus-in-neu-ulm-mit-hochwertiger-einbaukueche-und-sauna/3610181194-208-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-30"
   },
   {
@@ -4561,16 +4642,17 @@
   },
   {
     "titel": "Wohnträume verwirklichen - mit Ihrer eigenen 3-Zimmer-Wohnung",
-    "region": "Günzburg (ETW)",
-    "region_key": "günzburg",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
     "typ": "etw",
-    "ort": "Raum Günzburg",
+    "ort": "Raum Neu-ulm",
     "preis": 399000,
     "flaeche_qm": 81.21,
     "rendite_prozent": 2.56,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohntraeume-verwirklichen-mit-ihrer-eigenen-3-zimmer-wohnung/3581197477-196-6692",
-    "datum": "2026-12-31 08:03",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4583,8 +4665,9 @@
     "flaeche_qm": 58.0,
     "rendite_prozent": 3.85,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/lichtdurchflutete-dachgeschosswohnung-mit-sonniger-terrasse-und-ausblick/3577248717-196-6688",
-    "datum": "2026-12-31 08:03",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4597,8 +4680,9 @@
     "flaeche_qm": 34.0,
     "rendite_prozent": 3.32,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-1-zimmer-wohnung-mit-balkon-und-ebk-in-senden/2861245466-196-6688",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4611,8 +4695,9 @@
     "flaeche_qm": 128.0,
     "rendite_prozent": 4.48,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/viel-platz-fuer-ihre-familie-/3528784077-196-6688",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4625,8 +4710,9 @@
     "flaeche_qm": 88.5,
     "rendite_prozent": 2.28,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593527675-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4641,7 +4727,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/naehe-uniklinik-sofort-nutzen-langfristig-werte-schaffen-/3589461928-196-7051",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4668,8 +4754,9 @@
     "flaeche_qm": 115.86,
     "rendite_prozent": 2.89,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnungen-in-dornstadt-hahnenweide-/3508745461-403-18964",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4682,8 +4769,9 @@
     "flaeche_qm": 94.3,
     "rendite_prozent": 2.35,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-gartenanteil/3516345799-196-18964",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4696,8 +4784,9 @@
     "flaeche_qm": 95.99,
     "rendite_prozent": 2.39,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-gartenanteil/3515430823-196-18964",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4710,8 +4799,9 @@
     "flaeche_qm": 100.05,
     "rendite_prozent": 2.5,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-/3515430845-196-18964",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4724,8 +4814,9 @@
     "flaeche_qm": 106.04,
     "rendite_prozent": 2.65,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/5-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-gartenanteil/3515430803-196-18964",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4738,8 +4829,9 @@
     "flaeche_qm": 115.86,
     "rendite_prozent": 2.89,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/5-zimmer-wohnung-in-dornstadt-etw-im-neubaugebiet-hahnenweide-/3515430767-196-18964",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4922,7 +5014,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/raritaet-in-haunstetten-grosses-grundstueck-in-bester-siedlungslage-ab-sofort-verfuegbar-/3611745829-208-7531",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4949,8 +5041,9 @@
     "flaeche_qm": 162.0,
     "rendite_prozent": 5.56,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/bauen-mit-massa-haus/3311052613-208-8549",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4963,8 +5056,9 @@
     "flaeche_qm": 90.87,
     "rendite_prozent": 4.41,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/gepflegte-doppelhaushaelfte-mit-garten-garage-zentral-und-ruhig-wohnen/3611654553-208-8553",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4977,8 +5071,9 @@
     "flaeche_qm": 134.0,
     "rendite_prozent": 4.62,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/bauen-mit-massa-haus/3311052187-208-8551",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -4997,16 +5092,17 @@
   },
   {
     "titel": "Provisionsfrei! Zweifamilienhaus mit Garten & Garage – in Senden",
-    "region": "Ulm (Haus)",
-    "region_key": "ulm",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
     "typ": "mfh",
-    "ort": "Raum Ulm",
+    "ort": "Raum Günzburg",
     "preis": 409000,
     "flaeche_qm": 342.0,
     "rendite_prozent": 10.54,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-zweifamilienhaus-mit-garten-garage-in-senden/3596611468-208-6688",
-    "datum": "2026-12-31 08:04",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5089,8 +5185,9 @@
     "flaeche_qm": 79.5,
     "rendite_prozent": 2.28,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/am-kaibach-hochwertige-neubauwohnung-in-exklusiver-lage-von-donauwoerth/3593527674-196-7157",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5175,7 +5272,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/historische-maisonettewohnung-im-herzen-der-innenstadt/3534736037-196-7526",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5190,7 +5287,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/tolles-studentenapartment-mit-balkon/3401865689-196-7525",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5203,8 +5300,9 @@
     "flaeche_qm": 55.1,
     "rendite_prozent": 2.18,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/idyllisches-wohnen-im-dachgeschoss-attraktive-2-zimmer-wohnung-in-pfuhl/3323072396-196-6682",
-    "datum": "2026-12-31 09:31",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5329,8 +5427,9 @@
     "flaeche_qm": 146.0,
     "rendite_prozent": 4.88,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/kostenguenstig-schnell-und-sicher-mit-dem-marktfuehrer-/3414667018-208-7114",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5503,16 +5602,17 @@
   },
   {
     "titel": "Hier fühlt sich die ganze Familie wohl",
-    "region": "Günzburg (Haus)",
-    "region_key": "günzburg",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
     "typ": "haus",
-    "ort": "Raum Günzburg",
+    "ort": "Raum Dillingen",
     "preis": 381000,
     "flaeche_qm": 145.0,
     "rendite_prozent": 4.8,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/hier-fuehlt-sich-die-ganze-familie-wohl/3432390895-208-7113",
-    "datum": "2026-12-31 09:31",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5623,8 +5723,9 @@
     "flaeche_qm": 688.0,
     "rendite_prozent": 22.39,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/dhh-auf-einem-rund-688-m-grossem-grundstueck-mit-terrasse-zwei-garagen-und-keller/3549775073-208-7170",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5805,8 +5906,9 @@
     "flaeche_qm": 212.0,
     "rendite_prozent": 5.04,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ab-februar-2027-mit-neuer-waermepumpe-freistehendes-efh-mit-einliegerwohnung/3473044546-208-7157",
-    "datum": "2026-12-31 09:31",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -5849,7 +5951,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/kapitalanlage-mit-potenzial-sehr-gepflegtes-11-familienhaus-in-zentraler-lage-/3548370944-208-7528",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -6142,8 +6244,9 @@
     "flaeche_qm": 15.0,
     "rendite_prozent": 7.94,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/minihaus-tiny-house-holzhaus-ferienhaus-gartenhaus/3396005727-208-9344",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -6452,7 +6555,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktives-studentenapartment-mit-balkon/3401866043-196-7529",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -6467,7 +6570,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/frisch-sanierte-1-zkb-mit-balkon-tageslichtbad-keller-top-kapitalanlage-provisionsfrei/3562167040-196-7530",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2026-12-31"
   },
   {
@@ -6508,8 +6611,9 @@
     "flaeche_qm": 90.0,
     "rendite_prozent": 5.59,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-3-5-zimmer-dachgeschosswohnung-im-schoenen-roggenburg/3589035871-196-6663",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6524,7 +6628,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktives-studentenapartment-mit-gartenzugang/3401866620-196-7529",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6539,7 +6643,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktives-studentenapartment-mit-balkon/3401866346-196-7529",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6554,7 +6658,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/kompakte-1-5-zimmer-wohnung-in-augsburg-oberhausen/3612242321-196-7528",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6569,7 +6673,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/loft-mit-weitblick-stadtnah-wohnen-mitten-im-gruenen/3612145714-196-7054",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6596,8 +6700,9 @@
     "flaeche_qm": 61.0,
     "rendite_prozent": 2.85,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-in-laupheim/3577007759-196-8553",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6610,8 +6715,9 @@
     "flaeche_qm": 109.0,
     "rendite_prozent": 3.06,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/360-penthouse-feeling-in-laupheim-wohnen-in-bester-lage/3589140385-196-8553",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6624,8 +6730,9 @@
     "flaeche_qm": 65.64,
     "rendite_prozent": 2.13,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/neuwertige-3-zi-wohnung-eg-mit-vielen-highlights-terrasse-ebk-plus-tg-stellplatz-inkl-wallbox/3548394546-196-18964",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6638,8 +6745,9 @@
     "flaeche_qm": 69.0,
     "rendite_prozent": 5.44,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/sofort-beziehbares-sonniges-zuhause-mit-suedbalkon-/3562336122-196-9341",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6652,8 +6760,9 @@
     "flaeche_qm": 80.0,
     "rendite_prozent": 3.3,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/stadtgefuehl-trifft-donau-3-zimmer-voller-licht/3612101410-196-9344",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6666,8 +6775,9 @@
     "flaeche_qm": 53.63,
     "rendite_prozent": 2.82,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-gartenanteil/3588971005-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6680,8 +6790,9 @@
     "flaeche_qm": 55.57,
     "rendite_prozent": 2.92,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-/3590574823-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6694,8 +6805,9 @@
     "flaeche_qm": 55.27,
     "rendite_prozent": 2.9,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-/3566647384-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6708,8 +6820,9 @@
     "flaeche_qm": 54.99,
     "rendite_prozent": 2.89,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-/3566647357-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6722,8 +6835,9 @@
     "flaeche_qm": 58.93,
     "rendite_prozent": 3.09,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-gartenanteil/3566647371-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6736,8 +6850,9 @@
     "flaeche_qm": 55.27,
     "rendite_prozent": 2.9,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-/3515430570-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6750,8 +6865,9 @@
     "flaeche_qm": 82.17,
     "rendite_prozent": 4.31,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-/3515430412-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6764,8 +6880,9 @@
     "flaeche_qm": 82.17,
     "rendite_prozent": 4.31,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-/3566647104-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6778,8 +6895,9 @@
     "flaeche_qm": 83.24,
     "rendite_prozent": 4.37,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-/3566647804-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6792,8 +6910,9 @@
     "flaeche_qm": 93.61,
     "rendite_prozent": 4.91,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-wohnung-in-neu-ulm-neu-ulm-wohnen-im-illerpark-/3515430426-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6806,8 +6925,9 @@
     "flaeche_qm": 232.0,
     "rendite_prozent": 5.61,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ihr-traumhaus-mit-altersvorsorge-jetzt-ist-die-perfekte-zeit-fuer-ihr-eigenheim-mit-einliegerwohnung/3535311247-208-8956",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6820,8 +6940,9 @@
     "flaeche_qm": 175.0,
     "rendite_prozent": 4.47,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wer-miete-zahlt-kann-auch-bauen-/3414666969-208-7105",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6834,8 +6955,9 @@
     "flaeche_qm": 185.0,
     "rendite_prozent": 5.3,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/jetzt-bauen-mit-massa-haus-ihrem-partner-auf-dem-weg-zum-traumhaus-/3414666956-208-7108",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6848,8 +6970,9 @@
     "flaeche_qm": 134.0,
     "rendite_prozent": 3.89,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wir-bauen-ihr-traumhaus-/3414666943-208-8962",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6862,8 +6985,9 @@
     "flaeche_qm": 160.0,
     "rendite_prozent": 5.1,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/jetzt-geht-s-los-ab-in-s-eigene-heim-/3414666929-208-8959",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6876,8 +7000,9 @@
     "flaeche_qm": 218.0,
     "rendite_prozent": 5.27,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-zum-wohlfuehlen-fuer-zwei-familien/3414666903-208-7111",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6890,8 +7015,9 @@
     "flaeche_qm": 102.0,
     "rendite_prozent": 3.65,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/nicht-die-groesse-entscheidet-sondern-das-gefuehl-leben-/3414666812-208-7113",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6904,8 +7030,9 @@
     "flaeche_qm": 227.0,
     "rendite_prozent": 6.98,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ehemalige-unternehmervilla-mit-stil-und-substanz/3350529531-208-6711",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6918,8 +7045,9 @@
     "flaeche_qm": 365.0,
     "rendite_prozent": 2044.0,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ihre-neue-kapitalanlage-voll-vermietetes-mehrfamilienhaus-freie-gewerbeeinheit/3501316414-208-6698",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6932,8 +7060,9 @@
     "flaeche_qm": 162.0,
     "rendite_prozent": 5.07,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/tschuess-miete-sagen-sie-hallo-eigenheim/3414667006-208-7113",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6946,8 +7075,9 @@
     "flaeche_qm": 145.0,
     "rendite_prozent": 4.32,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/den-traum-vom-haus-erfuellen-inkl-limitierte-aktion-/3414666889-208-8963",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6960,8 +7090,9 @@
     "flaeche_qm": 146.0,
     "rendite_prozent": 4.69,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/gestalte-dein-haus-individuell-nach-deine-beduerfnisse-massa-haus-macht-es-moeglich-/3414666798-208-7112",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6974,8 +7105,9 @@
     "flaeche_qm": 160.0,
     "rendite_prozent": 4.83,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/gestalte-was-deins-ist-massa-haus-macht-es-moeglich-/3414666785-208-7109",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -6988,8 +7120,9 @@
     "flaeche_qm": 168.0,
     "rendite_prozent": 3.37,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/praktisch-wohnen-individuell-leben/3601846491-208-6698",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7002,8 +7135,9 @@
     "flaeche_qm": 113.0,
     "rendite_prozent": 4.48,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/trend-serie-klein-aber-fein-und-mein-/3534466581-208-8956",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7016,92 +7150,99 @@
     "flaeche_qm": 170.0,
     "rendite_prozent": 4.77,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/vom-haustraum-zum-traumhaus-/3414666940-208-25962",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Jetzt aber raus aus der Miete, hier ist Ihr neues Zuhause!",
-    "region": "Dillingen (Haus)",
-    "region_key": "dillingen",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
     "typ": "haus",
-    "ort": "Raum Dillingen",
+    "ort": "Raum Günzburg",
     "preis": 430000,
     "flaeche_qm": 179.0,
     "rendite_prozent": 5.25,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/jetzt-aber-raus-aus-der-miete-hier-ist-ihr-neues-zuhause-/3414666914-208-7106",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Dein Schritt ins Eigenheim.! Auch ohne Eigenkapital möglich!",
-    "region": "Dillingen (Haus)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
     "typ": "haus",
-    "ort": "Raum Dillingen",
+    "ort": "Raum Donauwörth",
     "preis": 366000,
     "flaeche_qm": 145.0,
     "rendite_prozent": 4.99,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/dein-schritt-ins-eigenheim-auch-ohne-eigenkapital-moeglich-/3414666836-208-7171",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Euer Traumhaus nach Maß",
-    "region": "Dillingen (Haus)",
-    "region_key": "dillingen",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
     "typ": "haus",
-    "ort": "Raum Dillingen",
+    "ort": "Raum Günzburg",
     "preis": 406239,
     "flaeche_qm": 124.0,
     "rendite_prozent": 3.85,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/euer-traumhaus-nach-mass/3601852652-208-7099",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Jetzt geht´s los!! Ab in´s EIGENE HEIM!!!",
-    "region": "Dillingen (Haus)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
     "typ": "haus",
-    "ort": "Raum Dillingen",
+    "ort": "Raum Donauwörth",
     "preis": 396000,
     "flaeche_qm": 162.0,
     "rendite_prozent": 5.15,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/jetzt-geht-s-los-ab-in-s-eigene-heim-/3414666822-208-7107",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Dein Glück in 4 Wänden - Wir bauen es für dich!!",
-    "region": "Dillingen (Haus)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
     "typ": "haus",
-    "ort": "Raum Dillingen",
+    "ort": "Raum Donauwörth",
     "preis": 428000,
     "flaeche_qm": 136.0,
     "rendite_prozent": 4.0,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/dein-glueck-in-4-waenden-wir-bauen-es-fuer-dich-/3414666977-208-9112",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Günstig heißt nicht billig!! Hohe Qualität zu fairen Preisen!! Überzeugen Sie sich selbst!",
-    "region": "Dillingen (Haus)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
     "typ": "haus",
-    "ort": "Raum Dillingen",
+    "ort": "Raum Donauwörth",
     "preis": 385000,
     "flaeche_qm": 135.0,
     "rendite_prozent": 4.42,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/guenstig-heisst-nicht-billig-hohe-qualitaet-zu-fairen-preisen-ueberzeugen-sie-sich-selbst-/3414666964-208-7104",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7114,8 +7255,9 @@
     "flaeche_qm": 198.0,
     "rendite_prozent": 6.19,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ihre-schoenste-wohlfuehloase-ist-ihr-neues-traumhaus-von-massa-/3414666951-208-25960",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7134,16 +7276,17 @@
   },
   {
     "titel": "Wir erfüllen Ihren Traum vom Eigenheim! *massa haus*",
-    "region": "Günzburg (Haus)",
-    "region_key": "günzburg",
+    "region": "Ulm (Haus)",
+    "region_key": "ulm",
     "typ": "haus",
-    "ort": "Raum Günzburg",
+    "ort": "Raum Ulm",
     "preis": 574000,
     "flaeche_qm": 218.0,
     "rendite_prozent": 4.79,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wir-erfuellen-ihren-traum-vom-eigenheim-massa-haus-/3291663943-208-6692",
-    "datum": "2027-01-01 08:07",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7156,8 +7299,9 @@
     "flaeche_qm": 434.0,
     "rendite_prozent": 5.58,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/traumhafte-immobilie-mit-viel-platz-fuer-die-ganze-familie/3224515029-208-9059",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7170,8 +7314,9 @@
     "flaeche_qm": 289.0,
     "rendite_prozent": 3.03,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-landhaus-mit-parkaehnlichem-garten-und-sonnigen-rueckzugsorten/3548596396-208-6688",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7184,8 +7329,9 @@
     "flaeche_qm": 204.0,
     "rendite_prozent": 5.19,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/vom-mieter-zum-vermieter-/3414666782-208-7113",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7198,8 +7344,9 @@
     "flaeche_qm": 160.0,
     "rendite_prozent": 4.88,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/modern-und-energieeffizient-/3414666950-208-7101",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7212,8 +7359,9 @@
     "flaeche_qm": 142.1,
     "rendite_prozent": 3.82,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/weihnachten-2027-im-eigenheim-jetzt-beratungstermin-vereinbaren-/3601820942-208-6701",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7232,16 +7380,17 @@
   },
   {
     "titel": "Familienglück mit Freiraum - flexibel anpassbar",
-    "region": "Günzburg (Haus)",
-    "region_key": "günzburg",
+    "region": "Neu-Ulm (Haus)",
+    "region_key": "neu-ulm",
     "typ": "haus",
-    "ort": "Raum Günzburg",
+    "ort": "Raum Neu-ulm",
     "preis": 853294,
     "flaeche_qm": 197.0,
     "rendite_prozent": 2.91,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/familienglueck-mit-freiraum-flexibel-anpassbar/3601901423-208-6707",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7282,8 +7431,9 @@
     "flaeche_qm": 158.97,
     "rendite_prozent": 4.27,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/stilvolles-einfamilienhaus-mit-ueberzeugendem-wohnkonzept/3549187668-208-7359",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7296,8 +7446,9 @@
     "flaeche_qm": 185.0,
     "rendite_prozent": 5.61,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ein-haus-von-massahaus-eine-sehr-gute-investition-fuer-die-zukunft/3522544597-208-7170",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7310,23 +7461,24 @@
     "flaeche_qm": 151.23,
     "rendite_prozent": 4.08,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/neuwertig-und-sofort-bezugsbereit-a-doppelhaushaelfte/3402627865-208-7163",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Euer individuelles Traumhaus - mit KfW40 Standard und maßgeschneidertem Ausbaukonzept",
-    "region": "Augsburg (Haus)",
-    "region_key": "augsburg",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
     "typ": "haus",
-    "ort": "Raum Augsburg",
+    "ort": "Raum Donauwörth",
     "preis": 587419,
     "flaeche_qm": 180.0,
     "rendite_prozent": 3.86,
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/euer-individuelles-traumhaus-mit-kfw40-standard-und-massgeschneidertem-ausbaukonzept/3601915791-208-7107",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7339,8 +7491,9 @@
     "flaeche_qm": 140.0,
     "rendite_prozent": 5.03,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/alle-unter-einem-dach-mehrgenerationenhaus-/3414666924-208-7171",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7353,8 +7506,9 @@
     "flaeche_qm": 134.0,
     "rendite_prozent": 4.51,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/sie-haben-wohnwuensche-wir-die-lizenz-zum-erfuellen-/3414666820-208-7154",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7367,8 +7521,9 @@
     "flaeche_qm": 278.43,
     "rendite_prozent": 0.0,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/einzigartige-waldrandvilla-in-alleinlage-ein-rueckzugsort-fuer-hoechste-ansprueche/3336989194-208-7166",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7381,8 +7536,9 @@
     "flaeche_qm": 160.0,
     "rendite_prozent": 4.81,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/bauen-ohne-eigenkapital-eigenleistung-macht-es-moeglich-/3414666845-208-7112",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7395,8 +7551,9 @@
     "flaeche_qm": 159.0,
     "rendite_prozent": 4.01,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/traeumst-du-noch-oder-wohnst-du-schon-in-deinem-neuen-massa-haus-/3414666934-208-7154",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7425,7 +7582,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/klare-linien-offenes-leben/3589228707-208-7036",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7440,7 +7597,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/auch-ohne-eigenkapital-ist-das-bauen-moeglich-mit-der-muskelhypothek-in-das-traumhaus/3534505115-208-7120",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7455,7 +7612,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/historisches-gebaeude-grosszuegiges-wohnen-mit-besonderem-charme-und-vielseitigen-moeglichkeiten/3363493988-208-7198",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7470,7 +7627,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/traumlage-dhh-perfekt-fuer-familien/3562294693-208-6313",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7485,7 +7642,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/dein-traumhaus-durch-eigenleistung-gestalte-was-deins-ist-/3414666834-208-7116",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7500,7 +7657,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/friedberg-west-viel-raum-auf-3-etagen-zum-wohnen-und-leben-mit-der-familie/3587528704-208-7138",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7515,7 +7672,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/profitieren-sie-von-ueber-40-jahren-hausbau-erfahrung-ein-schoenes-doppelhaus-fuer-zwei-familien/3534507332-208-7120",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7530,7 +7687,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/familienfreundliches-einfamilienhaus-mit-toller-ausstattung/3587563281-208-6315",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7545,7 +7702,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/lassen-sie-uns-gemeinsam-ihre-eigenen-vier-waende-verwirklichen/3534505755-208-7120",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7560,7 +7717,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/bei-uns-sind-sie-in-sicheren-haenden-schenken-sie-dem-marktfuehrer-im-ausbauhaus-sektor-ihr-vertrauen/3534499476-208-7120",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7573,8 +7730,9 @@
     "flaeche_qm": 186.53,
     "rendite_prozent": 0.0,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/viel-raum-viel-licht-viel-zuhause-/3563205100-208-9340",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7587,8 +7745,9 @@
     "flaeche_qm": 448.0,
     "rendite_prozent": 8.49,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/mehrfamilienhaus-mit-seltenheitswert-448-m-wohnflaeche-1-230-m-grundstueck-und-vielseitige-nutzungsmoeglichkeiten/3576404350-208-18964",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7601,8 +7760,9 @@
     "flaeche_qm": 276.0,
     "rendite_prozent": 6.62,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-mit-potenzial-geraeumiges-reihenendhaus-in-ruhiger-lage-von-blaustein-herrlingen/3521940707-208-8683",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7615,8 +7775,9 @@
     "flaeche_qm": 108.0,
     "rendite_prozent": 4.27,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ulm-boefingen-vermietetes-reihenmittelhaus-mit-garten-und-fuenf-zimmern-in-begehrter-lage-/3508809794-208-9343",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7635,16 +7796,17 @@
   },
   {
     "titel": "FAST FERTIG PLUS, QNG und viel Platz für deine Träume in  Ichenhausen-Autenried",
-    "region": "Ulm (Haus)",
-    "region_key": "ulm",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
     "typ": "haus",
-    "ort": "Raum Ulm",
+    "ort": "Günzburg",
     "preis": 499500,
     "flaeche_qm": 148.0,
     "rendite_prozent": 4.09,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/fast-fertig-plus-qng-und-viel-platz-fuer-deine-traeume-in-ichenhausen-autenried/3502848924-208-6706",
-    "datum": "2027-01-01 08:07",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7657,8 +7819,9 @@
     "flaeche_qm": 809.0,
     "rendite_prozent": 27.27,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/das-perfekte-zuhause-fuer-moderne-ansprueche/3588250174-196-6682",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7687,7 +7850,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/einziehen-und-wohlfuehlen-stilvolle-maisonette-whg-mit-grosser-dachterrasse-/3589823733-196-7051",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7702,7 +7865,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ihr-eigener-garten-wartet-3-zkb-inklusive-/3559435570-196-7034",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7715,22 +7878,24 @@
     "flaeche_qm": 78.56,
     "rendite_prozent": 2.11,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/therese-4-ankommen-durchatmen-zuhause-sein-/3602281656-196-6681",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
     "titel": "Raus aufs Land und die Natur geniesen - Autarkes Wohnen auf 2.625 m² Grundstück - Bestand ",
-    "region": "Dillingen (Haus)",
-    "region_key": "dillingen",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
     "typ": "haus",
-    "ort": "Raum Dillingen",
+    "ort": "Raum Donauwörth",
     "preis": 895000,
     "flaeche_qm": 625.0,
     "rendite_prozent": 8.8,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/raus-aufs-land-und-die-natur-geniesen-autarkes-wohnen-auf-2-625-m-grundstueck-bestand-und-neubau/3370095497-208-7171",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7757,8 +7922,9 @@
     "flaeche_qm": 319.0,
     "rendite_prozent": 2.23,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-gewerbe-vielseitiges-anwesen-mit-ausbaupotenzial-in-dischingen-/3602519039-208-8956",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7771,8 +7937,9 @@
     "flaeche_qm": 129.5,
     "rendite_prozent": 0.0,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/bezugsfertiges-altstadthaus-mit-pkw-stellplatz-und-gemuetlicher-terrasse-im-geschuetzten-innenhof/3509283442-208-7168",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7801,7 +7968,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/stilvoll-wohnen-in-moderner-architektur-mit-besonderem-wohnambiente/3562990537-208-7130",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7816,7 +7983,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/suedgarten-kamin-einliegerwohnung-draussen-kleine-abenteuer-drinnen-grosse-familienmomente-/3563119353-208-7034",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7835,16 +8002,17 @@
   },
   {
     "titel": "Eigenleistung ist Eigenkapital! *massa haus*",
-    "region": "Ulm (Haus)",
-    "region_key": "ulm",
+    "region": "Neu-Ulm (Haus)",
+    "region_key": "neu-ulm",
     "typ": "haus",
-    "ort": "Raum Ulm",
+    "ort": "Raum Neu-ulm",
     "preis": 314000,
     "flaeche_qm": 169.0,
     "rendite_prozent": 6.78,
     "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/eigenleistung-ist-eigenkapital-massa-haus-/3291669399-208-6692",
-    "datum": "2027-01-01 09:33",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7889,7 +8057,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/drei-zimmer-mit-weitsicht-in-oberfoehring/3559383294-196-6527",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7904,7 +8072,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-wohnung-mit-grossem-balkon/3565955027-196-9614",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7919,7 +8087,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/fuer-kapitalanleger-aber-auch-fuer-eigennutzer-helle-auch-wg-geeignete-vier-zimmer-wohnung-in-laim/3602474523-196-6432",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7934,7 +8102,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-wohnung-im-hochhaus-mit-traumhafter-aussicht/3563317262-196-6471",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7949,7 +8117,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-suedbalkon-panoramablick-bezugsfrei-aufzug-keller-tg-bus-1-min-/3588772003-196-6435",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7964,7 +8132,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wunderschoene-gepflegte-3-zimmer-wohnung-zum-sofortigen-bezug-muenchen-waldperlach/3588391272-196-6473",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7979,7 +8147,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/-frei-glei-dahoam-3-zi-2-baeder-aufzug-tg-altperlach/3602264220-196-6474",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -7994,7 +8162,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/-daheim-am-biederstein-3-5-zi-loggia-sw-aufzug-hallenbad-frei-schwabing-muenchen/3602219214-196-6466",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8009,7 +8177,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ein-eigenes-zuhause-in-muenchen/3602218811-196-6447",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8024,7 +8192,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnkomfort-in-berg-am-laim-hochwertig-modernisierte-3-zimmer-wohnung/3484366739-196-6460",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8039,7 +8207,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-suedloggia-blick-ins-gruene/3571987672-196-6453",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8054,7 +8222,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktives-1-zimmer-apartment-in-bogenhausen-mit-guter-aussicht-kapitalanlage/3238917678-196-6527",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8069,7 +8237,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/-fuer-kapitalanleger-oder-selbstbezieher-freie-2-zi-wohnung-in-pasing-mit-balkon-lift-tg-/3522481568-196-6479",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8084,7 +8252,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/parkblick-galerie-flair-helle-3-zi-maisonette-mit-sued-loggia-und-aufzug/3590042060-196-6527",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8099,7 +8267,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-3-zimmer-wohnung-mit-zwei-balkonen-und-s-bahn-anschluss/3577084427-196-6527",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8114,7 +8282,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/-lenbach-gaerten-zeitloser-luxus-und-maximale-privatsphaere-in-muenchens-exklusivster-adresse/3563154407-196-6441",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8129,7 +8297,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wertbestaendig-investieren-niessbrauch-dachterrassenwohnung-mit-suedlage-in-muenchen-berg-am-laim/3472540598-196-6455",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8144,7 +8312,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/kapitalanlage-oder-selbstnutzung-in-planegg-moderne-etw-mit-suedbalkon-und-aufzug-in-toplage/3588525844-196-6333",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8159,7 +8327,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/-3-zi-83-m-westbalkon-aufzug-tg-frei-milbertshofen/3602397792-196-9614",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8174,7 +8342,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-balkon-abstellraum-mit-fenster-und-tg-stellplatz/3576897993-196-6466",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8189,7 +8357,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/dachgeschosswohnung-mit-charme-in-zentral-ruhiger-lage/3449745968-196-5977",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8204,7 +8372,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/exklusive-3-zimmer-wohnung-inkl-duplexgarage-parkstadt-schwabi/3612612212-196-16377",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8219,7 +8387,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/sanierte-3-zimmer-wohnung-mit-zwei-balkonen-und-option-auf-ein-viertes-zimmer/3590382541-196-6456",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8234,7 +8402,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/bestlage-trifft-wohnkomfort-modernes-wohnen-mit-suedwest-dachterrasse/3589938890-196-6252",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8294,7 +8462,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/was-das-herz-begehrt-neubau-einfamilienhaus-in-sonniger-zentraler-ruhiger-lage/3602374059-208-5580",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8309,7 +8477,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/stockdorf-schoenes-haus-zu-bauen/3028625299-208-15728",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8324,7 +8492,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-in-krailling-bauen-um-die-eigenen-wuensche-zu-erfuellen-/3028625208-208-10518",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8339,7 +8507,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/viel-raum-fuer-neue-ideen-einfamilienhaus-mit-einliegerwohnung-in-pasing/3484283696-208-6476",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8354,7 +8522,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/interessante-doppelhaushaelfte-im-sueden-von-gruenwald/3182944021-208-6187",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8369,7 +8537,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/familienfreundliche-neubau-doppelhaushaelfte-im-villenstil-mit-suedgarten-in-ottobrunn/3577279520-208-15597",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8384,7 +8552,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/geplantes-neubauvorhaben-in-graefelfing-zentral-gruen-und-durchdacht/3461272395-208-6327",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8399,7 +8567,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/zwei-wohnbereiche-grosses-grundstueck-maximale-freiheit-/3588328505-208-6184",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8414,7 +8582,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/naturidylle-und-city-naehe-familienhaus-mit-grossem-garten/3460934393-208-5525",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8429,7 +8597,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-reiheneckhaus-wohnen-auf-ca-152-m-gute-nachbarschaft-garage-und-garten/3588834334-208-6306",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8444,7 +8612,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/hegerich-zwei-wohneinheiten-unter-einem-dach-teilvermietetes-haus-mit-garten-in-ruhiger-lage/3602605298-208-5977",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8459,7 +8627,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/provisionsfreies-neubau-einfamilienhaus-offene-architektur-trifft-auf-premium-ausstattung/3549319611-208-6438",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8474,7 +8642,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/windisch-sanierungbeduerftiges-haus-in-familienfreundlicher-lage-in-moosach-mit-erbbaurecht/3535679049-208-6449",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8489,7 +8657,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ihr-neues-zuhause-mit-suedgarten/3588242651-208-5599",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8504,7 +8672,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ihr-neues-zuhause-mit-parkblick/3475932947-208-5589",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8519,7 +8687,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/zwischen-stadt-und-natur-ihr-neues-zuhause/3451134719-208-5976",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8534,7 +8702,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/familienglueck-in-germering-5-zimmer-schoener-garten-und-viel-platz/3427303547-208-6326",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8549,7 +8717,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-wohnen-mit-parkaehnlichem-garten-in-krailling/3563214475-208-10518",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8699,7 +8867,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/erstbezug-nach-renovierung-moderne-helle-2-zimmer-wohnung-mit-balkon-und-gruener-hofausrichtung/3590171246-196-6434",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8729,7 +8897,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/familientraum-mit-potenzial-grosszuegige-doppelhaushaelfte-mit-pool-und-perfekter-anbindung/3590285802-208-6436",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8744,7 +8912,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/raum-fuer-die-ganze-familie-grosszuegige-doppelhaushaelfte-mit-freiem-blick-ins-gruene/3563588703-208-5513",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8759,7 +8927,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/hegerich-charaktervolles-modernes-reiheneckhaus-ein-raumwunder-mit-grossem-garten/3563271659-208-6481",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8774,7 +8942,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/exklusive-villa-mit-pool-und-dachterrasse/3497078064-208-16390",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8789,7 +8957,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohn-und-geschaeftshaus-mit-potenzial-in-muenchen-haidhausen/3225453763-208-6454",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8804,7 +8972,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/kensington-exklusiv-parkside-residences-pasing/3199395770-208-6476",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8879,7 +9047,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/juwel-im-innenhof-in-der-au-an-der-isar/3613065341-208-16344",
-    "datum": "2027-01-01 19:59",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8924,7 +9092,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/wohnkomfort-mit-zukunft-barrierefrei-wohnen-vor-den-toren-muenchens-/3589825706-196-6323",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8939,7 +9107,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/standort-mit-perspektive-ihre-kapitalanlage-im-muenchner-umland/3589823717-196-6323",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8954,7 +9122,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/seniorengerechtes-wohnen-in-hochzoll-sued-naehe-kuhsee-und-ideal-fuer-pendler/3390730017-196-7520",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8969,7 +9137,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/erstbezug-barrierefrei-mit-komfort-betreutes-wohnen-in-wehringen/3251970149-196-7522",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8984,7 +9152,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/sonne-tanken-ankommen-wohlfuehlen-2-zimmer-wohnung-mit-suedwestbalkon-in-augsburg-lechhausen/3589908840-196-7521",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -8999,7 +9167,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/clever-investieren-attraktive-eigentumswohnung-mit-2-zimmern-im-muenchner-umland/3589818048-196-6323",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9014,7 +9182,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/helle-und-ruhige-3-zimmer-wohnung-mit-balkon-sanierter-tiefgarage/3588194855-196-7532",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9029,7 +9197,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/ein-garten-fuer-die-seele-ein-zuhause-fuer-ihre-ideen-hier-beginnt-ihr-ganz-persoenliches-wohnkapitel-/3590301152-196-7034",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9044,7 +9212,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/laendlich-wohnen-urban-verbunden-barrierefrei-leben-sonnige-penthauswohnung-/3589827002-196-6323",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9059,7 +9227,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-balkon-keller-und-stellplatz-og/3563538141-196-10434",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9074,7 +9242,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/solide-vermietete-sonnige-2-zkb-wohnung-mit-stellplatz-/3602208771-196-7523",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9089,7 +9257,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/attraktive-moderne-2-zimmer-wohnung-mit-westbalkon-/3589847148-196-7530",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9104,7 +9272,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/zwei-ebenen-ein-wohntraum-aussergewoehnliche-maisonette-mit-freistehender-badewanne-viel-flair-/3576954918-196-7034",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9119,7 +9287,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/panoramablick-inklusive-3-5-zimmer-in-friedberg-ot/3602101454-196-7138",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9134,7 +9302,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/tolles-holzhaus-nach-passivhausstandard-mit-modernster-technik/3612955556-208-7138",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9149,7 +9317,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/zweifamilienhaus-in-bobingen-grosses-grundstueck-zwei-wohnungen-und-viele-moeglichkeiten/3602116072-208-7129",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9164,7 +9332,7 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/vermietetes-einfamilienhaus-mit-einliegerwohnung-und-energieklasse-b-in-gefragter-lage-von-koenigsbrunn/3589986057-208-7034",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   },
   {
@@ -9179,7 +9347,472 @@
     "ist_versteigerung": false,
     "quelle": "Kleinanzeigen",
     "link": "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-mit-grossem-garten/3588204132-208-7524",
-    "datum": "2027-01-01 20:02",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Modernes Wohnambiente auf großzügiger Fläche – Penthouse mit Dachterrasse und Loggia",
+    "region": "Dillingen (ETW)",
+    "region_key": "dillingen",
+    "typ": "etw",
+    "ort": "Raum Dillingen",
+    "preis": 599000,
+    "flaeche_qm": 151.0,
+    "rendite_prozent": 3.18,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnambiente-auf-grosszuegiger-flaeche-penthouse-mit-dachterrasse-und-loggia/3588546995-196-8958",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Modernes Wohnen in perfekter Harmonie",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 436000,
+    "flaeche_qm": 809.0,
+    "rendite_prozent": 27.83,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/modernes-wohnen-in-perfekter-harmonie/3588250181-196-6682",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Stilvolle 2-Zimmer-Wohnung im Erdgeschoss",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 299000,
+    "flaeche_qm": 49.8,
+    "rendite_prozent": 2.1,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/stilvolle-2-zimmer-wohnung-im-erdgeschoss/3588592378-196-6682",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Ein Zuhause zum Wohlfühlen, ruhig und geschützt",
+    "region": "Günzburg (ETW)",
+    "region_key": "günzburg",
+    "typ": "etw",
+    "ort": "Raum Günzburg",
+    "preis": 360000,
+    "flaeche_qm": 809.0,
+    "rendite_prozent": 33.71,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/ein-zuhause-zum-wohlfuehlen-ruhig-und-geschuetzt/3588250175-196-6682",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Hochwertig modernisierte 3-Zimmer-Wohnung mit Fußbodenheizung, Keller & Stellplatz!",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Augsburg",
+    "preis": 299000,
+    "flaeche_qm": 63.42,
+    "rendite_prozent": 3.26,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/hochwertig-modernisierte-3-zimmer-wohnung-mit-fussbodenheizung-keller-stellplatz-/3605692406-196-7529",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Viel Platz auf zwei Ebenen: 3,5-Zimmer-Maisonette mit Dachterrasse in Königsbrunn",
+    "region": "Augsburg (ETW)",
+    "region_key": "augsburg",
+    "typ": "etw",
+    "ort": "Königsbrunn",
+    "preis": 449500,
+    "flaeche_qm": 131.0,
+    "rendite_prozent": 3.67,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/viel-platz-auf-zwei-ebenen-3-5-zimmer-maisonette-mit-dachterrasse-in-koenigsbrunn/3608334148-196-7034",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Möbel gezeichnet, Wohnung echt: modernisierte 2 Zimmer in Laupheim, sofort frei!",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
+    "typ": "etw",
+    "ort": "Raum Neu-ulm",
+    "preis": 149000,
+    "flaeche_qm": 41.0,
+    "rendite_prozent": 3.47,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/moebel-gezeichnet-wohnung-echt-modernisierte-2-zimmer-in-laupheim-sofort-frei-/3563072044-196-8553",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "2-Zimmer Wohnung Laupheim",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
+    "typ": "etw",
+    "ort": "Raum Neu-ulm",
+    "preis": 274900,
+    "flaeche_qm": 62.0,
+    "rendite_prozent": 2.84,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-laupheim/3576981846-196-8553",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Charmante 2-Zimmer-Wohnung mit Garten und Garage in Burgrieden",
+    "region": "Neu-Ulm (ETW)",
+    "region_key": "neu-ulm",
+    "typ": "etw",
+    "ort": "Raum Neu-ulm",
+    "preis": 121500,
+    "flaeche_qm": 47.0,
+    "rendite_prozent": 4.87,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/charmante-2-zimmer-wohnung-mit-garten-und-garage-in-burgrieden/3602316736-196-8549",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Mit großzügigem Sonnenbalkon! Durchdachte 2,5-Zimmer-Wohnung in zentrumsnaher Lage",
+    "region": "Ulm (ETW)",
+    "region_key": "ulm",
+    "typ": "etw",
+    "ort": "Raum Ulm",
+    "preis": 167000,
+    "flaeche_qm": 57.6,
+    "rendite_prozent": 4.35,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/mit-grosszuegigem-sonnenbalkon-durchdachte-2-5-zimmer-wohnung-in-zentrumsnaher-lage/3606223689-196-8553",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Penthouse Wohnung mit umlaufender Dachterrasse und Sonne den ganzen Tag!",
+    "region": "München (ETW)",
+    "region_key": "münchen",
+    "typ": "etw",
+    "ort": "Raum München",
+    "preis": 595000,
+    "flaeche_qm": 80.0,
+    "rendite_prozent": 1.69,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/penthouse-wohnung-mit-umlaufender-dachterrasse-und-sonne-den-ganzen-tag-/3546469895-196-6478",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Lichtdurchflutete 3-Zimmer-Gartenwohnung: Wohnkomfort in ruhiger Lage von Aschheim",
+    "region": "München (ETW)",
+    "region_key": "münchen",
+    "typ": "etw",
+    "ort": "München",
+    "preis": 960000,
+    "flaeche_qm": 107.38,
+    "rendite_prozent": 2.75,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/lichtdurchflutete-3-zimmer-gartenwohnung-wohnkomfort-in-ruhiger-lage-von-aschheim/3600561700-196-5575",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Eigenheim statt Miete! - Investieren Sie in Ihre eigene Zukunft mit einem Ausbauhaus vom M",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Raum Dillingen",
+    "preis": 341450,
+    "flaeche_qm": 137.0,
+    "rendite_prozent": 5.06,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/eigenheim-statt-miete-investieren-sie-in-ihre-eigene-zukunft-mit-einem-ausbauhaus-vom-marktfuehrer-massa-haus/3535308191-208-8956",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Günstig heißt nicht billig! Überzeugen Sie sich selbst! Hohe Qualität \"Made in Germany\" zu",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Raum Dillingen",
+    "preis": 377169,
+    "flaeche_qm": 162.0,
+    "rendite_prozent": 5.41,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/guenstig-heisst-nicht-billig-ueberzeugen-sie-sich-selbst-hohe-qualitaet-made-in-germany-zu-sehr-guten-preisen/3535308171-208-8956",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Sonnenterrasse, Kaminfeuer, Gartenglück – Familienhaus mit viel Platz auf drei Ebenen",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Raum Dillingen",
+    "preis": 410000,
+    "flaeche_qm": 161.0,
+    "rendite_prozent": 4.95,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/sonnenterrasse-kaminfeuer-gartenglueck-familienhaus-mit-viel-platz-auf-drei-ebenen/3602241867-208-8960",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Pures Wohlfühlwohnen auf einer Ebene - Dieser wunderschöne Bungalow als Altersvorsorge für",
+    "region": "Dillingen (Haus)",
+    "region_key": "dillingen",
+    "typ": "haus",
+    "ort": "Raum Dillingen",
+    "preis": 380739,
+    "flaeche_qm": 136.0,
+    "rendite_prozent": 4.5,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/pures-wohlfuehlwohnen-auf-einer-ebene-dieser-wunderschoene-bungalow-als-altersvorsorge-fuer-die-zukunft/3535308169-208-8956",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Einfamilienhaus mit großem Grundstück und viel Potenzial",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "haus",
+    "ort": "Raum Günzburg",
+    "preis": 195000,
+    "flaeche_qm": 113.0,
+    "rendite_prozent": 7.3,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-grossem-grundstueck-und-viel-potenzial/3603620938-208-7109",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Mehrfamilienhaus mit drei Wohneinheiten - ein Haus, viele Möglichkeiten!",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "mfh",
+    "ort": "Raum Günzburg",
+    "preis": 429000,
+    "flaeche_qm": 224.0,
+    "rendite_prozent": 6.58,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/mehrfamilienhaus-mit-drei-wohneinheiten-ein-haus-viele-moeglichkeiten-/3602518990-208-6687",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Wohnen mit Weitblick – Großzügiges Zweifamilienhaus mit traumhaftem Grundstück in Ortsrand",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "mfh",
+    "ort": "Raum Günzburg",
+    "preis": 525000,
+    "flaeche_qm": 187.7,
+    "rendite_prozent": 4.5,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-mit-weitblick-grosszuegiges-zweifamilienhaus-mit-traumhaftem-grundstueck-in-ortsrandlage/3576979358-208-9060",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Doppelhaushälfte. kompakt & zentral.",
+    "region": "Günzburg (Haus)",
+    "region_key": "günzburg",
+    "typ": "haus",
+    "ort": "Raum Günzburg",
+    "preis": 298000,
+    "flaeche_qm": 110.0,
+    "rendite_prozent": 4.65,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-kompakt-zentral-/3588145318-208-6714",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Stilvolles Familienrefugium: Modernes Einfamilienhaus mit Außenpool & Doppelgarage in ruhi",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
+    "typ": "haus",
+    "ort": "Nördlingen",
+    "preis": 775000,
+    "flaeche_qm": 201.98,
+    "rendite_prozent": 3.1,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/stilvolles-familienrefugium-modernes-einfamilienhaus-mit-aussenpool-doppelgarage-in-ruhiger-lage/3589970694-208-7363",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Zu Mietpreisen bauen - massa machts möglich :)",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
+    "typ": "haus",
+    "ort": "Raum Donauwörth",
+    "preis": 393169,
+    "flaeche_qm": 165.0,
+    "rendite_prozent": 5.29,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/zu-mietpreisen-bauen-massa-machts-moeglich-/3522544567-208-7170",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Eigenheim statt Miete - Investieren Sie in Ihre eigene Zukunft mit einem Ausbauhaus vom Ma",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
+    "typ": "haus",
+    "ort": "Raum Donauwörth",
+    "preis": 365599,
+    "flaeche_qm": 137.0,
+    "rendite_prozent": 4.72,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/eigenheim-statt-miete-investieren-sie-in-ihre-eigene-zukunft-mit-einem-ausbauhaus-vom-marktfuehrer/3522544591-208-7170",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Dank individueller Planung in das Eigenheim - massahaus macht es möglich",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
+    "typ": "haus",
+    "ort": "Raum Donauwörth",
+    "preis": 372849,
+    "flaeche_qm": 143.0,
+    "rendite_prozent": 4.83,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/dank-individueller-planung-in-das-eigenheim-massahaus-macht-es-moeglich/3522544615-208-7170",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Wohnen wie im Urlaub - Einfamilienhaus mit traumhafter Poollandschaft und Sauna",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
+    "typ": "haus",
+    "ort": "Nördlingen",
+    "preis": 849000,
+    "flaeche_qm": 181.7,
+    "rendite_prozent": 2.54,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-wie-im-urlaub-einfamilienhaus-mit-traumhafter-poollandschaft-und-sauna/3522651474-208-7168",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Hier tobt nicht nur das Leben, Ihre Kinder dürfen es auch",
+    "region": "Donauwörth (Haus)",
+    "region_key": "donauwörth",
+    "typ": "haus",
+    "ort": "Raum Donauwörth",
+    "preis": 357669,
+    "flaeche_qm": 125.79,
+    "rendite_prozent": 4.43,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/hier-tobt-nicht-nur-das-leben-ihre-kinder-duerfen-es-auch/3522544562-208-7170",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "SCHÖNES EINFAMILIENHAUS - HOCHWERTIG MODERNISIERT",
+    "region": "Augsburg (Haus)",
+    "region_key": "augsburg",
+    "typ": "haus",
+    "ort": "Raum Augsburg",
+    "preis": 619000,
+    "flaeche_qm": 147.0,
+    "rendite_prozent": 2.99,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/schoenes-einfamilienhaus-hochwertig-modernisiert/3582106810-208-7130",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Wohlfühlen! Helles Reihenendhaus mit Südwest-Terrasse und Balkon",
+    "region": "Neu-Ulm (Haus)",
+    "region_key": "neu-ulm",
+    "typ": "haus",
+    "ort": "Raum Neu-ulm",
+    "preis": 379900,
+    "flaeche_qm": 108.0,
+    "rendite_prozent": 3.58,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/wohlfuehlen-helles-reihenendhaus-mit-suedwest-terrasse-und-balkon/3606879802-208-8684",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "Platz für die Familie und neue Perspektiven",
+    "region": "Neu-Ulm (Haus)",
+    "region_key": "neu-ulm",
+    "typ": "haus",
+    "ort": "Raum Neu-ulm",
+    "preis": 649000,
+    "flaeche_qm": 250.0,
+    "rendite_prozent": 4.85,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/platz-fuer-die-familie-und-neue-perspektiven/3449597545-208-14799",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "HEGERICH: Exklusive Doppelhaushälfte mit privatem Pool und stilvoller Master-Suite in Ober",
+    "region": "München (Haus)",
+    "region_key": "münchen",
+    "typ": "haus",
+    "ort": "Raum München",
+    "preis": 1700000,
+    "flaeche_qm": 164.59,
+    "rendite_prozent": 1.22,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/hegerich-exklusive-doppelhaushaelfte-mit-privatem-pool-und-stilvoller-master-suite-in-obermenzing/3598930629-208-6478",
+    "datum": "2027-01-01 20:04",
+    "erstmal_gesehen": "2027-01-01"
+  },
+  {
+    "titel": "NEUBAU DHH in 82140 Olching, Schwalbeneck 7",
+    "region": "München (Haus)",
+    "region_key": "münchen",
+    "typ": "haus",
+    "ort": "Raum München",
+    "preis": 899000,
+    "flaeche_qm": 142.0,
+    "rendite_prozent": 1.99,
+    "ist_versteigerung": false,
+    "quelle": "Kleinanzeigen",
+    "link": "https://www.kleinanzeigen.de/s-anzeige/neubau-dhh-in-82140-olching-schwalbeneck-7/3371233154-208-5589",
+    "datum": "2027-01-01 20:04",
     "erstmal_gesehen": "2027-01-01"
   }
 ]
