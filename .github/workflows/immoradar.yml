@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       region:
-        description: 'Region (alle, dillingen, günzburg, donauwörth, augsburg, neu-ulm, ulm, münchen)'
+        description: 'Region (alle, dillingen, günzburg, donauwörth, augsburg, neu-ulm, ulm, münchen, stuttgart)'
         required: false
         default: 'alle'
       typ:
